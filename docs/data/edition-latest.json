@@ -1,19 +1,19 @@
 {
-  "id": "2026-11-28",
-  "day": "Sat",
-  "dnum": "28",
+  "id": "2026-11-29",
+  "day": "Sun",
+  "dnum": "29",
   "mon": "Nov",
-  "date": "Saturday 28 November 2026",
-  "headline": "Briefing refreshed 12:28 Berlin time",
-  "stand": "Automatically rebuilt at 12:28 — 12 sections tracked.",
+  "date": "Sunday 29 November 2026",
+  "headline": "Briefing refreshed 12:54 Berlin time",
+  "stand": "Automatically rebuilt at 12:54 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "cwcGrq73QSxZ1rgths1AoK4BTnBRVVfwCdNr295G3zXaWiKgzG88Km93KGWHnWoaJfYPkYMkiPj0DRKxSfrlcttLLRDJSgLgNmswzFPk7+frOZB3j6rG8Xe3gE4ZHurZG07LmKR6b4a12at3uBb4uZYjW5dLq3nkZU+6oXWo4ywS+4Jrec9v",
-      "iv": "vIHD4oUnZgW1+iST",
-      "salt": "8qh7GrfAZJNX1KsVsFBgrw=="
+      "ciphertext": "W07EcFqlU6AD2VZ0mfbHl/uX1RfGCs56dt36SDaM1rgdMQ1WazZgjvHdqNKtGftDSSTp77FKan2dUUh6zFGj6S2oOdQsQ21iC1ahN0XOiD2s/+DtUtd7JPDgJqqotHDu1qm5SS2CJDmAT29KNl8lJNFUlKTfZ85TEAW0DYoNDoAlKH7jtaey",
+      "iv": "DSi/Gn03kGoFVcnE",
+      "salt": "v3YNnf6Bi2AmMRenpIdf9A=="
     },
     {
       "h": "Weather",
@@ -25,8 +25,8 @@
       ],
       "items": [
         {
-          "t": "Bremen: overcast, high 1°C",
-          "b": "Low -1°C, gusts to 40 km/h. 7-day outlook below.",
+          "t": "Bremen: overcast, high 3°C",
+          "b": "Low -1°C, gusts to 41 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,88 +39,33 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "M57kR1xLubhFf3kDXh5HGpN2yYDxkVdQfVOxeD/AamloPGAw49eDdOUujiyJaAiOidoovgwj+SL7AiSGo6vVb1QK8f84XYg29RwjSY+QePSegbQ4Lrysuhh9fj42CQtnO86yuQMHhx6aDUNAWNFmL1TorQhS5l5jyUxL",
-      "iv": "uz5mfplhf7ooraEM",
-      "salt": "vKV5fMMbTDLlYypmNKcGjg=="
+      "ciphertext": "LMZxWXkhrL3S65PXSANlXraTLAIAM3thTqYXGWextf1n83ozea88GpRNSHG8pPuOqbCONbZt7t++f1TBvTcombLosz5hQWF5MKNxyWpi7+l8B0TTUNjVQVsa5MYie74HT3BznhZnVHVm0n5k8C0QgqyMOlSQ6hAL5k5h",
+      "iv": "oRwNdbjjcwkmC7E2",
+      "salt": "ddG0e1bCwdLHARe35K7DNw=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "LKF5xLC7ev7p9Gfs0BXkqEkH0enqqsvHnGPNdIsLa3i860rORI8L0/KHbr6zw1iUUtwWvyDQUdQ0j19M+U46/7Fw3l2o9TQptoYTeYPNFabXJgGIa3WAJRleoCcjG+5Y/4lZp8M7Shid2ZGhTGjo0lWNfCWQNQKID1v4Ao796ZAtZCHnuRovCLtzYGcqg/LCIVX8ENjGzDbNIh6n2e5re3ZvB9IdA3g7Cb5fqoiP5mAInEPPtEC4z/u6mG9OzJRomPgPqVC7EsUvJnHdCYK1YI2d1YOyu/1XZHCIuB7m+iBbZJCmOElC6uvYYFHO/4JnN0XhITVR",
-      "iv": "OxWg5vYRp9goyn9D",
-      "salt": "1Uan4V96gh7xkgb7nL3VXg=="
+      "ciphertext": "YjSWxJVCUaz3HxLzlz7W0w0FoPVWFzlPhIICK9uUv2LYdCw+caqahKAXWMF86pGSjF+5IJHLFKOcmUFXZFbxKjfpI/I8paJXDau/Wxc/4O4f4sy6Z/JEPYCzu70cE/vi+SvThLOLPFA0k41Ng8hE4Lg6NtWORcZFmhzMRexRp2WQUGV6a2qks3NJKpKPCkTxqm0+Gku7yNTUyTf+wqXU3LC/9Pl9Sr1SqUheg40JwYm8mtsQkFAAmVRK8La9ZHwmkPFYuF8PZUbyXDoAa81qLr+N4vqvf4iBCMLMasGRTtW7eD+8YoPD5phJRaIVx1Mp5qp4vX/4",
+      "iv": "ErW5iRCS6IlRHvqO",
+      "salt": "k7YbLVPmFzB0mpxSsDWzsw=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "S8hTUgL/LFGO6WFou0sR5GSz4F+bFLyXfGVbYhBqD9NILhVYJY9wGezxG9TblzNRURZdf4faGqONGtom8LySwaTEt+CSa7nWnS3XfHdn13GrV8evQI8GRyFewYG/WKqz7KMlX0i0KKVVS0WaNrkKKiMSVjk7bsHadiSLKE3JGiY4OHVb5tGabrmSCUUSjIax/SgLWQxuDhZqPebD",
-      "iv": "JmTOG8bEeubxKaTr",
-      "salt": "BXj04x1MGWEzgCrsd7SGKQ=="
+      "ciphertext": "CoBnqB0krUO3LDYnFsztm0SP+7IOyajPPQ/eyuvX9l+JY9rTA/j6JD8nOElN2YHb67jwyooCihB153cBpqWtw4SXUMjGmxqRjy8+5Ux0BSSJme03paqJfmlnEOR5ga5LSNQbGyOUkw0qxkzdsEM/hcxJ61fWux0SbBnDmWJ5zeTA4E+Y7VTRirwi4JDEEhqMPqb0myO7eqJ+QmGs",
+      "iv": "shJEXDBbjSIejgQE",
+      "salt": "kjcUSUViuqUKIz5yqhmtvQ=="
     },
     {
       "h": "ISTQB & Software Testing",
       "items": [
         {
-          "t": "📌 Istqb® Certification Portfolio",
-          "b": "ISTQB® (International Software Testing Qualifications Board) has announced the retirement of three certifications, effective 1 January 2027, as part of its ongoing commitment to maintaining a relevant, focused, and sustainable certification portfolio. Brussels, 27 May 2026 – The International Software Testing Qualifications Board (ISTQB®) today announced the release of the ISTQB® Certified Tester Finance Testing (CT-FT) Syllabus v1.0, a new Specialist certification syllabus for professionals involved in software testing and quality assurance within the financial services domain.",
-          "src": "insight",
-          "u": null
-        },
-        {
-          "t": "📌 Istqb® Certified Tester",
-          "b": "Brussels, 27 May, 2026 – The International Software Testing Qualifications Board (ISTQB®) announces the official release of its latest specialist-level certification: Certified Tester Quality in DevOps (CT-QDO). The International Software Testing Qualifications Board (ISTQB®) has released the Certified Tester AI Testing (CT-AI) Syllabus Version 2.0, marking a significant update to its specialist certification in AI testing.",
-          "src": "insight",
-          "u": null
-        },
-        {
-          "t": "ISTQB® Strengthens Its Global Certification Portfolio with Five New and Updated Certifications",
-          "b": "New and updated certifications in usability testing, digital accessibility testing, game testing, security testing, and expert-level test management reflect ISTQB®’s continued commitment to advancing the software testing profession. Brussels, 10 November 2026 – The International Software Testing Qua",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-strengthens-its-global-certification-portfolio-with-five-new-and-updated-certifications/"
-        },
-        {
-          "t": "ISTQB® Announces Retirement of Three Specialist Certifications as Part of Ongoing Portfolio Review",
-          "b": "ISTQB® (International Software Testing Qualifications Board) has announced the retirement of three certifications, effective 1 January 2027, as part of its ongoing commitment to maintaining a relevant, focused, and sustainable certification portfolio. The certifications being retired are: Supporting",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-announces-retirement-of-three-specialist-certifications-as-part-of-ongoing-portfolio-review/"
-        },
-        {
-          "t": "ISTQB® Launches Certified Tester Finance Testing certification",
-          "b": "Brussels, 27 May 2026 – The International Software Testing Qualifications Board (ISTQB®) today announced the release of the ISTQB® Certified Tester Finance Testing (CT-FT) Syllabus v1.0, a new Specialist certification syllabus for professionals involved in software testing and quality assurance with",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-launches-certified-tester-finance-testing-certification/"
-        },
-        {
-          "t": "ISTQB® Launches Certified Tester Quality in DevOps certification",
-          "b": "Brussels, 27 May, 2026 – The International Software Testing Qualifications Board (ISTQB®) announces the official release of its latest specialist-level certification: Certified Tester Quality in DevOps (CT-QDO). The ISTQB® CT-QDO certification equips professionals working in DevOps-based software de",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-launches-certified-tester-quality-in-devops-certification/"
-        },
-        {
-          "t": "ISTQB® Launches Advanced-Level Agile Tester Certification Reflecting Industry Maturity",
-          "b": "ISTQB® has released the Certified Tester Advanced Level Agile Tester (CTAL-AT) v2.0, marking a significant step forward in Agile testing certification. The new version elevates Agile tester certification from foundation-level awareness to advanced-level professional capability.  This is not a routin",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-launches-advanced-level-agile-tester-certification-reflecting-industry-maturity/"
-        },
-        {
-          "t": "ISTQB® Releases Certified Tester AI Testing (CT-AI) Syllabus Version 2.0",
-          "b": "The International Software Testing Qualifications Board (ISTQB®) has released the Certified Tester AI Testing (CT-AI) Syllabus Version 2.0, marking a significant update to its specialist certification in AI testing. As AI systems move into production across a wide range of industries, the expectatio",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-releases-certified-tester-ai-testing-ct-ai-syllabus-version-2-0/"
-        },
-        {
-          "t": "ISTQB® and iSAQB® Strengthen Collaboration in Software Testing and Software Architecture",
-          "b": "Memorandum of Understanding establishes the foundation for closer cooperation between software testing and software architecture On June 16, 2026, the International Software Testing Qualifications Board (ISTQB®) and the International Software Architecture Qualification Board (iSAQB®) signed a Memora",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-and-isaqb-strengthen-collaboration-in-software-testing-and-software-architecture/"
-        },
-        {
-          "t": "ISTQB® Announces Results of 2026 Executive Committee and Working Group Elections",
-          "b": "The International Software Testing Qualifications Board (ISTQB®) is pleased to announce the results of the Executive Committee, Working Group leadership, and Funnel Representative, held during the ISTQB® General Assembly in Mauritius on 17 April 2026. EXECUTIVE COMMITTEE ELECTION RESULTS ISTQB® conf",
-          "src": "International Software Testing Qualifications Board",
-          "u": "https://istqb.org/istqb-announces-results-of-2026-executive-committee-and-working-group-elections/"
+          "t": "No fresh items this run",
+          "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+          "src": "system"
         }
       ],
       "feed_section": "profession_field"
@@ -163,34 +108,42 @@
       "tags_section": "near_home",
       "items": [
         {
+          "t": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw - Yahoo Sports",
+          "b": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw  Yahoo Sports",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFI5VzNENUw5bE4tOVJIcnhjTzJtajIweHpvR2RNeDVwTjNTZmRLQ29YLURTS3k1dlA1MUJoWnZVSGdMYVFuZVkyTmFSY3FjNjNUUjNJNG51aTVPbGtYV0F3VEcxQlpYVkZuZzNQUVl4a0doN0RUeFBuZ3UxRzZGM0xhZkVjSlU2SmVnWWx5WG04YjQ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen - Sportsnet.ca",
+          "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkpDd3BBQllHZnVoRGhSUjRGMHRZd21fVjBuMUhqeUNMX2RGZ1BIUHhZaVpBc1loUFZxaFByeWpsM1ZIa01kVEt4cXVlZlh3SzZxMUtOTTZjMDVfdEIwZ1dvWnFZN0pXY3U1UllNNXd2ekQtWEVMM1VuMkk2UGRaSUZ2MXgtRC01SUFFZ2lhWS13ckNlWTk1TFBMT1VQbXRIOWlISFZGb1RPQQ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach - Bakersfield.com",
+          "b": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQU1CMmhnQVBZb1JhX2I4eEVrSGNIdjRXWlNQdFNWRWlIc1ZNbVYtc091em4ybEdwU09UUnpRdHlEQ2xnQmtuZHMzZzdPSjZsQWhPRW15a2tTc2xTeXhqVllia0gzLXRPZ0VCbDRqX05uc1gzdXVpWDJEMWc1alEwN2d2V1o0QllqSEVpY0RjYXFJalExSi1EbFdqOTgxX2pWcWE0QUdrN0d1QWhtOEhOQ0VqWnJTWnBCNjFUdHNSb2ZzUGZPbVpEQThEOHp3dXloQUVyNnRFcmJfNGZXS2VqMHNhXzJkNnZNVlBfdE1UNHZxRU1xdnk4?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Werder Bremen Host Struggling Gladbach in Bundesliga Matchday 11 - bsinews.id",
+          "b": "Werder Bremen Host Struggling Gladbach in Bundesliga Matchday 11  bsinews.id",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRTHdtMnRzcFdXcXMzVURzVm9aYnBzT0pJWGhyMUZpaElHRUpOaFZaYi1KNmxYMS1aZF9zX0tOaHp2ZVluVkJRZkJNMDVTSTN0ZVhwMzdSdGR6ZzFObFE?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
           "t": "Hundreds of ArianeGroup Workers Strike in Bremen - European Spaceflight",
           "b": "Hundreds of ArianeGroup Workers Strike in Bremen  European Spaceflight",
           "src": "\"Bremen, Germany\" - Google News",
           "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUp3NDZZZmlYMmhVSUtRd002cDBwZGs0RjZhRUZVd18zUlljcXdlVlhCZlRRRmk5ai12Vi1BNmVVMVZqXzRWQmFYTXh4akJZQXVaNk94VzVwMmVmR0U2dTM1aTctVWlHLW9wOWZ5bDNnbkVVbHlieXF5YjRmNFZJVEREVXk0b0l1?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "ANALYSIS | This is why Werder Bremen is No.1 in northern Germany - Yahoo Sports",
-          "b": "ANALYSIS | This is why Werder Bremen is No.1 in northern Germany  Yahoo Sports",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0Zkc3RHRWwydGVXWWd0SjJTbHM5NFRpaEhGanZxMk0yRnd0cmg5T2JyT28zbDlzdUNhd2dUdG04MXZMUjkzTVFjNXhjY3FkZVpmNk8yTnhmS0pPck9PRm82T2hVMHZFWmNZVUZWWlV1Tl9wOXBVQnAwSnR4WXJhRTZFNTEwcmM4SE9qOEln?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "BLG keeps Neustädter Hafen concession in Bremen - Heavy Lift & Project Forwarding International",
-          "b": "BLG keeps Neustädter Hafen concession in Bremen  Heavy Lift & Project Forwarding International",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlR4bVF2YUFUbHN5UU1qSVVWRjRwWF9uZ3pjMDBTRmNpbDh3X0FFQ3h3WUFBUHNlVEFHYlBhNFlveWdpNTFnWFdWUWRfU1dQclZKVkR1QnNLLUpjZEhuc19kN2tfRlR4cWhfb3VyY256eVVzSndNOGFCYlc5blhnMEoyenBtQ0xmQ3hqZmY0NHdHRXEybjFSaU9mM3Vzd0xvQXJpWnpIb0RHSERD?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Germany Bundesliga Soccer - Chronicle-Tribune",
-          "b": "Germany Bundesliga Soccer  Chronicle-Tribune",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9jTzBaMk51cldnQkZBbmtlWHJSVVE0X0FRTFBHdVpBUVVaT0ZrTGswLU9VVDJLN0RrRHA1TC0zMmpMc2RCa29NdnREb3pjZUN6SjRlOVNhaE1KUTJGRVBOaDNtLTNqSWd2Tmw0TF9LbHlReFVZRUVGTExwcWkyREg2X3VRVU5SUHpZX213RUduckhPRlZDRVZGTGo5dDVQNGNtdzBsT1Y4THJteWowM3lnaFMzcGtHRnNJ?oc=5",
           "tag": "Bremen",
           "rel": "home"
         },
@@ -209,6 +162,12 @@
           "u": null,
           "tag": "Surat",
           "rel": "interest"
+        },
+        {
+          "t": "📌 Injury-Time Strike Saves",
+          "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
+          "src": "insight",
+          "u": null
         }
       ],
       "chart": "near_home_flow"
@@ -228,23 +187,23 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "der Kollege",
-          "b": "<span class=\"jt\" data-g=\"lang_derkollege\">der Kollege</span> — the colleague <span class=\"gram\">(plural: -n)</span>",
-          "src": "Goethe B1 · p.55"
-        },
-        {
-          "t": "die Kollegin",
-          "b": "<span class=\"jt\" data-g=\"lang_diekollegin\">die Kollegin</span> — the colleague <span class=\"gram\">(plural: -nen)</span>",
-          "src": "Goethe B1 · p.55"
-        },
-        {
-          "t": "komisch",
-          "b": "<span class=\"jt\" data-g=\"lang_komisch\">komisch</span> — funny",
+          "t": "die Kommunikation",
+          "b": "<span class=\"jt\" data-g=\"lang_diekommunikation\">die Kommunikation</span> — the communication",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "kommen",
-          "b": "<span class=\"jt\" data-g=\"lang_kommen\">kommen</span> — come <span class=\"gram\">(kommt · kam · ist gekommen)</span>",
+          "t": "komplett",
+          "b": "<span class=\"jt\" data-g=\"lang_komplett\">komplett</span> — complete",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "kompliziert",
+          "b": "<span class=\"jt\" data-g=\"lang_kompliziert\">kompliziert</span> — complicated",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "der Kompromiss",
+          "b": "<span class=\"jt\" data-g=\"lang_derkompromiss\">der Kompromiss</span> — the compromise <span class=\"gram\">(plural: -e)</span>",
           "src": "Goethe B1 · p.56"
         }
       ]

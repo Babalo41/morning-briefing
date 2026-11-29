@@ -3038,5 +3038,37 @@
     "lang": "de-DE",
     "d": "Come",
     "w": "“Woher kommen Sie? – Aus Frankreich.”"
+  },
+  "lang_diekommunikation": {
+    "t": "die Kommunikation",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The communication",
+    "w": "“Die Kommunikation zwischen den Abteilungen ist gut.”"
+  },
+  "lang_komplett": {
+    "t": "komplett",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Complete",
+    "w": "“Ich habe den Termin komplett vergessen.”"
+  },
+  "lang_kompliziert": {
+    "t": "kompliziert",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Complicated",
+    "w": "“Er schreibt viel zu kompliziert.”"
+  },
+  "lang_derkompromiss": {
+    "t": "der Kompromiss",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The compromise",
+    "w": "“Alle wollen etwas anderes. Wir müssen einen Kompromiss finden.”"
   }
 }
