@@ -1,6 +1,226 @@
 window.EDITION_DATA = {
-  "generated_at": "2026-11-29T12:54:09.917819+01:00",
+  "generated_at": "2026-11-30T20:09:53.668642+01:00",
   "editions": [
+    {
+      "id": "2026-11-30",
+      "day": "Mon",
+      "dnum": "30",
+      "mon": "Nov",
+      "date": "Monday 30 November 2026",
+      "headline": "Briefing refreshed 20:09 Berlin time",
+      "stand": "Automatically rebuilt at 20:09 — 12 sections tracked.",
+      "blocks": [
+        {
+          "h": "Needs Attention",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "WXt/Sxv2ZWSxeaHlqHZlDVIUTW0J5+LbzI6hCt7X4oyYU4GeINLs0eDkr7pmNG5Df7jFSS3iCuQwoL0Cjx4HsrmrscHDlIyRkj+7AscCShtQ47nnX95on8qQ+6fp0+g3qbXKOO4se6V/nlVNl9FunhD/ZTvojxEFwG46EYdrYD7ojGPz7ONF",
+          "iv": "STOAo1AnptOpPOjg",
+          "salt": "yuKAlFcFRrfUqYT/qI2fKw=="
+        },
+        {
+          "h": "Weather",
+          "stats": [
+            {
+              "n": "5°",
+              "l": "right now"
+            }
+          ],
+          "items": [
+            {
+              "t": "Bremen: overcast, high 5°C",
+              "b": "Low 2°C, gusts to 24 km/h. 7-day outlook below.",
+              "src": "Open-Meteo"
+            }
+          ],
+          "chart": [
+            "wxtemp",
+            "wxrain"
+          ]
+        },
+        {
+          "h": "Week & Month Ahead",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "DohzA22nfDtt2ppQkveDswMciYyZsSucGdEMiOquq3mFxqnNXkhfgHAgwecMFjLlvJY01VC+6PLskGbI7V04aAFvup2F3KqKXo3+do+whojOoYy8NVZ5hQ48e3NhOGAwMrwKCSzvZ7E6MWcBZ8yBbf7K/PQwvuz2bET3",
+          "iv": "9QFOxmDhuJ28XxRL",
+          "salt": "DVrueAa8tyGsgh68s+yCWQ=="
+        },
+        {
+          "h": "Diabetes & Supplies",
+          "count": 2,
+          "encrypted": true,
+          "ciphertext": "aVGVth8nU5p0f3S514cdswLgQZlGkDqA2kjiNGyXvvgb4yI1LW/3auzPAQqIhh7Er1i8mfbh+JsQZ1o/58FaYHs8clJa2i3OeqHOgimCzUvdysVVCiJUKhYcWwV3ZYCDYE4RL+LNHMZhOiLEEVYpabSz2PohZo2O7lFwa8Ta9qtz68MXPIoyyinP3ba/ITzZlDTYXAkP+ZyaLTqi6x8D35s5KoIBOeFVvbiLu0K9b0nSt6SZTwbnQHQbHVDriKhq5C02lbNe9w5kYwl1dKp50bQM063MvjGRa6vZtIjwUPjuJXN1UmWn4llSCk4eiVYuApXdhBSQ",
+          "iv": "1d84bhHWI1u7HDnU",
+          "salt": "PFn554nO7GRqT07n0kI0Zg=="
+        },
+        {
+          "h": "Spending",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "w2zZQDqA45XNs7NDGb485uXVtAKWXbqF390fXkKjJXO1b2PAljmZuMUy8ezeIwZhCE3UoDzcwAvr7TLoWG2BMf60eYLQCyRz2ZVFiqe6LAg6YOKPMgUdTTNqJ84RRWrZsmeFZAPAryYoe00FatqugOz0oOPt9/KDrSoPhqOHpsPwl+6dm9ztPzgxGm3o0fQ1y1IyUy1Q4c/tleNq",
+          "iv": "+etl28mXOsJR7XqT",
+          "salt": "rU/6wdkNs8us+NRUxTkqzw=="
+        },
+        {
+          "h": "ISTQB & Software Testing",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "profession_field"
+        },
+        {
+          "h": "Defense Electronics & Secure Networking",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "work_industry"
+        },
+        {
+          "h": "Network & Systems Engineering",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "network_systems"
+        },
+        {
+          "h": "Jira, Xray & Confluence",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "test_tooling"
+        },
+        {
+          "h": "Near Home",
+          "tags_section": "near_home",
+          "items": [
+            {
+              "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
+              "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Watch Eintracht Frankfurt vs Werder Bremen - Fubo",
+              "b": "Watch Eintracht Frankfurt vs Werder Bremen  Fubo",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRWxxMi1kMkZwSDl3Xy1EaEwwRWJGNmd6ZE56aGJUbG1NT3VOUEU0U2dEQVZLSWt5bWdNT2ljX095V1QzYmdMeUFPWFhBRTRJNVpUUkRpVnIyTzNXV2lJ?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Tracking: Bhavnagar",
+              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Bhavnagar",
+              "rel": "family"
+            },
+            {
+              "t": "Tracking: Surat",
+              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Surat",
+              "rel": "interest"
+            },
+            {
+              "t": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw - Yahoo Sports",
+              "b": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw  Yahoo Sports",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFI5VzNENUw5bE4tOVJIcnhjTzJtajIweHpvR2RNeDVwTjNTZmRLQ29YLURTS3k1dlA1MUJoWnZVSGdMYVFuZVkyTmFSY3FjNjNUUjNJNG51aTVPbGtYV0F3VEcxQlpYVkZuZzNQUVl4a0doN0RUeFBuZ3UxRzZGM0xhZkVjSlU2SmVnWWx5WG04YjQ?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen - Sportsnet.ca",
+              "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkpDd3BBQllHZnVoRGhSUjRGMHRZd21fVjBuMUhqeUNMX2RGZ1BIUHhZaVpBc1loUFZxaFByeWpsM1ZIa01kVEt4cXVlZlh3SzZxMUtOTTZjMDVfdEIwZ1dvWnFZN0pXY3U1UllNNXd2ekQtWEVMM1VuMkk2UGRaSUZ2MXgtRC01SUFFZ2lhWS13ckNlWTk1TFBMT1VQbXRIOWlISFZGb1RPQQ?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach - Bakersfield.com",
+              "b": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQU1CMmhnQVBZb1JhX2I4eEVrSGNIdjRXWlNQdFNWRWlIc1ZNbVYtc091em4ybEdwU09UUnpRdHlEQ2xnQmtuZHMzZzdPSjZsQWhPRW15a2tTc2xTeXhqVllia0gzLXRPZ0VCbDRqX05uc1gzdXVpWDJEMWc1alEwN2d2V1o0QllqSEVpY0RjYXFJalExSi1EbFdqOTgxX2pWcWE0QUdrN0d1QWhtOEhOQ0VqWnJTWnBCNjFUdHNSb2ZzUGZPbVpEQThEOHp3dXloQUVyNnRFcmJfNGZXS2VqMHNhXzJkNnZNVlBfdE1UNHZxRU1xdnk4?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty - cwibc.co.id",
+              "b": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty  cwibc.co.id",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M0lCa2RtanRucDJ2ZkRtcDY3NFpYcGgtbGRKajhxenRONHB2Q043YWVBQzUwWTBCRk9fN2JVNGYyR2tLM2dYbWlBM1BoZnZGWWI1eVFhaTdXdlpwQ1E3UFNIM3JQSDA?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "📌 Injury-Time Strike Saves",
+              "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
+              "src": "insight",
+              "u": null
+            }
+          ],
+          "chart": "near_home_flow"
+        },
+        {
+          "h": "World & Knowledge",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "world_and_knowledge"
+        },
+        {
+          "h": "Language Practice",
+          "items": [
+            {
+              "t": "die Konferenz",
+              "b": "<span class=\"jt\" data-g=\"lang_diekonferenz\">die Konferenz</span> — the conference <span class=\"gram\">(plural: -en)</span>",
+              "src": "Goethe B1 · p.56"
+            },
+            {
+              "t": "die Konfitüre",
+              "b": "<span class=\"jt\" data-g=\"lang_diekonfitüre\">die Konfitüre</span> — the jam <span class=\"gram\">(plural: -n)</span>",
+              "src": "Goethe B1 · p.56"
+            },
+            {
+              "t": "der Konflikt",
+              "b": "<span class=\"jt\" data-g=\"lang_derkonflikt\">der Konflikt</span> — the conflict <span class=\"gram\">(plural: -e)</span>",
+              "src": "Goethe B1 · p.56"
+            },
+            {
+              "t": "der König",
+              "b": "<span class=\"jt\" data-g=\"lang_derkönig\">der König</span> — the king <span class=\"gram\">(plural: -e)</span>",
+              "src": "Goethe B1 · p.56"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-29",
       "day": "Sun",
@@ -7476,292 +7696,6 @@ window.EDITION_DATA = {
           ]
         }
       ]
-    },
-    {
-      "id": "2026-10-30",
-      "day": "Fri",
-      "dnum": "30",
-      "mon": "Oct",
-      "date": "Friday 30 October 2026",
-      "headline": "Briefing refreshed 05:00 Berlin time",
-      "stand": "Automatically rebuilt at 05:00 — 12 sections tracked.",
-      "blocks": [
-        {
-          "h": "Needs Attention",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "zWkbieyMpvnfw+HrtWyovRn1tO6Tf1tX17r4/CKRgC0R/Zb6eAnhIucsrfy8OEY4ZDygS3bRDxbBL8o1k6x/Lrcni5ZGEcLPheYWj4yKSAalIfhwydomFvtwRMy7X+NNVbfCrIFb3uI54uCmb8yP29RQAikayZt4SCPV7V12ktmyF33945Rl",
-          "iv": "GACrlUIdNJqaC9VS",
-          "salt": "eF0HA6D3LF1cssn1bA1UQA=="
-        },
-        {
-          "h": "Weather",
-          "stats": [
-            {
-              "n": "6°",
-              "l": "right now"
-            }
-          ],
-          "items": [
-            {
-              "t": "Bremen: fog, high 12°C",
-              "b": "Low 6°C, gusts to 12 km/h. 7-day outlook below.",
-              "src": "Open-Meteo"
-            }
-          ],
-          "chart": [
-            "wxtemp",
-            "wxrain"
-          ]
-        },
-        {
-          "h": "Week & Month Ahead",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "Q7MfJb62eSCRB70jCsLpdJ46gz8khoRKLPtRfIPbklY+FfFDiHm6phnvDkG3giTUbZKTqPzB3BMGJw5nVmse4HLyVILoyY1fzCOB6uJZVii00t2GN65C6VlS0Gqtyr73MnbmF8YwLvXB6Qc6GfsZMz1WT0/c/518HaeI",
-          "iv": "5Hi8vPWN55Iw0Keq",
-          "salt": "YymH+g+vRcKk2ETa7jtTPg=="
-        },
-        {
-          "h": "Diabetes & Supplies",
-          "count": 2,
-          "encrypted": true,
-          "ciphertext": "J7Zdul811Z+Ls/9rDAQhi69Ir2GB7bTuVdG09nS1KJKd391VhU/FTJCDjlztXaLFm7BMx7jRhIulK+nMpuvgjEvmGsp8ax0MA9nK92sQEqqjKpl+8aKPDbK5cE5UVSsIVq9anCE+EEi8zTsCLa+xgjLyCPzp9V8hV+bzIUl4jfK5FvMSEHnIHQLAHoWdcT9zzK4hmSE/foIPhn69ryoKvQtoz4A8M37uhUBqxERCWhUouXrD+uNESnzzGuXgIAqHQDAGCw/Y1qjVoCqSL1T/Vm4pyvQHrYayBDzlpfeKacz+xa03sK6asCbcBIyeUz+E4n7d2VKB",
-          "iv": "e+vTEjf5IKAt27xM",
-          "salt": "d1qFQk2vbgRgMpdeJ3irXA=="
-        },
-        {
-          "h": "Spending",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "8olpwNzkgKocEI8pseK/p0F0YCluMTmBm0We6C1QEzw7RptNKaW0rwSWk72B93eRV2DTatq08zZOZv3lEXmJuVyO9/SfEWgqE7w3PCKsV1Nvk/WZ8MSU5xLQ1Z7gTTFVsM1Ia9M4cn4Sns9hm5bu/CSsBk+t1DTF8JtuAvhimLdK5AHH17RuFzpQTZdoHshk7F8oP1DFzz+YbLVZ",
-          "iv": "JXukO1NGZwEWk3lX",
-          "salt": "2UffJama6vRP450IruxW+g=="
-        },
-        {
-          "h": "ISTQB & Software Testing",
-          "items": [
-            {
-              "t": "📌 Istqb® Certified Tester",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI).",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "📌 Istqb® Testing Recognizes",
-              "b": "At a ceremony following the ISTQB® General Assembly meeting in Copenhagen, Denmark, Janet Gregory, internationally recognized author, speaker, and thought leader in software quality and agile testing, was honored with the ISTQB® Software Testing Excellence Award. The ISTQB® Software Testing Exce",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Finance Testing certification",
-              "b": "Brussels, 27 May 2026 – The International Software Testing Qualifications Board (ISTQB®) today announced the release of the ISTQB® Certified Tester Finance Testing (CT-FT) Syllabus v1.0, a new Specialist certification syllabus for professionals involved in software testing and quality assurance with",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-finance-testing-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Quality in DevOps certification",
-              "b": "Brussels, 27 May, 2026 – The International Software Testing Qualifications Board (ISTQB®) announces the official release of its latest specialist-level certification: Certified Tester Quality in DevOps (CT-QDO). The ISTQB® CT-QDO certification equips professionals working in DevOps-based software de",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-quality-in-devops-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Advanced-Level Agile Tester Certification Reflecting Industry Maturity",
-              "b": "ISTQB® has released the Certified Tester Advanced Level Agile Tester (CTAL-AT) v2.0, marking a significant step forward in Agile testing certification. The new version elevates Agile tester certification from foundation-level awareness to advanced-level professional capability.  This is not a routin",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-advanced-level-agile-tester-certification-reflecting-industry-maturity/"
-            },
-            {
-              "t": "ISTQB® Releases Certified Tester AI Testing (CT-AI) Syllabus Version 2.0",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released the Certified Tester AI Testing (CT-AI) Syllabus Version 2.0, marking a significant update to its specialist certification in AI testing. As AI systems move into production across a wide range of industries, the expectatio",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-releases-certified-tester-ai-testing-ct-ai-syllabus-version-2-0/"
-            },
-            {
-              "t": "ISTQB® Certified Tester – Testing with Generative AI (CT-GenAI) Press Release",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI). This cutting-edge certification equips testing professionals with the knowledge and skills t",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-certified-tester-specialist-level-testing-with-generative-ai-ct-genai-press-release/"
-            },
-            {
-              "t": "ISTQB® and iSAQB® Strengthen Collaboration in Software Testing and Software Architecture",
-              "b": "Memorandum of Understanding establishes the foundation for closer cooperation between software testing and software architecture On June 16, 2026, the International Software Testing Qualifications Board (ISTQB®) and the International Software Architecture Qualification Board (iSAQB®) signed a Memora",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-and-isaqb-strengthen-collaboration-in-software-testing-and-software-architecture/"
-            },
-            {
-              "t": "ISTQB® Announces Results of 2026 Executive Committee and Working Group Elections",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) is pleased to announce the results of the Executive Committee, Working Group leadership, and Funnel Representative, held during the ISTQB® General Assembly in Mauritius on 17 April 2026. EXECUTIVE COMMITTEE ELECTION RESULTS ISTQB® conf",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-results-of-2026-executive-committee-and-working-group-elections/"
-            },
-            {
-              "t": "ISTQB® Announces Minor Update to Certified Tester Testing with Generative AI (CT-GenAI)",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The update introduces targeted corrections, some terminology updates, and minor clarifications a",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-minor-update-to-certified-tester-testing-with-generative-ai-ct-genai/"
-            }
-          ],
-          "feed_section": "profession_field"
-        },
-        {
-          "h": "Defense Electronics & Secure Networking",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "work_industry"
-        },
-        {
-          "h": "Network & Systems Engineering",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "network_systems"
-        },
-        {
-          "h": "Jira, Xray & Confluence",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "test_tooling"
-        },
-        {
-          "h": "Near Home",
-          "tags_section": "near_home",
-          "items": [
-            {
-              "t": "Germany Dachshund Art Exhibition - Goshen News",
-              "b": "Germany Dachshund Art Exhibition  Goshen News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONzBveVNvVDhPbU9xZjVOQ2RqLV9jaU9CejUzV2VtMXFzYWE0VFN3ZDR1WkpjZFNDajRhZEVaR2lvcURHZEZRbFNxSXVhdHlNMjNETktVeUtkeTRzODQxLTFzQXVPWHBPS1hDbjd4M0F1Y1Jjb3R4SEh0ZnVwdkw0c3FRYWpEZHFrWnhKRU5vTzY1ck4xTm9aWEdVTVpmMjFJc0g2REdlTXlYUkI4Ymw0eGl5QVB5VkNOakdFdWRBeFhJeTMz?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Germany Dachshund Art Exhibition - The Batesville Daily Guard",
-              "b": "Germany Dachshund Art Exhibition  The Batesville Daily Guard",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2RLcUM2UFFnRWZFdk83dWZJYU85X21mLUZFTnBzbGRraHMzMlR6RHJJTGNpYVBrTHhPdnlyWi1WSEVqQ3JxLV9pVzY2cWRrdEpiRjBIcWVoN3o5ams4Z0M2eF9UMlNnMHRpWFRLWmZVd25lQUtkYVhyYi1sWmhPbmFRWHhHWmgzSGI2VFNod3R4WHM1UUxXZUhtdDFoTHpoSm1OU2ZYalpSWktpcGF5Y09acl9JZDVyX1hN?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Germany Dachshund Art Exhibition - The Killeen Daily Herald",
-              "b": "Germany Dachshund Art Exhibition  The Killeen Daily Herald",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFFjai04MHZHR01oaDlfaU5ZS3drbDcxUFNDcEVLM1lVemlZM1VFeFNDaGxLcHBzRy02elJxSENrY3hhb1ViUUtLVzFpVkN6QUx4MDMyZlRVaFd6V0VBclVfR3d2SkxLUW9veTdpMjJzZHVpTlI4cnlXZGNLN2Zid0dvdGF1MkhmejNRcU1yNlI4eUxzYmdmVEF2SEJ3V0tnYWI5Mnd5Z18tanhVeDUyXzA2SQ?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Germany Dachshund Art Exhibition - dailyrecordnews.com",
-              "b": "Germany Dachshund Art Exhibition  dailyrecordnews.com",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEtsT1Qxd2VrNThtazNMbmV2dkxHUm51QmVCbDVzM2ZPMFE5VnNPWWdwT0VmdjN3NjRNc085YXV0aWVXMTk4RWM5dzZ4dEhUN3JkYVhTOW5QLS1BSk44U0l1NkdIdkFxZUY5enVYaFNEWWpoZ3ZEV01saUN2LVdOenFmQTNGZlk1Y28tZW11M25telJFMnhEWDZPT3RwUWx4UGY1ZlZkcV9jOHNFN0NXWEZ6VHhuaHBtZUVqcWdNcS15THBubGF2NmpGR0F5cFk?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Werder Bremen - Hoffenheim - Flashscore.com",
-              "b": "Werder Bremen - Hoffenheim  Flashscore.com",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2hmUV9EcVoyUktOR3QybGZjVl9BbzQ0MFJ3M2xiYTc1YjhYMXJVMWRzWkFlaVpiNFc4VFA2OE85RHluSzVPd0VDemh3UG5KTV9hU21zV2tUcnJiTUphYTdSLWlBeTRBNnYwcEZCbkxWNEpwM1FSRFNPN0RNNl95SFRlSEt0M1dHSDNDckhR?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Borussia Dortmund 3-2 Werder Bremen: Player ratings as BVB advance into the third round of German Cup - BVB Buzz",
-              "b": "Borussia Dortmund 3-2 Werder Bremen: Player ratings as BVB advance into the third round of German Cup  BVB Buzz",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREwwQ3hJbEpjTE5mRFA5eXBqS1JwWEU3ZWxaczdrQjgtY3kwcGFlS0dIZkdXNHFnMzg1UjlBQVpPU0JYNU1XbUhQblJXelRCT0FwYmg3ek5PSnBvM3pnMlM4QnZOUzJVU1BTOGNFWHM4dlVRMHI1LW51TXVJVEtnaEFWTUQ5ckRXYTg3aFRfRWRlc19KWVRneXhxNW1tc2RJSDdpcDQ2UWJneXpmOVNvQzFwbWdWdXVZQ1hyeGRLNjdTbTR2c1BwVzFnSGllUQ?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "PODCAST | Matchday 7 review - Gladbach finally win, Werder Bremen go marching on, plus more - Get German Football News",
-              "b": "PODCAST | Matchday 7 review - Gladbach finally win, Werder Bremen go marching on, plus more  Get German Football News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXQ2d1RhSEF4MEpuak9FaVNkQWtYOUV5YkhTSXhzWmpqNG00NTJmakFsazB0dU1HYXhQS0tpTGRYRjlLOXl1NWVjejNTTHMzbEYzeTZxLWRWUS1UTXZxRnA0Q0xfUTl6bmNrQ0U1Szl0aFR6Q292WlVXYW42eXlNU1A1VmNaWlB5US1jNnVfVVdCUHNrcjh6S01KdWtPQTlYY05uNkFhelZLbU1EQzRMV1ppWDFrWC1KNXNKQ05QQjI?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Dortmund edge Bremen in German Cup - The Express Tribune",
-              "b": "Dortmund edge Bremen in German Cup  The Express Tribune",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOSUZvM3A5bUJVQUJ1YTZ4UzQ1UG8wQlpTckRRR1dDSUlNZU1ZVXRMSHZPa3A5QkhDSHprQlI0M1RwMUw4MkxldGdzOWRPMERkWU1rS3BWRmZTQXdEakNCZEV2cUVxNjB4RWhjVUdWWUR0dERvSFh2TXNkY9IBgwFBVV95cUxPcjFwTTUtYWl4TzVqTzloQ0VyeU9rYmltT1hWQzJkalZNSDN4eGZENHVXUGMyTXVxRzhZYkk1NnJTLUVXTVJ3Y2puVk1BcVNjLWxLRUFsU293eF9GeEpSaGNxVGxSVHdUOGFUenp1NGM4ejlxVUxmMGU2NEcta1dMSndKOA?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Tracking: Bhavnagar",
-              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Bhavnagar",
-              "rel": "family"
-            },
-            {
-              "t": "Tracking: Surat",
-              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Surat",
-              "rel": "interest"
-            }
-          ],
-          "chart": "near_home_flow"
-        },
-        {
-          "h": "World & Knowledge",
-          "items": [
-            {
-              "t": "Death of US actress Hayden Panettiere ruled accidental, ending local police probe",
-              "b": "The Heroes and Nashville star died in August from the toxic effects of fentanyl, Xanax and several other drugs.",
-              "src": "BBC News",
-              "u": "https://www.bbc.co.uk/news/articles/c6lylxjkkp0vo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "feed_section": "world_and_knowledge"
-        },
-        {
-          "h": "Language Practice",
-          "items": [
-            {
-              "t": "das Interview",
-              "b": "<span class=\"jt\" data-g=\"lang_dasinterview\">das Interview</span> — the interview <span class=\"gram\">(plural: -s)</span>",
-              "src": "Goethe B1 · p.52"
-            },
-            {
-              "t": "inzwischen",
-              "b": "<span class=\"jt\" data-g=\"lang_inzwischen\">inzwischen</span> — meanwhile",
-              "src": "Goethe B1 · p.52"
-            },
-            {
-              "t": "irgendein",
-              "b": "<span class=\"jt\" data-g=\"lang_irgendein\">irgendein</span> — any",
-              "src": "Goethe B1 · p.52"
-            },
-            {
-              "t": "irgendwann",
-              "b": "<span class=\"jt\" data-g=\"lang_irgendwann\">irgendwann</span> — at some point",
-              "src": "Goethe B1 · p.52"
-            }
-          ]
-        }
-      ]
     }
   ],
   "glossary": {
@@ -10836,22 +10770,54 @@ window.EDITION_DATA = {
       "lang": "de-DE",
       "d": "The compromise",
       "w": "“Alle wollen etwas anderes. Wir müssen einen Kompromiss finden.”"
+    },
+    "lang_diekonferenz": {
+      "t": "die Konferenz",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The conference",
+      "w": "“Die Konferenz findet in Raum 19 statt.”"
+    },
+    "lang_diekonfitüre": {
+      "t": "die Konfitüre",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The jam",
+      "w": "“Bring bitte noch ein Glas Konfitüre mit.”"
+    },
+    "lang_derkonflikt": {
+      "t": "der Konflikt",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The conflict",
+      "w": "“Das ist ein alter Konflikt.”"
+    },
+    "lang_derkönig": {
+      "t": "der König",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The king",
+      "w": "“Der spanische König ist in Deutschland zu Besuch.”"
     }
   },
   "charts": {
     "wxtemp": {
       "kind": "line",
-      "title": "10° is the high point this week in Bremen",
+      "title": "8° is the high point this week in Bremen",
       "sub": "Bremen, daily maximum temperature, °C",
       "source": "Open-Meteo",
       "xlabels": [
-        "11-29",
         "11-30",
         "12-01",
         "12-02",
         "12-03",
         "12-04",
-        "12-05"
+        "12-05",
+        "12-06"
       ],
       "yticks": [
         0,
@@ -10867,31 +10833,31 @@ window.EDITION_DATA = {
           "pts": [
             [
               0,
-              2.7
+              4.9
             ],
             [
               1,
-              6.0
-            ],
-            [
-              2,
-              5.0
-            ],
-            [
-              3,
-              10.0
-            ],
-            [
-              4,
-              9.9
-            ],
-            [
-              5,
               5.9
             ],
             [
+              2,
+              7.5
+            ],
+            [
+              3,
+              6.9
+            ],
+            [
+              4,
+              1.3
+            ],
+            [
+              5,
+              0.0
+            ],
+            [
               6,
-              2.0
+              5.0
             ]
           ]
         }
@@ -10899,59 +10865,59 @@ window.EDITION_DATA = {
     },
     "wxrain": {
       "kind": "bar",
-      "title": "Rain chances peak at 90% this week in Bremen",
+      "title": "Rain chances peak at 35% this week in Bremen",
       "sub": "Bremen, chance of precipitation, %",
       "source": "Open-Meteo",
       "catW": 76,
       "rows": [
         {
-          "k": "11-29",
-          "v": 90,
-          "lab": "90%",
-          "hero": true,
-          "tip": "3°C, Light rain"
-        },
-        {
           "k": "11-30",
-          "v": 0,
-          "lab": "0%",
+          "v": 15,
+          "lab": "15%",
           "hero": false,
-          "tip": "6°C, Light drizzle"
+          "tip": "5°C, Light rain"
         },
         {
           "k": "12-01",
-          "v": 4,
-          "lab": "4%",
-          "hero": false,
-          "tip": "5°C, Overcast"
-        },
-        {
-          "k": "12-02",
-          "v": 76,
-          "lab": "76%",
-          "hero": false,
-          "tip": "10°C, Light rain"
-        },
-        {
-          "k": "12-03",
-          "v": 80,
-          "lab": "80%",
-          "hero": false,
-          "tip": "10°C, Overcast"
-        },
-        {
-          "k": "12-04",
-          "v": 2,
-          "lab": "2%",
+          "v": 0,
+          "lab": "0%",
           "hero": false,
           "tip": "6°C, Overcast"
         },
         {
-          "k": "12-05",
-          "v": 19,
-          "lab": "19%",
+          "k": "12-02",
+          "v": 35,
+          "lab": "35%",
+          "hero": true,
+          "tip": "8°C, Light rain"
+        },
+        {
+          "k": "12-03",
+          "v": 35,
+          "lab": "35%",
+          "hero": true,
+          "tip": "7°C, Light rain"
+        },
+        {
+          "k": "12-04",
+          "v": 0,
+          "lab": "0%",
           "hero": false,
-          "tip": "2°C, Overcast"
+          "tip": "1°C, Rime fog"
+        },
+        {
+          "k": "12-05",
+          "v": 2,
+          "lab": "2%",
+          "hero": false,
+          "tip": "0°C, Rime fog"
+        },
+        {
+          "k": "12-06",
+          "v": 10,
+          "lab": "10%",
+          "hero": false,
+          "tip": "5°C, Light rain"
         }
       ]
     },
@@ -10977,7 +10943,7 @@ window.EDITION_DATA = {
         {
           "from": "tag_bremen",
           "to": "src_bremen_germany_google_news",
-          "v": 5
+          "v": 6
         }
       ]
     }
@@ -10992,11 +10958,6 @@ window.EDITION_DATA = {
           "t": "The Roland and the Town Musicians",
           "key": "Bremen's two civic symbols are a 600-year-old free-speech monument and a fairy tale about refusing retirement.",
           "b": "<p>The Bremen Roland, carved in 1404, stands in the market square facing the cathedral — a statue of the legendary knight Roland holding a sword and shield, a symbol of the city's independence from local bishops and princes. It's the largest and oldest of the dozens of Roland statues across northern Europe, and UNESCO listed it as a World Heritage Site in 2004.</p> <p>A few steps away is the bronze Town Musicians of Bremen statue — donkey, dog, cat, and rooster stacked on each other's backs — from the Brothers Grimm tale about four aging animals who set off to become musicians rather than be discarded. Tourists rub the donkey's front legs for luck; centuries of hands have worn the bronze gold there.</p> <p class=\"rem\"><b>Worth holding onto</b>Neither statue depicts anything that actually happened in the story it references — the Town Musicians never made it to Bremen in the tale. Both are about what the city wanted to say about itself, not a record of an event.</p>\n"
-        },
-        {
-          "t": "The Hanseatic League, and why Bremen still says it",
-          "key": "Bremen's official name — Free Hanseatic City of Bremen — is a title it has held for 800 years.",
-          "b": "<p>The Hanseatic League was a confederation of merchant guilds and market towns across northern Europe, active roughly 1200-1800, that coordinated trade routes, standardized weights, and occasionally fielded its own armies and navies. Bremen joined in 1358 and never really let the branding go.</p> <p>Practically, membership meant shared trading posts (Kontors) in cities like London, Bergen, and Novgorod, and mutual defense against piracy and tolls. The League had no permanent capital, army, or constitution — it worked through periodic assemblies (Hansetage) and shared interest, which made it resilient but also why it eventually dissolved as nation-states centralized power.</p> <p class=\"rem\"><b>Worth holding onto</b>Bremen and Hamburg are the two German city-states that kept the \"Hanseatic\" title formally in their names — it's a status marker, not a decoration.</p>\n"
         }
       ]
     },
@@ -11034,6 +10995,11 @@ window.EDITION_DATA = {
           "t": "1947: the state that voted",
           "key": "Junagadh's ruler chose Pakistan. The people were asked, and chose otherwise.",
           "b": "<p>At independence the princely states had to accede to India or Pakistan. Junagadh's Nawab, ruling a Hindu-majority state with no land border with Pakistan, acceded to Pakistan in August 1947.</p> <p>The decision collapsed. Neighbouring states objected, an alternative provisional government formed, administration broke down, and the Nawab left for Karachi. Indian forces moved in, and in February 1948 a plebiscite was held: the vote for India was overwhelming, reported at over 99 per cent.</p> <p>The princely states were then merged into a new Saurashtra State in 1948, with Rajkot as its capital. That state was absorbed into Bombay State in 1956, and when Bombay was split on linguistic lines in 1960, Saurashtra became part of the new state of Gujarat — where it remains.</p> <p class=\"rem\"><b>Worth holding onto</b>Junagadh is one of the very few accession disputes settled by an actual popular vote, which is why it still gets cited in arguments about Kashmir.</p>\n"
+        },
+        {
+          "t": "The last lions on earth",
+          "key": "Every wild Asiatic lion alive is descended from a Saurashtra population that fell to a few dozen.",
+          "b": "<p>Lions once ranged from Greece through Mesopotamia to eastern India. By the late 19th century hunting had reduced the Asiatic lion to a single population in the Gir forest of Saurashtra, at one point down to a few dozen animals — saved largely because the Nawab of Junagadh banned hunting them on his land.</p> <p>The recovery has been remarkable. The 16th census in 2025 counted 891 lions in Gujarat, up from 674 five years earlier — a rise of about 32 per cent. But the striking finding is distribution: the majority now live <i>outside</i> the protected areas, in farmland, coastal scrub and near villages across the peninsula.</p> <p>That success creates its own problem. A single population in one region is one epidemic or one cyclone away from catastrophe — a canine distemper outbreak killed lions here in 2018 — and coexistence with farmers is now the central management question rather than poaching.</p>\n"
         }
       ]
     },
@@ -11061,6 +11027,11 @@ window.EDITION_DATA = {
           "t": "Why small samples lie louder than large ones",
           "key": "A small study is not just less certain — it is far more likely to show an impressively large effect that is pure noise.",
           "b": "<p>Flip a fair coin four times and getting three heads (75%) is unremarkable — it happens nearly a quarter of the time. Flip it four hundred times and getting 300 heads (also 75%) would be extraordinary, essentially impossible for a fair coin. Same percentage, wildly different meaning, because sample size changes everything about how much a given result should move your belief.</p> <p>This is why small studies routinely produce the flashiest headlines. A study of twelve people finding a supplement \"boosts memory by 40%\" sounds dramatic. A study of twelve thousand people finding a 2% effect sounds boring. The twelve-person study is almost always the less trustworthy one, precisely because small samples have enormous random swing built in — and a result only makes it into a headline if it happened to swing far from zero. This is one root of the <b>replication crisis</b> that has hit psychology and nutrition science particularly hard over the past fifteen years: striking small-sample results got published and publicised, then quietly failed to reproduce at scale.</p> <p>There is a direct analogue in test engineering. Running a flaky test three times and seeing it pass all three tells you almost nothing about its real pass rate — three data points cannot distinguish a 95%-reliable test from a 70%-reliable one. Confidence in a pass rate requires enough runs that the noise has a chance to average out, which is precisely why CI systems that track flake rate use rolling windows of hundreds of runs rather than a handful.</p> <p>The general rule, sometimes called the <b>law of large numbers</b> when stated properly: as a sample grows, its average gets closer and more reliably close to the true underlying value. Small samples do not just have wider error bars — they are disproportionately likely to be the ones you hear about, because extreme results are the ones that get shared.</p> <p class=\"rem warn\"><b>The tell</b>Whenever a striking result comes with an oddly specific but small sample size — \"in a study of 14 participants\" — treat the size itself as the headline, and the effect as provisional until someone runs it on hundreds.</p>\n"
+        },
+        {
+          "t": "p-values and the significance trap",
+          "key": "'Statistically significant' does not mean important, and it does not mean the effect is even real.",
+          "b": "<p>A <b>p-value</b> answers one narrow question: if there were truly no effect at all, how surprising would data this extreme be? A p-value under 0.05 — the conventional cutoff for \"statistically significant\" — means results this striking would show up by pure chance less than 5% of the time if nothing real were going on. That is all it means. It says nothing about how large or important the effect is, and it is not the probability that the finding is true.</p> <p>Two consequences follow, and both are widely misunderstood even by people who use the term professionally. First: with a large enough sample, even a genuinely trivial effect becomes \"statistically significant,\" because tiny true effects still stop looking like pure chance once you have enough data. A drug that lowers blood pressure by an amount too small to matter clinically can still produce an impressive-looking p-value in a trial of 50,000 people. Significant is not the same question as significant to you.</p> <p>Second, and more damaging: if you test twenty unrelated hypotheses, roughly one of them will cross the 5% threshold by chance alone, with no real effect behind it at all. This is <b>p-hacking</b>, and it does not require dishonesty — a researcher who tries several ways of slicing the data, several subgroups, several endpoints, and reports the one that \"worked\" has, often without meaning to, run the twenty-hypothesis lottery and kept the one winning ticket. It is a major contributor to results that make headlines and then vanish on replication.</p> <p>The testing-world parallel is direct. Run a flaky test suite against twenty unrelated code changes and, by chance, one or two will show a test failure that looks correlated with the change but is not — pure coincidence dressed up as a regression. The fix in both fields is the same discipline: decide what you are testing for before you look at the data, and be honest that combing through results afterward for anything that looks significant will always find something, whether or not anything real is there.</p> <p class=\"rem\"><b>Worth holding onto</b>Ask two questions of any \"statistically significant\" finding: significant compared to how large an effect, and was this the one hypothesis being tested, or the one that survived out of many?</p>\n"
         }
       ]
     },
@@ -11109,11 +11080,6 @@ window.EDITION_DATA = {
           "t": "The Anmeldung is the key to everything else",
           "key": "Germany treats your registered address as your civic identity. Almost nothing works until it exists.",
           "b": "<p>Most countries treat your address as a detail. Germany treats it as the anchor of your legal existence, through a system called the Meldepflicht — a duty to register — that traces back to the 19th century and is now governed by the Bundesmeldegesetz.</p> <p>You are legally required to register within two weeks of moving in. In practice appointments are scarce enough in most cities that the deadline is treated with some flexibility, but the obligation is real and late registration can technically be fined.</p> <p>What it unlocks is the reason it matters. Your <b>Steuer-ID</b> is issued off the back of it, and without one your employer must tax you in the punitive emergency class. Banks verify your address against the register. Health insurers, the Kindergeld office, the vehicle registration office and the immigration authority all key off it. Broadcasting fee liability starts from it. So does your eligibility to vote in local elections.</p> <p>The single document that decides whether the appointment works is the <span class=\"jt\" data-g=\"wgb\">Wohnungsgeberbestätigung</span> — your landlord's signed confirmation that you actually moved in on a stated date. It became mandatory in 2015 precisely because people had been registering at addresses they never occupied. The counter cannot waive it.</p> <p>Bring the confirmation, your passport, and the rental contract as backup. Ask for a <span class=\"jt\" data-g=\"meldebescheinigung\">Meldebescheinigung</span> while you are there — a couple of copies, since you will be asked for one.</p> <p class=\"rem\"><b>Worth holding onto</b>Registration is not one-and-done. Every move requires a new Anmeldung, and leaving Germany requires an Abmeldung — deregistration — which is what stops broadcasting fees and tax obligations from following you.</p>\n"
-        },
-        {
-          "t": "How German health insurance actually works",
-          "key": "It is not one system but two, and which one you are in shapes your finances for decades.",
-          "b": "<p>Germany runs statutory insurance (gesetzliche Krankenversicherung, GKV) alongside private insurance (private Krankenversicherung, PKV). Roughly nine in ten people are in the statutory system.</p> <p><b>GKV</b> charges a percentage of gross income up to a ceiling, split roughly evenly between you and your employer, plus a supplementary rate that varies by fund. The important consequence: your contribution has nothing to do with your health, age or risk. It is a solidarity system — the healthy subsidise the sick, and the well-paid subsidise everyone else.</p> <p>The feature that matters most for you personally is <b>Familienversicherung</b>. A spouse without their own significant income is covered under your membership at no additional premium. Not a discount — no extra contribution at all. For a couple where one partner has newly arrived and is not yet working, this is a substantial piece of financial machinery, and it needs to be actively applied for rather than granted automatically.</p> <p><b>PKV</b> prices by individual risk instead. It is frequently cheaper for a young, healthy, well-paid person, and it covers each person separately — a spouse and each child needs their own policy and premium. Premiums also rise with age rather than falling. Switching back to GKV later is difficult by design, and generally impossible after 55.</p> <p>You are only permitted to choose PKV if you are self-employed, a civil servant, or earning above the annual compulsory insurance threshold. Below that, GKV is not optional.</p> <p class=\"rem warn\"><b>The decision that is hard to undo</b>PKV looks attractive when you are young, single and healthy, and expensive when you are older with a family. The one-way door — the difficulty of returning to GKV — is the part people underweight, and it is the reason to think about family plans before switching, not after.</p>\n"
         }
       ]
     },
@@ -11126,11 +11092,6 @@ window.EDITION_DATA = {
           "t": "What happens when you send money to India",
           "key": "Banks do not move money across borders. They move messages, and settle up separately.",
           "b": "<p>The mental model most people carry — money travelling from one country to another — is wrong, and understanding the real mechanism explains every fee and delay you have ever paid.</p> <p>Your German bank does not have an account at your Indian bank. What it has is a relationship with a larger bank, which has a relationship with another, which eventually reaches one that does hold an account with the receiving bank. This is <b>correspondent banking</b>. A message travels down that chain over <span class=\"jt\" data-g=\"swift\">SWIFT</span>, and each institution debits and credits accounts it already holds. No money crosses a border. Balances are rewritten at each hop.</p> <p>That is why a traditional transfer takes days, why it can arrive short, and why nobody can tell you exactly where it is: three or four institutions each touched it, and each may have taken a fee.</p> <p>Services like Wise work differently. They hold money in both countries. When you send euros, they take your euros into their European pool and pay out rupees from their Indian pool — the two never meet. What crosses the border is an instruction, and periodically the pools are rebalanced in bulk. That is the whole trick, and it is why it is faster and cheaper.</p> <p>On the Indian side the money lands on one of three rails. <span class=\"jt\" data-g=\"neft\">NEFT</span> settles in batches through the day, no upper limit. RTGS is real-time and used for large sums. IMPS is instant and runs around the clock.</p> <p class=\"rem\"><b>Worth holding onto</b>The advertised fee is rarely the real cost. The <span class=\"jt\" data-g=\"spread\">FX spread</span> — the gap between the true mid-market rate and the one you were given — usually costs more. Check the rate you got against the mid-market rate that day; that difference, plus the fee, is what the transfer actually cost you.</p>\n"
-        },
-        {
-          "t": "Inflation is not the same as prices being high",
-          "key": "Inflation falling does not mean anything gets cheaper. It means it is getting dearer more slowly.",
-          "b": "<p>This confusion runs through almost every news report on the subject. Inflation is the <i>rate of change</i> of prices, not their level. If inflation falls from 6% to 2%, prices are still rising — just more slowly. For prices to actually fall you need deflation, which sounds appealing and is in practice a disaster: people delay purchases because things will be cheaper next month, demand collapses, and the economy stalls.</p> <p>Central banks target roughly 2% rather than 0% precisely to keep a safe distance from that edge, and to leave room to cut interest rates in a downturn.</p> <p>The main tool is the interest rate. Raising rates makes borrowing dearer and saving more attractive, so spending and investment fall, so demand cools, so prices rise more slowly. The cost is real: higher mortgage payments, weaker hiring, sometimes a recession. This is a deliberate trade, not a side effect.</p> <p>Two things worth knowing when you read the numbers. First, the published rate is an average over a basket of goods; your personal inflation depends entirely on what you buy, which is why official figures so often feel wrong. Second, wages matter more than prices — what determines whether you are better off is whether your pay is rising faster than the basket, which is exactly what pay rounds like the IG Metall negotiations are arguing about.</p> <p>Exchange rates respond to the same forces. Higher rates in a currency tend to attract money seeking better returns, pushing that currency up. For someone sending euros to rupees, the euro-rupee rate is being shifted by decisions taken in Frankfurt and Mumbai for reasons that have nothing to do with either of you.</p> <p class=\"rem\"><b>Worth holding onto</b>\"Inflation is coming down\" and \"the cost of living is falling\" are entirely different claims. The first is usually true when reported. The second almost never is.</p>\n"
         }
       ]
     },
@@ -11168,6 +11129,11 @@ window.EDITION_DATA = {
           "t": "The cell that swallowed another cell",
           "key": "Your mitochondria used to be free-living bacteria. So did every chloroplast.",
           "b": "<p>Two membranes separate the living world. Prokaryotes — bacteria and archaea — have no nucleus. Eukaryotes — everything else, including you and every plant — package their DNA in one.</p> <p>The best explanation for how eukaryotes arose is <span class=\"jt\" data-g=\"endosymbiosis\">endosymbiosis</span>: roughly two billion years ago one cell engulfed another and, instead of digesting it, kept it. The swallowed bacterium became the mitochondrion. Later, a similar event with a photosynthetic cyanobacterium produced the chloroplast, and with it every plant and alga on earth.</p> <p>The evidence is hard to argue with. Mitochondria and chloroplasts have their own circular DNA, of bacterial type. They have double membranes, as you would expect from being engulfed. They divide by splitting, on their own schedule, not by being manufactured by the cell. And their ribosomes are bacterial — which is precisely why some antibiotics have side effects in humans.</p> <p class=\"rem\"><b>Worth holding onto</b>You inherit mitochondrial DNA only from your mother. It never recombines, so it mutates at a steady rate — which is how \"mitochondrial Eve\" and most deep human migration maps were reconstructed.</p>\n"
+        },
+        {
+          "t": "Inheritance in one page",
+          "key": "DNA is an instruction tape; genes are the sentences; proteins do the work.",
+          "b": "<p>DNA is a four-letter code — A, T, G, C — paired in a double helix, A always with T and G always with C. That pairing is why it can be copied: split the helix and each strand specifies the other.</p> <p>The flow is DNA -&gt; RNA -&gt; protein. A gene is transcribed into messenger RNA, which is read three letters at a time; each triplet specifies one amino acid, and the chain of amino acids folds into a protein. Proteins are the machinery — enzymes, structure, signals.</p> <p>You carry two copies of most genes, one from each parent. Different versions are alleles. A dominant allele shows its effect with one copy; a recessive one needs both. Mendel worked this out from pea plants in a monastery garden in the 1860s, counting thousands of offspring, and his paper sat essentially ignored for thirty-five years.</p> <p>Most traits are not one gene. Height and skin colour involve many genes plus environment, which is why they vary continuously rather than falling into neat categories.</p>\n"
         }
       ]
     },
@@ -11205,6 +11171,11 @@ window.EDITION_DATA = {
           "t": "Lost: stop moving",
           "key": "STOP — Stop, Think, Observe, Plan. Most people who die lost, died walking.",
           "b": "<p>The instinct on realising you are lost is to keep going and hope the ground becomes familiar. It is almost always wrong. Walking spreads your possible locations over a wider and wider area, which is exactly what makes searchers fail.</p> <p><b>S</b>top — sit down. Do not take another step for a few minutes.<br> <b>T</b>hink — when were you last certain of your position? What have you got?<br> <b>O</b>bserve — weather, light left, terrain, water, your own condition.<br> <b>P</b>lan — and only then move, if moving is genuinely better than staying.</p> <p>If anyone knows roughly where you were going, staying put is usually correct. A stationary person in an open place with a signal is far easier to find than a moving one under trees.</p> <p><b>Signalling</b> follows the rule of three: three whistle blasts, three fires in a triangle, three of anything means distress. A whistle carries much further than a voice and costs almost no energy — a shout exhausts you in minutes. A mirror flash is visible for kilometres.</p> <p>Downhill and downstream generally leads to people, since settlements follow water. That is a tendency, not a guarantee — in mountains it can lead into a gorge you cannot climb out of.</p>\n"
+        },
+        {
+          "t": "Bleeding and breathing",
+          "key": "The two things that kill in minutes, and the two you can actually fix.",
+          "b": "<p><b>Severe bleeding.</b> Press hard, directly on the wound, with whatever you have, and do not let go to peek. If blood soaks through, add material on top rather than removing it. If direct pressure fails on a limb, a tourniquet goes <b>high and tight</b> above the wound, tightened until the bleeding stops — it will hurt. Write down the time. A tourniquet correctly applied saves a life; hesitation is what costs limbs, not the tourniquet.</p> <p><b>Not breathing.</b> Check responsiveness and breathing. If they are breathing but unconscious, roll them into the recovery position on their side so the tongue and vomit cannot block the airway. If they are not breathing normally, start chest compressions: centre of the chest, hard, about 5-6 cm deep, at 100-120 per minute — the tempo of \"Stayin' Alive\". Push fast, let the chest come all the way back up, and do not stop until help takes over.</p> <p><b>Choking.</b> Encourage coughing. If they cannot, five sharp back blows between the shoulder blades, then five abdominal thrusts, alternating.</p> <p class=\"rem warn\"><b>Read this as orientation, not training</b>These are the principles, not a substitute for a hands-on first aid course — and in Germany, an Erste-Hilfe-Kurs is a cheap half-day and is required for your driving licence anyway. Emergency number across the EU is <b>112</b>.</p>\n"
         }
       ]
     }

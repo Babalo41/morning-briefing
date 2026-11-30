@@ -3070,5 +3070,37 @@
     "lang": "de-DE",
     "d": "The compromise",
     "w": "“Alle wollen etwas anderes. Wir müssen einen Kompromiss finden.”"
+  },
+  "lang_diekonferenz": {
+    "t": "die Konferenz",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The conference",
+    "w": "“Die Konferenz findet in Raum 19 statt.”"
+  },
+  "lang_diekonfitüre": {
+    "t": "die Konfitüre",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The jam",
+    "w": "“Bring bitte noch ein Glas Konfitüre mit.”"
+  },
+  "lang_derkonflikt": {
+    "t": "der Konflikt",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The conflict",
+    "w": "“Das ist ein alter Konflikt.”"
+  },
+  "lang_derkönig": {
+    "t": "der König",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The king",
+    "w": "“Der spanische König ist in Deutschland zu Besuch.”"
   }
 }

@@ -1,32 +1,32 @@
 {
-  "id": "2026-11-29",
-  "day": "Sun",
-  "dnum": "29",
+  "id": "2026-11-30",
+  "day": "Mon",
+  "dnum": "30",
   "mon": "Nov",
-  "date": "Sunday 29 November 2026",
-  "headline": "Briefing refreshed 12:54 Berlin time",
-  "stand": "Automatically rebuilt at 12:54 — 12 sections tracked.",
+  "date": "Monday 30 November 2026",
+  "headline": "Briefing refreshed 20:09 Berlin time",
+  "stand": "Automatically rebuilt at 20:09 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "W07EcFqlU6AD2VZ0mfbHl/uX1RfGCs56dt36SDaM1rgdMQ1WazZgjvHdqNKtGftDSSTp77FKan2dUUh6zFGj6S2oOdQsQ21iC1ahN0XOiD2s/+DtUtd7JPDgJqqotHDu1qm5SS2CJDmAT29KNl8lJNFUlKTfZ85TEAW0DYoNDoAlKH7jtaey",
-      "iv": "DSi/Gn03kGoFVcnE",
-      "salt": "v3YNnf6Bi2AmMRenpIdf9A=="
+      "ciphertext": "WXt/Sxv2ZWSxeaHlqHZlDVIUTW0J5+LbzI6hCt7X4oyYU4GeINLs0eDkr7pmNG5Df7jFSS3iCuQwoL0Cjx4HsrmrscHDlIyRkj+7AscCShtQ47nnX95on8qQ+6fp0+g3qbXKOO4se6V/nlVNl9FunhD/ZTvojxEFwG46EYdrYD7ojGPz7ONF",
+      "iv": "STOAo1AnptOpPOjg",
+      "salt": "yuKAlFcFRrfUqYT/qI2fKw=="
     },
     {
       "h": "Weather",
       "stats": [
         {
-          "n": "1°",
+          "n": "5°",
           "l": "right now"
         }
       ],
       "items": [
         {
-          "t": "Bremen: overcast, high 3°C",
-          "b": "Low -1°C, gusts to 41 km/h. 7-day outlook below.",
+          "t": "Bremen: overcast, high 5°C",
+          "b": "Low 2°C, gusts to 24 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "LMZxWXkhrL3S65PXSANlXraTLAIAM3thTqYXGWextf1n83ozea88GpRNSHG8pPuOqbCONbZt7t++f1TBvTcombLosz5hQWF5MKNxyWpi7+l8B0TTUNjVQVsa5MYie74HT3BznhZnVHVm0n5k8C0QgqyMOlSQ6hAL5k5h",
-      "iv": "oRwNdbjjcwkmC7E2",
-      "salt": "ddG0e1bCwdLHARe35K7DNw=="
+      "ciphertext": "DohzA22nfDtt2ppQkveDswMciYyZsSucGdEMiOquq3mFxqnNXkhfgHAgwecMFjLlvJY01VC+6PLskGbI7V04aAFvup2F3KqKXo3+do+whojOoYy8NVZ5hQ48e3NhOGAwMrwKCSzvZ7E6MWcBZ8yBbf7K/PQwvuz2bET3",
+      "iv": "9QFOxmDhuJ28XxRL",
+      "salt": "DVrueAa8tyGsgh68s+yCWQ=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "YjSWxJVCUaz3HxLzlz7W0w0FoPVWFzlPhIICK9uUv2LYdCw+caqahKAXWMF86pGSjF+5IJHLFKOcmUFXZFbxKjfpI/I8paJXDau/Wxc/4O4f4sy6Z/JEPYCzu70cE/vi+SvThLOLPFA0k41Ng8hE4Lg6NtWORcZFmhzMRexRp2WQUGV6a2qks3NJKpKPCkTxqm0+Gku7yNTUyTf+wqXU3LC/9Pl9Sr1SqUheg40JwYm8mtsQkFAAmVRK8La9ZHwmkPFYuF8PZUbyXDoAa81qLr+N4vqvf4iBCMLMasGRTtW7eD+8YoPD5phJRaIVx1Mp5qp4vX/4",
-      "iv": "ErW5iRCS6IlRHvqO",
-      "salt": "k7YbLVPmFzB0mpxSsDWzsw=="
+      "ciphertext": "aVGVth8nU5p0f3S514cdswLgQZlGkDqA2kjiNGyXvvgb4yI1LW/3auzPAQqIhh7Er1i8mfbh+JsQZ1o/58FaYHs8clJa2i3OeqHOgimCzUvdysVVCiJUKhYcWwV3ZYCDYE4RL+LNHMZhOiLEEVYpabSz2PohZo2O7lFwa8Ta9qtz68MXPIoyyinP3ba/ITzZlDTYXAkP+ZyaLTqi6x8D35s5KoIBOeFVvbiLu0K9b0nSt6SZTwbnQHQbHVDriKhq5C02lbNe9w5kYwl1dKp50bQM063MvjGRa6vZtIjwUPjuJXN1UmWn4llSCk4eiVYuApXdhBSQ",
+      "iv": "1d84bhHWI1u7HDnU",
+      "salt": "PFn554nO7GRqT07n0kI0Zg=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "CoBnqB0krUO3LDYnFsztm0SP+7IOyajPPQ/eyuvX9l+JY9rTA/j6JD8nOElN2YHb67jwyooCihB153cBpqWtw4SXUMjGmxqRjy8+5Ux0BSSJme03paqJfmlnEOR5ga5LSNQbGyOUkw0qxkzdsEM/hcxJ61fWux0SbBnDmWJ5zeTA4E+Y7VTRirwi4JDEEhqMPqb0myO7eqJ+QmGs",
-      "iv": "shJEXDBbjSIejgQE",
-      "salt": "kjcUSUViuqUKIz5yqhmtvQ=="
+      "ciphertext": "w2zZQDqA45XNs7NDGb485uXVtAKWXbqF390fXkKjJXO1b2PAljmZuMUy8ezeIwZhCE3UoDzcwAvr7TLoWG2BMf60eYLQCyRz2ZVFiqe6LAg6YOKPMgUdTTNqJ84RRWrZsmeFZAPAryYoe00FatqugOz0oOPt9/KDrSoPhqOHpsPwl+6dm9ztPzgxGm3o0fQ1y1IyUy1Q4c/tleNq",
+      "iv": "+etl28mXOsJR7XqT",
+      "salt": "rU/6wdkNs8us+NRUxTkqzw=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -108,6 +108,38 @@
       "tags_section": "near_home",
       "items": [
         {
+          "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
+          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Watch Eintracht Frankfurt vs Werder Bremen - Fubo",
+          "b": "Watch Eintracht Frankfurt vs Werder Bremen  Fubo",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRWxxMi1kMkZwSDl3Xy1EaEwwRWJGNmd6ZE56aGJUbG1NT3VOUEU0U2dEQVZLSWt5bWdNT2ljX095V1QzYmdMeUFPWFhBRTRJNVpUUkRpVnIyTzNXV2lJ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Tracking: Bhavnagar",
+          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Bhavnagar",
+          "rel": "family"
+        },
+        {
+          "t": "Tracking: Surat",
+          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Surat",
+          "rel": "interest"
+        },
+        {
           "t": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw - Yahoo Sports",
           "b": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw  Yahoo Sports",
           "src": "\"Bremen, Germany\" - Google News",
@@ -132,36 +164,12 @@
           "rel": "home"
         },
         {
-          "t": "Werder Bremen Host Struggling Gladbach in Bundesliga Matchday 11 - bsinews.id",
-          "b": "Werder Bremen Host Struggling Gladbach in Bundesliga Matchday 11  bsinews.id",
+          "t": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty - cwibc.co.id",
+          "b": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty  cwibc.co.id",
           "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRTHdtMnRzcFdXcXMzVURzVm9aYnBzT0pJWGhyMUZpaElHRUpOaFZaYi1KNmxYMS1aZF9zX0tOaHp2ZVluVkJRZkJNMDVTSTN0ZVhwMzdSdGR6ZzFObFE?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M0lCa2RtanRucDJ2ZkRtcDY3NFpYcGgtbGRKajhxenRONHB2Q043YWVBQzUwWTBCRk9fN2JVNGYyR2tLM2dYbWlBM1BoZnZGWWI1eVFhaTdXdlpwQ1E3UFNIM3JQSDA?oc=5",
           "tag": "Bremen",
           "rel": "home"
-        },
-        {
-          "t": "Hundreds of ArianeGroup Workers Strike in Bremen - European Spaceflight",
-          "b": "Hundreds of ArianeGroup Workers Strike in Bremen  European Spaceflight",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUp3NDZZZmlYMmhVSUtRd002cDBwZGs0RjZhRUZVd18zUlljcXdlVlhCZlRRRmk5ai12Vi1BNmVVMVZqXzRWQmFYTXh4akJZQXVaNk94VzVwMmVmR0U2dTM1aTctVWlHLW9wOWZ5bDNnbkVVbHlieXF5YjRmNFZJVEREVXk0b0l1?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Tracking: Bhavnagar",
-          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
-          "src": "system",
-          "u": null,
-          "tag": "Bhavnagar",
-          "rel": "family"
-        },
-        {
-          "t": "Tracking: Surat",
-          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
-          "src": "system",
-          "u": null,
-          "tag": "Surat",
-          "rel": "interest"
         },
         {
           "t": "📌 Injury-Time Strike Saves",
@@ -187,23 +195,23 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "die Kommunikation",
-          "b": "<span class=\"jt\" data-g=\"lang_diekommunikation\">die Kommunikation</span> — the communication",
+          "t": "die Konferenz",
+          "b": "<span class=\"jt\" data-g=\"lang_diekonferenz\">die Konferenz</span> — the conference <span class=\"gram\">(plural: -en)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "komplett",
-          "b": "<span class=\"jt\" data-g=\"lang_komplett\">komplett</span> — complete",
+          "t": "die Konfitüre",
+          "b": "<span class=\"jt\" data-g=\"lang_diekonfitüre\">die Konfitüre</span> — the jam <span class=\"gram\">(plural: -n)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "kompliziert",
-          "b": "<span class=\"jt\" data-g=\"lang_kompliziert\">kompliziert</span> — complicated",
+          "t": "der Konflikt",
+          "b": "<span class=\"jt\" data-g=\"lang_derkonflikt\">der Konflikt</span> — the conflict <span class=\"gram\">(plural: -e)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "der Kompromiss",
-          "b": "<span class=\"jt\" data-g=\"lang_derkompromiss\">der Kompromiss</span> — the compromise <span class=\"gram\">(plural: -e)</span>",
+          "t": "der König",
+          "b": "<span class=\"jt\" data-g=\"lang_derkönig\">der König</span> — the king <span class=\"gram\">(plural: -e)</span>",
           "src": "Goethe B1 · p.56"
         }
       ]

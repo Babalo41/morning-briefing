@@ -1,17 +1,17 @@
 {
   "wxtemp": {
     "kind": "line",
-    "title": "10° is the high point this week in Bremen",
+    "title": "8° is the high point this week in Bremen",
     "sub": "Bremen, daily maximum temperature, °C",
     "source": "Open-Meteo",
     "xlabels": [
-      "11-29",
       "11-30",
       "12-01",
       "12-02",
       "12-03",
       "12-04",
-      "12-05"
+      "12-05",
+      "12-06"
     ],
     "yticks": [
       0,
@@ -27,31 +27,31 @@
         "pts": [
           [
             0,
-            2.7
+            4.9
           ],
           [
             1,
-            6.0
-          ],
-          [
-            2,
-            5.0
-          ],
-          [
-            3,
-            10.0
-          ],
-          [
-            4,
-            9.9
-          ],
-          [
-            5,
             5.9
           ],
           [
+            2,
+            7.5
+          ],
+          [
+            3,
+            6.9
+          ],
+          [
+            4,
+            1.3
+          ],
+          [
+            5,
+            0.0
+          ],
+          [
             6,
-            2.0
+            5.0
           ]
         ]
       }
@@ -59,59 +59,59 @@
   },
   "wxrain": {
     "kind": "bar",
-    "title": "Rain chances peak at 90% this week in Bremen",
+    "title": "Rain chances peak at 35% this week in Bremen",
     "sub": "Bremen, chance of precipitation, %",
     "source": "Open-Meteo",
     "catW": 76,
     "rows": [
       {
-        "k": "11-29",
-        "v": 90,
-        "lab": "90%",
-        "hero": true,
-        "tip": "3°C, Light rain"
-      },
-      {
         "k": "11-30",
-        "v": 0,
-        "lab": "0%",
+        "v": 15,
+        "lab": "15%",
         "hero": false,
-        "tip": "6°C, Light drizzle"
+        "tip": "5°C, Light rain"
       },
       {
         "k": "12-01",
-        "v": 4,
-        "lab": "4%",
-        "hero": false,
-        "tip": "5°C, Overcast"
-      },
-      {
-        "k": "12-02",
-        "v": 76,
-        "lab": "76%",
-        "hero": false,
-        "tip": "10°C, Light rain"
-      },
-      {
-        "k": "12-03",
-        "v": 80,
-        "lab": "80%",
-        "hero": false,
-        "tip": "10°C, Overcast"
-      },
-      {
-        "k": "12-04",
-        "v": 2,
-        "lab": "2%",
+        "v": 0,
+        "lab": "0%",
         "hero": false,
         "tip": "6°C, Overcast"
       },
       {
-        "k": "12-05",
-        "v": 19,
-        "lab": "19%",
+        "k": "12-02",
+        "v": 35,
+        "lab": "35%",
+        "hero": true,
+        "tip": "8°C, Light rain"
+      },
+      {
+        "k": "12-03",
+        "v": 35,
+        "lab": "35%",
+        "hero": true,
+        "tip": "7°C, Light rain"
+      },
+      {
+        "k": "12-04",
+        "v": 0,
+        "lab": "0%",
         "hero": false,
-        "tip": "2°C, Overcast"
+        "tip": "1°C, Rime fog"
+      },
+      {
+        "k": "12-05",
+        "v": 2,
+        "lab": "2%",
+        "hero": false,
+        "tip": "0°C, Rime fog"
+      },
+      {
+        "k": "12-06",
+        "v": 10,
+        "lab": "10%",
+        "hero": false,
+        "tip": "5°C, Light rain"
       }
     ]
   },
@@ -137,7 +137,7 @@
       {
         "from": "tag_bremen",
         "to": "src_bremen_germany_google_news",
-        "v": 5
+        "v": 6
       }
     ]
   }
