@@ -1,0 +1,182 @@
+{
+  "id": "2026-12-01",
+  "day": "Tue",
+  "dnum": "01",
+  "mon": "Dec",
+  "date": "Tuesday 01 December 2026",
+  "headline": "Briefing refreshed 17:53 Berlin time",
+  "stand": "Automatically rebuilt at 17:53 — 12 sections tracked.",
+  "blocks": [
+    {
+      "h": "Needs Attention",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "1Bw6W7QcLGLc9xC79WhHzkksyw9g3W1j+MZHR2tOnVkOpTd1AXU+zUIOyiqfZKzcJ8bkF30skj5CwaqY0LQr16gqJFqboOfBZgpwOMl/MLRXNyDAiBT6Y96sqGHA33hjJ54ewFU9hKdL7FD1TSmX2r6aIWKKd/yzSQthKpvuOLcZSWZx07DM",
+      "iv": "NGuLdQljBDX9PCkC",
+      "salt": "qZgP6MXuw2UbIOL7wWH5aw=="
+    },
+    {
+      "h": "Weather",
+      "stats": [
+        {
+          "n": "4°",
+          "l": "right now"
+        }
+      ],
+      "items": [
+        {
+          "t": "Bremen: partly cloudy, high 7°C",
+          "b": "Low 2°C, gusts to 30 km/h. 7-day outlook below.",
+          "src": "Open-Meteo"
+        }
+      ],
+      "chart": [
+        "wxtemp",
+        "wxrain"
+      ]
+    },
+    {
+      "h": "Week & Month Ahead",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "gMuL1ce6cVq4OdPOIpVohVYd7h6oN5MCi1d3c+4icscWHpoM/q8fBy+TW7iYjFqUaJSfKMRQ+sq3/BH/8/pifPumJvHtePGrd5noPOKZAIiDgcTD8QW6HohQnvnEAhdksvHC2DQQ7ize+Ot7k4CltTLeJVeBKVqtVCxs",
+      "iv": "NwbdwwN9Vfazbm8O",
+      "salt": "IAd21hGer6BoCD1E6APWtw=="
+    },
+    {
+      "h": "Diabetes & Supplies",
+      "count": 2,
+      "encrypted": true,
+      "ciphertext": "bIceFxb90tf68B9nYTVHUnqWDlcRK0MnDp++2bhNq72BAGBm70GJb37lJVDqvvwEv3BtmAmuXKjkrrioGUqcTGeoH8wR0eB/14YTiG9QcwxZa6RKSBrbfzxwYgsbTF1rrqB87MGgGvE3iE3rihsxDpd6EYJdvT6aQeMOR6yyds9yy1Car64W5uxJcFFLMXs8PkVC4679RbMsNxH+66nJMhpZuEpcDEtGwH7UB5Ic3AnS+6k49dSYLSlg+LUzlrj5vBGwP1dChQbqigQIUK7mVARH2RiU8tV8VHEmemEjTnAstNCdQKmFm7hAd1DJp8Lb/Fie/MTx",
+      "iv": "rHpnEE/N5O91w5NJ",
+      "salt": "AG88s83Wls4rvVCWn6tiXQ=="
+    },
+    {
+      "h": "Spending",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "mjRbcKEiCRkt44gC704vi7QAbOcBIL758qU+d65gB4+p3cM1u+BXjUrCHzvmI2y4+iIYv6IGfkrQ+0LTtjF2NJRzxZkR0ISo4HnWuO32pmmIBoCjhtf9D2HudbESGVArigjfergb8j5BGEEZq8XLzZObv5BGMAuczbpdYAFlv9jMzfsukXg5Y8h5FqTDg91F4MeRqiiFko7RTZmh",
+      "iv": "rUMG6HddPiHMvUxI",
+      "salt": "3WRRRMBKs3Cu5TjCgLK3EQ=="
+    },
+    {
+      "h": "ISTQB & Software Testing",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "profession_field"
+    },
+    {
+      "h": "Defense Electronics & Secure Networking",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "work_industry"
+    },
+    {
+      "h": "Network & Systems Engineering",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "network_systems"
+    },
+    {
+      "h": "Jira, Xray & Confluence",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "test_tooling"
+    },
+    {
+      "h": "Near Home",
+      "tags_section": "near_home",
+      "items": [
+        {
+          "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
+          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Watch Eintracht Frankfurt vs Werder Bremen - Fubo",
+          "b": "Watch Eintracht Frankfurt vs Werder Bremen  Fubo",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRWxxMi1kMkZwSDl3Xy1EaEwwRWJGNmd6ZE56aGJUbG1NT3VOUEU0U2dEQVZLSWt5bWdNT2ljX095V1QzYmdMeUFPWFhBRTRJNVpUUkRpVnIyTzNXV2lJ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Tracking: Bhavnagar",
+          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Bhavnagar",
+          "rel": "family"
+        },
+        {
+          "t": "Tracking: Surat",
+          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Surat",
+          "rel": "interest"
+        }
+      ],
+      "chart": "near_home_flow"
+    },
+    {
+      "h": "World & Knowledge",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "world_and_knowledge"
+    },
+    {
+      "h": "Language Practice",
+      "items": [
+        {
+          "t": "die Konkurrenz",
+          "b": "<span class=\"jt\" data-g=\"lang_diekonkurrenz\">die Konkurrenz</span> — the competition",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "können",
+          "b": "<span class=\"jt\" data-g=\"lang_können\">können</span> — can <span class=\"gram\">(kann · konnte · hat gekonnt (hat können)</span>",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "als",
+          "b": "<span class=\"jt\" data-g=\"lang_als\">als</span> — as",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "das Konsulat",
+          "b": "<span class=\"jt\" data-g=\"lang_daskonsulat\">das Konsulat</span> — the consulate <span class=\"gram\">(plural: -e)</span>",
+          "src": "Goethe B1 · p.56"
+        }
+      ]
+    }
+  ]
+}

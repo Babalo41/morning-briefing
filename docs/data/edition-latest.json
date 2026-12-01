@@ -1,32 +1,32 @@
 {
-  "id": "2026-11-30",
-  "day": "Mon",
-  "dnum": "30",
-  "mon": "Nov",
-  "date": "Monday 30 November 2026",
-  "headline": "Briefing refreshed 20:09 Berlin time",
-  "stand": "Automatically rebuilt at 20:09 — 12 sections tracked.",
+  "id": "2026-12-01",
+  "day": "Tue",
+  "dnum": "01",
+  "mon": "Dec",
+  "date": "Tuesday 01 December 2026",
+  "headline": "Briefing refreshed 17:53 Berlin time",
+  "stand": "Automatically rebuilt at 17:53 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "WXt/Sxv2ZWSxeaHlqHZlDVIUTW0J5+LbzI6hCt7X4oyYU4GeINLs0eDkr7pmNG5Df7jFSS3iCuQwoL0Cjx4HsrmrscHDlIyRkj+7AscCShtQ47nnX95on8qQ+6fp0+g3qbXKOO4se6V/nlVNl9FunhD/ZTvojxEFwG46EYdrYD7ojGPz7ONF",
-      "iv": "STOAo1AnptOpPOjg",
-      "salt": "yuKAlFcFRrfUqYT/qI2fKw=="
+      "ciphertext": "1Bw6W7QcLGLc9xC79WhHzkksyw9g3W1j+MZHR2tOnVkOpTd1AXU+zUIOyiqfZKzcJ8bkF30skj5CwaqY0LQr16gqJFqboOfBZgpwOMl/MLRXNyDAiBT6Y96sqGHA33hjJ54ewFU9hKdL7FD1TSmX2r6aIWKKd/yzSQthKpvuOLcZSWZx07DM",
+      "iv": "NGuLdQljBDX9PCkC",
+      "salt": "qZgP6MXuw2UbIOL7wWH5aw=="
     },
     {
       "h": "Weather",
       "stats": [
         {
-          "n": "5°",
+          "n": "4°",
           "l": "right now"
         }
       ],
       "items": [
         {
-          "t": "Bremen: overcast, high 5°C",
-          "b": "Low 2°C, gusts to 24 km/h. 7-day outlook below.",
+          "t": "Bremen: partly cloudy, high 7°C",
+          "b": "Low 2°C, gusts to 30 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "DohzA22nfDtt2ppQkveDswMciYyZsSucGdEMiOquq3mFxqnNXkhfgHAgwecMFjLlvJY01VC+6PLskGbI7V04aAFvup2F3KqKXo3+do+whojOoYy8NVZ5hQ48e3NhOGAwMrwKCSzvZ7E6MWcBZ8yBbf7K/PQwvuz2bET3",
-      "iv": "9QFOxmDhuJ28XxRL",
-      "salt": "DVrueAa8tyGsgh68s+yCWQ=="
+      "ciphertext": "gMuL1ce6cVq4OdPOIpVohVYd7h6oN5MCi1d3c+4icscWHpoM/q8fBy+TW7iYjFqUaJSfKMRQ+sq3/BH/8/pifPumJvHtePGrd5noPOKZAIiDgcTD8QW6HohQnvnEAhdksvHC2DQQ7ize+Ot7k4CltTLeJVeBKVqtVCxs",
+      "iv": "NwbdwwN9Vfazbm8O",
+      "salt": "IAd21hGer6BoCD1E6APWtw=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "aVGVth8nU5p0f3S514cdswLgQZlGkDqA2kjiNGyXvvgb4yI1LW/3auzPAQqIhh7Er1i8mfbh+JsQZ1o/58FaYHs8clJa2i3OeqHOgimCzUvdysVVCiJUKhYcWwV3ZYCDYE4RL+LNHMZhOiLEEVYpabSz2PohZo2O7lFwa8Ta9qtz68MXPIoyyinP3ba/ITzZlDTYXAkP+ZyaLTqi6x8D35s5KoIBOeFVvbiLu0K9b0nSt6SZTwbnQHQbHVDriKhq5C02lbNe9w5kYwl1dKp50bQM063MvjGRa6vZtIjwUPjuJXN1UmWn4llSCk4eiVYuApXdhBSQ",
-      "iv": "1d84bhHWI1u7HDnU",
-      "salt": "PFn554nO7GRqT07n0kI0Zg=="
+      "ciphertext": "bIceFxb90tf68B9nYTVHUnqWDlcRK0MnDp++2bhNq72BAGBm70GJb37lJVDqvvwEv3BtmAmuXKjkrrioGUqcTGeoH8wR0eB/14YTiG9QcwxZa6RKSBrbfzxwYgsbTF1rrqB87MGgGvE3iE3rihsxDpd6EYJdvT6aQeMOR6yyds9yy1Car64W5uxJcFFLMXs8PkVC4679RbMsNxH+66nJMhpZuEpcDEtGwH7UB5Ic3AnS+6k49dSYLSlg+LUzlrj5vBGwP1dChQbqigQIUK7mVARH2RiU8tV8VHEmemEjTnAstNCdQKmFm7hAd1DJp8Lb/Fie/MTx",
+      "iv": "rHpnEE/N5O91w5NJ",
+      "salt": "AG88s83Wls4rvVCWn6tiXQ=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "w2zZQDqA45XNs7NDGb485uXVtAKWXbqF390fXkKjJXO1b2PAljmZuMUy8ezeIwZhCE3UoDzcwAvr7TLoWG2BMf60eYLQCyRz2ZVFiqe6LAg6YOKPMgUdTTNqJ84RRWrZsmeFZAPAryYoe00FatqugOz0oOPt9/KDrSoPhqOHpsPwl+6dm9ztPzgxGm3o0fQ1y1IyUy1Q4c/tleNq",
-      "iv": "+etl28mXOsJR7XqT",
-      "salt": "rU/6wdkNs8us+NRUxTkqzw=="
+      "ciphertext": "mjRbcKEiCRkt44gC704vi7QAbOcBIL758qU+d65gB4+p3cM1u+BXjUrCHzvmI2y4+iIYv6IGfkrQ+0LTtjF2NJRzxZkR0ISo4HnWuO32pmmIBoCjhtf9D2HudbESGVArigjfergb8j5BGEEZq8XLzZObv5BGMAuczbpdYAFlv9jMzfsukXg5Y8h5FqTDg91F4MeRqiiFko7RTZmh",
+      "iv": "rUMG6HddPiHMvUxI",
+      "salt": "3WRRRMBKs3Cu5TjCgLK3EQ=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -138,44 +138,6 @@
           "u": null,
           "tag": "Surat",
           "rel": "interest"
-        },
-        {
-          "t": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw - Yahoo Sports",
-          "b": "Niclas Füllkrug challenges Werder Bremen to meet higher standards after 3-3 Bundesliga draw  Yahoo Sports",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFI5VzNENUw5bE4tOVJIcnhjTzJtajIweHpvR2RNeDVwTjNTZmRLQ29YLURTS3k1dlA1MUJoWnZVSGdMYVFuZVkyTmFSY3FjNjNUUjNJNG51aTVPbGtYV0F3VEcxQlpYVkZuZzNQUVl4a0doN0RUeFBuZ3UxRzZGM0xhZkVjSlU2SmVnWWx5WG04YjQ?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen - Sportsnet.ca",
-          "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkpDd3BBQllHZnVoRGhSUjRGMHRZd21fVjBuMUhqeUNMX2RGZ1BIUHhZaVpBc1loUFZxaFByeWpsM1ZIa01kVEt4cXVlZlh3SzZxMUtOTTZjMDVfdEIwZ1dvWnFZN0pXY3U1UllNNXd2ekQtWEVMM1VuMkk2UGRaSUZ2MXgtRC01SUFFZ2lhWS13ckNlWTk1TFBMT1VQbXRIOWlISFZGb1RPQQ?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach - Bakersfield.com",
-          "b": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQU1CMmhnQVBZb1JhX2I4eEVrSGNIdjRXWlNQdFNWRWlIc1ZNbVYtc091em4ybEdwU09UUnpRdHlEQ2xnQmtuZHMzZzdPSjZsQWhPRW15a2tTc2xTeXhqVllia0gzLXRPZ0VCbDRqX05uc1gzdXVpWDJEMWc1alEwN2d2V1o0QllqSEVpY0RjYXFJalExSi1EbFdqOTgxX2pWcWE0QUdrN0d1QWhtOEhOQ0VqWnJTWnBCNjFUdHNSb2ZzUGZPbVpEQThEOHp3dXloQUVyNnRFcmJfNGZXS2VqMHNhXzJkNnZNVlBfdE1UNHZxRU1xdnk4?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty - cwibc.co.id",
-          "b": "Gladbach Takes Lead Over Werder Bremen After VAR Penalty  cwibc.co.id",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92M0lCa2RtanRucDJ2ZkRtcDY3NFpYcGgtbGRKajhxenRONHB2Q043YWVBQzUwWTBCRk9fN2JVNGYyR2tLM2dYbWlBM1BoZnZGWWI1eVFhaTdXdlpwQ1E3UFNIM3JQSDA?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "📌 Injury-Time Strike Saves",
-          "b": "European roundup: Fullkrug’s injury-time strike saves Werder Bremen  Sportsnet.ca Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  Bakersfield.com",
-          "src": "insight",
-          "u": null
         }
       ],
       "chart": "near_home_flow"
@@ -195,23 +157,23 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "die Konferenz",
-          "b": "<span class=\"jt\" data-g=\"lang_diekonferenz\">die Konferenz</span> — the conference <span class=\"gram\">(plural: -en)</span>",
+          "t": "die Konkurrenz",
+          "b": "<span class=\"jt\" data-g=\"lang_diekonkurrenz\">die Konkurrenz</span> — the competition",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "die Konfitüre",
-          "b": "<span class=\"jt\" data-g=\"lang_diekonfitüre\">die Konfitüre</span> — the jam <span class=\"gram\">(plural: -n)</span>",
+          "t": "können",
+          "b": "<span class=\"jt\" data-g=\"lang_können\">können</span> — can <span class=\"gram\">(kann · konnte · hat gekonnt (hat können)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "der Konflikt",
-          "b": "<span class=\"jt\" data-g=\"lang_derkonflikt\">der Konflikt</span> — the conflict <span class=\"gram\">(plural: -e)</span>",
+          "t": "als",
+          "b": "<span class=\"jt\" data-g=\"lang_als\">als</span> — as",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "der König",
-          "b": "<span class=\"jt\" data-g=\"lang_derkönig\">der König</span> — the king <span class=\"gram\">(plural: -e)</span>",
+          "t": "das Konsulat",
+          "b": "<span class=\"jt\" data-g=\"lang_daskonsulat\">das Konsulat</span> — the consulate <span class=\"gram\">(plural: -e)</span>",
           "src": "Goethe B1 · p.56"
         }
       ]
