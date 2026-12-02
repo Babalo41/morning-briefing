@@ -3134,5 +3134,37 @@
     "lang": "de-DE",
     "d": "The consulate",
     "w": "“Ein Visum bekommst du auch im Konsulat.”"
+  },
+  "lang_konsumieren": {
+    "t": "konsumieren",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Consume",
+    "w": "“Die Europäer haben im letzten Jahr mehr Fleisch konsumiert.”"
+  },
+  "lang_derkonsum": {
+    "t": "der Konsum",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The consumption",
+    "w": "“Der Konsum von Lebensmitteln steigt.”"
+  },
+  "lang_derkontakt": {
+    "t": "der Kontakt",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The contact",
+    "w": "“Ich habe wenig Kontakt zu meinen Kollegen.”"
+  },
+  "lang_daskonto": {
+    "t": "das Konto",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The account",
+    "w": "“Ich möchte ein Konto eröffnen.”"
   }
 }

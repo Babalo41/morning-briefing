@@ -1,0 +1,212 @@
+{
+  "id": "2026-12-02",
+  "day": "Wed",
+  "dnum": "02",
+  "mon": "Dec",
+  "date": "Wednesday 02 December 2026",
+  "headline": "Briefing refreshed 21:09 Berlin time",
+  "stand": "Automatically rebuilt at 21:09 — 12 sections tracked.",
+  "blocks": [
+    {
+      "h": "Needs Attention",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "mV2+1aKypw78zV535fDGoZXi4tI+L0AWR1NP2xO8blytwfyuKO9KwfwAropoXjoVHh/nziH8GkIDbC+JJqW7T+4D+xV4ps6J136KVMDRHbhRUtbe25V0rz2MKHzop6/TO3bAc/L0hkyIWgFzVPWN/2Iyy51PzXIE9NCjD7ao2hnbq/8CQ5ZH",
+      "iv": "QCE60cDL0kz4iTLx",
+      "salt": "OIMHeKQMZVCi5Yo8n/XsIw=="
+    },
+    {
+      "h": "Weather",
+      "stats": [
+        {
+          "n": "7°",
+          "l": "right now"
+        }
+      ],
+      "items": [
+        {
+          "t": "Bremen: rain showers, high 8°C",
+          "b": "Low 3°C, gusts to 33 km/h. 7-day outlook below.",
+          "src": "Open-Meteo"
+        }
+      ],
+      "chart": [
+        "wxtemp",
+        "wxrain"
+      ]
+    },
+    {
+      "h": "Week & Month Ahead",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "pcwmjClj2z94VtB8Jf/t1iUXcg+4oqZ0Op0LjrBqnr+1K5naW8kogZQhopeLJ6p3a1YVgA0Y3Qi1zVdlgx4h6HBYMBaBBWgbS2z1RV+CZc1Any/8ZH+jEIMUqlDiyxad/wWEdCCLN3Bn8IfOZHkmh9sAtmZIapP9Oz1c",
+      "iv": "j7mhUh37CUWXHI3i",
+      "salt": "45M2KU7NHcLwQpzWEvXH6A=="
+    },
+    {
+      "h": "Diabetes & Supplies",
+      "count": 2,
+      "encrypted": true,
+      "ciphertext": "nOz8CVtk9KARGqaNQda6/ms8+skr3NUuPi+DZVKRaEoyVfMBRstV8J+N9yFG88IM8RqBlkHJqAAF3AuQlPdyhRCwCI/qxeaW7w1foP4qviPEH+mV47virB1Jx9xIK7pWRb63DBTEsewa4sOWGadLgFpf7qhBGE9BRkSUGebna1uyVGFeRTsQwCW4aItej5bICsy3qA+QCBZSpz4VogdyUGzdGNI4uxSrDqQxzgswhRwfClEQeBRQNLbHUv3ZsZ0XoM+Ga47kyRsHyZ7EcP95dbz1vZXodLabuIAFBEiwpxrD+tGvvaZFC54OjtLbf4u2tZ/OUKGB",
+      "iv": "TsQzoO21rUjdkEpG",
+      "salt": "44BbxJEpkiibyaiHLZIl0Q=="
+    },
+    {
+      "h": "Spending",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "/S0Pdquj078CBfH2gvO4udr4fS/sa4b1JUJKsEV6da2WSODLSsqRa1kN5KsjVOm7aoOKxfZVtpCLplLZOuaAvyIAEMckFDDrkaDHVGThUunPqH41ZixdSxR9RObKiqcvTxaprbIHcpz3m/7l1QQMZFm+fHQECUYSMm7pz3u7+HDjSrgWepK/08TcD2B7rl4dEWkgxfsIR8qfnkbr",
+      "iv": "+nqnKBdrjFkNVXWZ",
+      "salt": "Ku9aw7iODa/8oZ81Pk8G3g=="
+    },
+    {
+      "h": "ISTQB & Software Testing",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "profession_field"
+    },
+    {
+      "h": "Defense Electronics & Secure Networking",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "work_industry"
+    },
+    {
+      "h": "Network & Systems Engineering",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "network_systems"
+    },
+    {
+      "h": "Jira, Xray & Confluence",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "test_tooling"
+    },
+    {
+      "h": "Near Home",
+      "tags_section": "near_home",
+      "items": [
+        {
+          "t": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time. - The New York Times",
+          "b": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.  The New York Times",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKdkg3dGQ3VllQOTNRc0MtZVQyWi1hOGk2N1lhRWZwUWpRSnEwTUlEaUk3TVpFRWNReW4zU01sMnB2TW9rNnVlQ0pKay1FOWU2WEJTUXpPMmFfOHBfcmQxaHBFT2xGNFc5T1dKRzZGUVZHTmg4U0hlTg?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach - New Castle News",
+          "b": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach  New Castle News",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZWU4R0ZiTExCYmVsLWJLbUpRZTg0cUVqVERqejhLWVVKWXl0YXJaZGpuSFBlaUJxbnNrVGthTmlkYlZORlB4alRUWXJRbEFJemxVZXhpN0pYWDBtZlRtQ3NwNVJuRHRYazdaSnpJR3BGNFl1TUMzaFByM1Z4aVExNHdoVEREck9tS1o4OVZSdWdRVGZnR2NmdGZ5RzUzblRfRkZSdHNpS2NYZGhEb1QwR2NGdTJ6UENPRHBXZ3h5Z2hoVjhxVWFyVVh5Tkx3dTNSRXVhUG9VcXRfalh6SWhNU0U3YkQxY2lCWDh5Tlc3dHNRQmxXM2FEQ3g2N0w0X21VelE4WUpnczdlZw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Werder Bremen in positive discussions with Clemens Fritz over contract talks - Yahoo Sports",
+          "b": "Werder Bremen in positive discussions with Clemens Fritz over contract talks  Yahoo Sports",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkpaTjVPckVsRUhkYU5hbjc0eGx6blVIdzVxU0FXb1FWUGtLRl9BRlVQU2w2WHFkMjZMYzZMZUpTclN5M182N1JWTlVvVk56VW1hZTkzVnA3SWlORjA5NEJoUzJPTk52V1V0dXhsOURFZF9nN3poalE0OVRWRExRelZKd0xVQTdFQWZHYnNBVUhSN2IzR0gxNWN4UUlGR28?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "German football club condemns racism after alleged Nazi salutes - ABC News & Headlines – Australian Broadcasting Corporation",
+          "b": "German football club condemns racism after alleged Nazi salutes  ABC News & Headlines – Australian Broadcasting Corporation",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmlOSmhuUFB2Z3dvQUNoem51X050c05lQl9XaEJ5YkxZcjVXcnkwN2Z1cmc0TXRnS0ZjSTBoTzZxUjI3V2N5bUZjY3IyZ3BLakpUOUVhNEtjY1M2NkY2ZUo1Qi1hMHhCRnpsZDBDMlBSNjVkR0xHbUhnNGdUYkNiamYzOWpzcENNWFptb2d3?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
+          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Tracking: Bhavnagar",
+          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Bhavnagar",
+          "rel": "family"
+        },
+        {
+          "t": "Tracking: Surat",
+          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Surat",
+          "rel": "interest"
+        },
+        {
+          "t": "📌 Condemns After Alleged",
+          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday German football club condemns racism after alleged Nazi salutes  ABC News & Headlines – Australian Broadcasting Corporation",
+          "src": "insight",
+          "u": null
+        }
+      ],
+      "chart": "near_home_flow"
+    },
+    {
+      "h": "World & Knowledge",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "world_and_knowledge"
+    },
+    {
+      "h": "Language Practice",
+      "items": [
+        {
+          "t": "konsumieren",
+          "b": "<span class=\"jt\" data-g=\"lang_konsumieren\">konsumieren</span> — consume <span class=\"gram\">(konsumiert · konsumierte · hat konsumiert)</span>",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "der Konsum",
+          "b": "<span class=\"jt\" data-g=\"lang_derkonsum\">der Konsum</span> — the consumption",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "der Kontakt",
+          "b": "<span class=\"jt\" data-g=\"lang_derkontakt\">der Kontakt</span> — the contact <span class=\"gram\">(plural: -e)</span>",
+          "src": "Goethe B1 · p.56"
+        },
+        {
+          "t": "das Konto",
+          "b": "<span class=\"jt\" data-g=\"lang_daskonto\">das Konto</span> — the account",
+          "src": "Goethe B1 · p.56"
+        }
+      ]
+    }
+  ]
+}

@@ -5,13 +5,13 @@
     "sub": "Bremen, daily maximum temperature, °C",
     "source": "Open-Meteo",
     "xlabels": [
-      "12-01",
       "12-02",
       "12-03",
       "12-04",
       "12-05",
       "12-06",
-      "12-07"
+      "12-07",
+      "12-08"
     ],
     "yticks": [
       0,
@@ -27,31 +27,31 @@
         "pts": [
           [
             0,
-            6.8
-          ],
-          [
-            1,
-            7.8
-          ],
-          [
-            2,
             7.5
           ],
           [
+            1,
+            7.1
+          ],
+          [
+            2,
+            0.9
+          ],
+          [
             3,
-            0.8
+            -1.9
           ],
           [
             4,
-            -0.8
+            0.4
           ],
           [
             5,
-            -0.1
+            1.3
           ],
           [
             6,
-            -0.4
+            3.6
           ]
         ]
       }
@@ -59,31 +59,24 @@
   },
   "wxrain": {
     "kind": "bar",
-    "title": "Rain chances peak at 63% this week in Bremen",
+    "title": "Rain chances peak at 95% this week in Bremen",
     "sub": "Bremen, chance of precipitation, %",
     "source": "Open-Meteo",
     "catW": 76,
     "rows": [
       {
-        "k": "12-01",
-        "v": 3,
-        "lab": "3%",
-        "hero": false,
-        "tip": "7°C, Overcast"
-      },
-      {
         "k": "12-02",
-        "v": 63,
-        "lab": "63%",
+        "v": 95,
+        "lab": "95%",
         "hero": true,
-        "tip": "8°C, Light rain"
+        "tip": "8°C, Rain showers"
       },
       {
         "k": "12-03",
-        "v": 43,
-        "lab": "43%",
+        "v": 35,
+        "lab": "35%",
         "hero": false,
-        "tip": "8°C, Light rain"
+        "tip": "7°C, Light rain"
       },
       {
         "k": "12-04",
@@ -97,21 +90,28 @@
         "v": 0,
         "lab": "0%",
         "hero": false,
-        "tip": "-1°C, Rime fog"
+        "tip": "-2°C, Rime fog"
       },
       {
         "k": "12-06",
-        "v": 8,
-        "lab": "8%",
+        "v": 3,
+        "lab": "3%",
         "hero": false,
         "tip": "0°C, Rime fog"
       },
       {
         "k": "12-07",
-        "v": 9,
-        "lab": "9%",
+        "v": 4,
+        "lab": "4%",
         "hero": false,
-        "tip": "0°C, Overcast"
+        "tip": "1°C, Fog"
+      },
+      {
+        "k": "12-08",
+        "v": 5,
+        "lab": "5%",
+        "hero": false,
+        "tip": "4°C, Dense drizzle"
       }
     ]
   },
@@ -137,7 +137,7 @@
       {
         "from": "tag_bremen",
         "to": "src_bremen_germany_google_news",
-        "v": 2
+        "v": 5
       }
     ]
   }
