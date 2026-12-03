@@ -3166,5 +3166,37 @@
     "lang": "de-DE",
     "d": "The account",
     "w": "“Ich möchte ein Konto eröffnen.”"
+  },
+  "lang_dasgirokonto": {
+    "t": "das Girokonto",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The checking account",
+    "w": "“Mein Girokonto kostet gar nichts.”"
+  },
+  "lang_kontrollieren": {
+    "t": "kontrollieren",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Control",
+    "w": "“Beim Auto müssen Sie regelmäßig das Öl kontrollieren.”"
+  },
+  "lang_diekontrolle": {
+    "t": "die Kontrolle",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The control",
+    "w": "“An den Grenzen gibt es kaum noch Kontrollen.”"
+  },
+  "lang_konzentrieren": {
+    "t": "konzentrieren",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Concentrate",
+    "w": "“Bitte stör mich jetzt nicht. Ich muss mich auf meine Arbeit konzentrieren.”"
   }
 }

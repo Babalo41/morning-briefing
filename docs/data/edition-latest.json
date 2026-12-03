@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-02",
-  "day": "Wed",
-  "dnum": "02",
+  "id": "2026-12-03",
+  "day": "Thu",
+  "dnum": "03",
   "mon": "Dec",
-  "date": "Wednesday 02 December 2026",
-  "headline": "Briefing refreshed 21:09 Berlin time",
-  "stand": "Automatically rebuilt at 21:09 — 12 sections tracked.",
+  "date": "Thursday 03 December 2026",
+  "headline": "Briefing refreshed 09:33 Berlin time",
+  "stand": "Automatically rebuilt at 09:33 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "mV2+1aKypw78zV535fDGoZXi4tI+L0AWR1NP2xO8blytwfyuKO9KwfwAropoXjoVHh/nziH8GkIDbC+JJqW7T+4D+xV4ps6J136KVMDRHbhRUtbe25V0rz2MKHzop6/TO3bAc/L0hkyIWgFzVPWN/2Iyy51PzXIE9NCjD7ao2hnbq/8CQ5ZH",
-      "iv": "QCE60cDL0kz4iTLx",
-      "salt": "OIMHeKQMZVCi5Yo8n/XsIw=="
+      "ciphertext": "t7FTOgWzr8PeKQRKIJGP/c0pX/yX0WLpgGooG31AXDiCulrovNgaIo0AU30WEALB+KKVFc8JqJMq9s6pwt8i5kh3HgU8VGRewkhMw93N3tpxF/1x6dHX0MnTFTHu/mC2/jdr0uGZPw00229sKC1Co3/DK6XTBCc1NOFAE7+xgKxCIgOOlB5O",
+      "iv": "5i8tsnIyoJHWkdUB",
+      "salt": "x1NSrpe14y7sQl1PaiPOUg=="
     },
     {
       "h": "Weather",
       "stats": [
         {
-          "n": "7°",
+          "n": "6°",
           "l": "right now"
         }
       ],
       "items": [
         {
-          "t": "Bremen: rain showers, high 8°C",
-          "b": "Low 3°C, gusts to 33 km/h. 7-day outlook below.",
+          "t": "Bremen: overcast, high 7°C",
+          "b": "Low 1°C, gusts to 20 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "pcwmjClj2z94VtB8Jf/t1iUXcg+4oqZ0Op0LjrBqnr+1K5naW8kogZQhopeLJ6p3a1YVgA0Y3Qi1zVdlgx4h6HBYMBaBBWgbS2z1RV+CZc1Any/8ZH+jEIMUqlDiyxad/wWEdCCLN3Bn8IfOZHkmh9sAtmZIapP9Oz1c",
-      "iv": "j7mhUh37CUWXHI3i",
-      "salt": "45M2KU7NHcLwQpzWEvXH6A=="
+      "ciphertext": "faTWgY94bnjub4Wp4ePygeL0jDudLiFaouIC7LS0hHCHlB0rUp4HReknsnv5YvQrJ9nyd2J3nL244ma5OY0McTyOiwm4zSAd//NuMbSfk08Bv9O+0Ck+G95rMUWSglpC+fE5+Qbf17/t0I/jePIGBHLE/CCtfpRkqWCv",
+      "iv": "oeuUfL1lH22dav7X",
+      "salt": "xXNuxSmmyOEyJjjBlLCwdQ=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "nOz8CVtk9KARGqaNQda6/ms8+skr3NUuPi+DZVKRaEoyVfMBRstV8J+N9yFG88IM8RqBlkHJqAAF3AuQlPdyhRCwCI/qxeaW7w1foP4qviPEH+mV47virB1Jx9xIK7pWRb63DBTEsewa4sOWGadLgFpf7qhBGE9BRkSUGebna1uyVGFeRTsQwCW4aItej5bICsy3qA+QCBZSpz4VogdyUGzdGNI4uxSrDqQxzgswhRwfClEQeBRQNLbHUv3ZsZ0XoM+Ga47kyRsHyZ7EcP95dbz1vZXodLabuIAFBEiwpxrD+tGvvaZFC54OjtLbf4u2tZ/OUKGB",
-      "iv": "TsQzoO21rUjdkEpG",
-      "salt": "44BbxJEpkiibyaiHLZIl0Q=="
+      "ciphertext": "dBIiv2SrMmxNueC2mknOAJm71BDY7GVWS9FcL4XbGcmuR+JparmF47XHYyBFFCade4OM5pYUy96/rMfCMEwraQWFAdGQ9MmQkATC6XWWVDIQPxHXePQVm6bgkBm/HdzlVVLKX/OJD3x13xp/zOCOs2epGytXNaWVjuwAcJCwBmWOea/Qa+Kmb6amYpNLF6J+ZT+nNaRxDKPCsP+WyKwISl+r32L07aPSQ1XwfNd55zh7JGx1t+gqaSFCnWOdQCHZ8MHH3DicmDUb91uLgyXX3kUF2uP5iUrAYJ627tcZMTSHaCZ+l+EAHE6zTtnufP+zeBnadjIq",
+      "iv": "c1UbYpWOVkZHOJtj",
+      "salt": "zj8YkExrWS/q2204srSmwg=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "/S0Pdquj078CBfH2gvO4udr4fS/sa4b1JUJKsEV6da2WSODLSsqRa1kN5KsjVOm7aoOKxfZVtpCLplLZOuaAvyIAEMckFDDrkaDHVGThUunPqH41ZixdSxR9RObKiqcvTxaprbIHcpz3m/7l1QQMZFm+fHQECUYSMm7pz3u7+HDjSrgWepK/08TcD2B7rl4dEWkgxfsIR8qfnkbr",
-      "iv": "+nqnKBdrjFkNVXWZ",
-      "salt": "Ku9aw7iODa/8oZ81Pk8G3g=="
+      "ciphertext": "O4rRkKSVx4g5D5yCeblRhmWETq9p6Tas50wjNuiJF1ktvqByf+9xG1Z6FmQYAMI7wD+ymyHJuHbKPUUkjuFg8GcdkyxQW96b75EMk5nHS/rJfJY9R/OkDosuBmdzvVdbA3TdRQdL5DHiSkIiTSk57THqDJ8uD6Na7odIeUfHx8zparaxU9nIajxSupncn2kTB4yEZ4mDPHbIZ1+E",
+      "iv": "l/SXO1tZfEluwW23",
+      "salt": "lm2UwRRM4G38aR1hHccqeQ=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -132,22 +132,6 @@
           "rel": "home"
         },
         {
-          "t": "German football club condemns racism after alleged Nazi salutes - ABC News & Headlines – Australian Broadcasting Corporation",
-          "b": "German football club condemns racism after alleged Nazi salutes  ABC News & Headlines – Australian Broadcasting Corporation",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmlOSmhuUFB2Z3dvQUNoem51X050c05lQl9XaEJ5YkxZcjVXcnkwN2Z1cmc0TXRnS0ZjSTBoTzZxUjI3V2N5bUZjY3IyZ3BLakpUOUVhNEtjY1M2NkY2ZUo1Qi1hMHhCRnpsZDBDMlBSNjVkR0xHbUhnNGdUYkNiamYzOWpzcENNWFptb2d3?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
-          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
           "t": "Tracking: Bhavnagar",
           "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
           "src": "system",
@@ -162,6 +146,22 @@
           "u": null,
           "tag": "Surat",
           "rel": "interest"
+        },
+        {
+          "t": "German football club condemns racism after alleged Nazi salutes - ABC News & Headlines – Australian Broadcasting Corporation",
+          "b": "German football club condemns racism after alleged Nazi salutes  ABC News & Headlines – Australian Broadcasting Corporation",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmlOSmhuUFB2Z3dvQUNoem51X050c05lQl9XaEJ5YkxZcjVXcnkwN2Z1cmc0TXRnS0ZjSTBoTzZxUjI3V2N5bUZjY3IyZ3BLakpUOUVhNEtjY1M2NkY2ZUo1Qi1hMHhCRnpsZDBDMlBSNjVkR0xHbUhnNGdUYkNiamYzOWpzcENNWFptb2d3?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match - Newsday",
+          "b": "Bremen condemns racism, right-wing extremism after alleged Hitler salutes at Bundesliga match  Newsday",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVPTzZFSW1jM3FxUVZlTDNfNWNCN293X2NLaWpoeU5uU3V6WmtHNzNoTnBBV25WZVpHNDNUNkRtODd4Ykx5bnRyQ3lBNkRfY1o4MFBYZGJiNGNmZm9MdDk4YnJmVlFIblhTT0lpa3o4c2FOVXozbGtsS25DSWNrc1B6RmlfbHBZV0NtZ3NyWjBCZw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
         },
         {
           "t": "📌 Condemns After Alleged",
@@ -187,23 +187,23 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "konsumieren",
-          "b": "<span class=\"jt\" data-g=\"lang_konsumieren\">konsumieren</span> — consume <span class=\"gram\">(konsumiert · konsumierte · hat konsumiert)</span>",
+          "t": "das Girokonto",
+          "b": "<span class=\"jt\" data-g=\"lang_dasgirokonto\">das Girokonto</span> — the checking account <span class=\"gram\">(plural: -en)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "der Konsum",
-          "b": "<span class=\"jt\" data-g=\"lang_derkonsum\">der Konsum</span> — the consumption",
+          "t": "kontrollieren",
+          "b": "<span class=\"jt\" data-g=\"lang_kontrollieren\">kontrollieren</span> — control <span class=\"gram\">(kontrolliert · kontrollierte · hat kontrolliert)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "der Kontakt",
-          "b": "<span class=\"jt\" data-g=\"lang_derkontakt\">der Kontakt</span> — the contact <span class=\"gram\">(plural: -e)</span>",
+          "t": "die Kontrolle",
+          "b": "<span class=\"jt\" data-g=\"lang_diekontrolle\">die Kontrolle</span> — the control <span class=\"gram\">(plural: -n)</span>",
           "src": "Goethe B1 · p.56"
         },
         {
-          "t": "das Konto",
-          "b": "<span class=\"jt\" data-g=\"lang_daskonto\">das Konto</span> — the account",
+          "t": "konzentrieren",
+          "b": "<span class=\"jt\" data-g=\"lang_konzentrieren\">konzentrieren</span> — concentrate <span class=\"gram\">(konzentriert sich · konzentrierte sich · hat sich konzentriert)</span>",
           "src": "Goethe B1 · p.56"
         }
       ]
