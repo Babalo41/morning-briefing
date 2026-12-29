@@ -1,6 +1,196 @@
 window.EDITION_DATA = {
-  "generated_at": "2026-12-03T09:33:42.848659+01:00",
+  "generated_at": "2026-12-29T16:02:07.913486+01:00",
   "editions": [
+    {
+      "id": "2026-12-29",
+      "day": "Tue",
+      "dnum": "29",
+      "mon": "Dec",
+      "date": "Tuesday 29 December 2026",
+      "headline": "Briefing refreshed 16:02 Berlin time",
+      "stand": "Automatically rebuilt at 16:02 — 12 sections tracked.",
+      "blocks": [
+        {
+          "h": "Needs Attention",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "l/JJ8Kxy/gk9YggvDF+3ztpYYJQr56aYUxCWXPonQEuRDBDaHLBRizzzewugEkexHpTjq9owbg34va6XhCpOurM4CNld+T6MSRq2Ov1fb0W12PGKmlIvit9tlSWPtBmyaCYPQgN2+HCKR4Y43Oaqh/EfsavONaB7st1KzdsN+Rcie2Pv8mYi",
+          "iv": "T9OMunHvoQIlV7YL",
+          "salt": "e2RfdySQnWGGh7ZoKyC6Xw=="
+        },
+        {
+          "h": "Weather",
+          "stats": [
+            {
+              "n": "8°",
+              "l": "right now"
+            }
+          ],
+          "items": [
+            {
+              "t": "Bremen: overcast, high 8°C",
+              "b": "Low 7°C, gusts to 47 km/h. 7-day outlook below.",
+              "src": "Open-Meteo"
+            }
+          ],
+          "chart": [
+            "wxtemp",
+            "wxrain"
+          ]
+        },
+        {
+          "h": "Week & Month Ahead",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "rXFnB1EWHGvl0ibXdOFeJu3M3UabhTRGfbIkby5Zm9GVi9i0hQIb5QBfvNSl2mfbcyEN7bhaNwt0VxEYkYN/CUqYMIacDIgCjh6cMgF8PlBGHDirYMFPWFtnKm0lw3m5DHY96ia3E/8ro46zGAw5Ya/Y9gxvKtMzXxVF",
+          "iv": "bBW+G27Pm3C9X39b",
+          "salt": "ffDSn51c73AmOKSednfdOQ=="
+        },
+        {
+          "h": "Diabetes & Supplies",
+          "count": 2,
+          "encrypted": true,
+          "ciphertext": "qDuGGCFpvfKvqN4dNW82PTHztf02Ge3FfM0OUAWORAZk3bfc4aDow9QxxgYOC7iyO3lSYkwvXw3ynzNdHQOU9+iTRlpx71d+HZZhR2gerkwjVgMX2A1yDR2JmoT7CKu/vdy0ayi5IpET1V+DPTLFJ2mxnjm/xiGquagAZj3i76ayyqvdnbB8y/EudNl++/LKDYTjlu9Zfuio1QZ4AbCjxd7SPvhTQhUiXKZF9GdpF+MpewyePMZFqZhqFbRQXoi3/05vfcGe1Sxr7rTcUBTO8OUMVUzvTTMVBMErR1TGFCA/wDOZe509ON22uXwGsVOdaLgLzTU+",
+          "iv": "VQ/FKf4xlLnco/gM",
+          "salt": "agoK0tPGUH0Ib5UjCqx3IA=="
+        },
+        {
+          "h": "Spending",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "6LDKsx6jsi10U26DwLeMUWfAFQN1Hg7swv+aRZRRiBAjd4L+qP3YTbpGuMQp4JpHWgxw/VTP0ciE36n2QefrSk5lM85HC6H0jv3RcMz1R8y/HrS42I9h8+vyAtS4NP+Tt3OQG9X6kz17jSWbkQZrFEYhQPC5Yk8zMNP+4GyXPS19sNDaZ5W2fPilXr2p76CUySFG3772EPVigT2m",
+          "iv": "B0MJ0kcY/QvvqMOJ",
+          "salt": "B2NvnGjERSuraqVnzIy99Q=="
+        },
+        {
+          "h": "ISTQB & Software Testing",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "profession_field"
+        },
+        {
+          "h": "Defense Electronics & Secure Networking",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "work_industry"
+        },
+        {
+          "h": "Network & Systems Engineering",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "network_systems"
+        },
+        {
+          "h": "Jira, Xray & Confluence",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "test_tooling"
+        },
+        {
+          "h": "Near Home",
+          "tags_section": "near_home",
+          "items": [
+            {
+              "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
+              "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0d2aXJ2b0U4TUNicWN6b1lBVmN4MHdTZ3pQUHJ5TS12U3dMQWRyRHJnQ1paaHhyZkRBTzBSX2VObkdRSlNURmNRc2FQRThmeldxWTY1cU1ob0N6Mkc4UWNFc0RzXzRHRmE0T09FUUhBQVB2cEdmTk5SZDBrVzJ4cmJIdGJVX01yUnV4T0Y2QldEVWdfTGVwV0xFVU5aRzBESEhCTjY2WmFrQVZaQnlwSGVxQmZHMFdlRVRTeGd6aW1RYjZ3QTc0aExB?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Bremen defender Stark set to become free agent in the summer - Yahoo Sports",
+              "b": "Bremen defender Stark set to become free agent in the summer  Yahoo Sports",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjVQNlQ3Wm1fQjRuSkNvcXJUVGRUVDJrVDlyenVOQ1VZNEJfVmZEN1dEc1REOHpYekR2VUNEVnJYZHhzd0N2aWtjV0NHbG1lSjduMHByLXZUYjNzcTJuT2laUmVhSFN1LVFIem4xT2Rab2hZTjNIM2dtd2M3ZVJDN0R0VzRpakZzVko4RWV4LVZydw?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
+              "b": "Bundesliga January 2027 Transfer Primers | Werder Bremen  Get German Football News",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkU4YzdRVmtGZmhnVlFWaTg3RlZadFJXOEpRQndfNy1scERVZVlNY0Izajd4bHlhS0dHMVBiSHVWVld4eFh4Vmp1SHM2enIzM0EtM2p2MzRJbzFLbUdGRUpycXQyTm1SYm0zMDRhLVMyN2ZQaElVZ09XQ3hSdw?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Tracking: Bhavnagar",
+              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Bhavnagar",
+              "rel": "family"
+            },
+            {
+              "t": "Tracking: Surat",
+              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Surat",
+              "rel": "interest"
+            }
+          ],
+          "chart": "near_home_flow"
+        },
+        {
+          "h": "World & Knowledge",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "world_and_knowledge"
+        },
+        {
+          "h": "Language Practice",
+          "items": [
+            {
+              "t": "ledig",
+              "b": "<span class=\"jt\" data-g=\"lang_ledig\">ledig</span> — single",
+              "src": "Goethe B1 · p.59"
+            },
+            {
+              "t": "leer",
+              "b": "<span class=\"jt\" data-g=\"lang_leer\">leer</span> — empty",
+              "src": "Goethe B1 · p.59"
+            },
+            {
+              "t": "legen",
+              "b": "<span class=\"jt\" data-g=\"lang_legen\">legen</span> — lay <span class=\"gram\">(legt · legte · hat gelegt)</span>",
+              "src": "Goethe B1 · p.59"
+            },
+            {
+              "t": "die Lehre",
+              "b": "<span class=\"jt\" data-g=\"lang_dielehre\">die Lehre</span> — the teaching",
+              "src": "Goethe B1 · p.59"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-03",
       "day": "Thu",
@@ -7161,292 +7351,6 @@ window.EDITION_DATA = {
           ]
         }
       ]
-    },
-    {
-      "id": "2026-11-03",
-      "day": "Tue",
-      "dnum": "03",
-      "mon": "Nov",
-      "date": "Tuesday 03 November 2026",
-      "headline": "Briefing refreshed 05:00 Berlin time",
-      "stand": "Automatically rebuilt at 05:00 — 12 sections tracked.",
-      "blocks": [
-        {
-          "h": "Needs Attention",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "DkZNEQ3fcggd2bfWVPmIAbQgpCaBAqGDkBce4GPfS/UxoNcRsfcMtDyBpUtrhNjFSyq5Sxv6jz4JoEnfJvu++DDi20h68gPG0qnTK4XVQu9j4Ht9Dg1xm9I+2XkIK2a7hYUoN5c3Mu15ModnM/v0vtxqXb7IAGHN7JVNR/gQqZbb3c6+71zK",
-          "iv": "tdVivErpR+ielt8U",
-          "salt": "xhmIw+kyYQGPLXwC8GnZ1g=="
-        },
-        {
-          "h": "Weather",
-          "stats": [
-            {
-              "n": "9°",
-              "l": "right now"
-            }
-          ],
-          "items": [
-            {
-              "t": "Bremen: rain showers, high 10°C",
-              "b": "Low 6°C, gusts to 26 km/h. 7-day outlook below.",
-              "src": "Open-Meteo"
-            }
-          ],
-          "chart": [
-            "wxtemp",
-            "wxrain"
-          ]
-        },
-        {
-          "h": "Week & Month Ahead",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "quYjSKcJghVIGoQ4k89n/u12/raeLBInc4sPjLfI2X84rovm3oFMXytzMQZwBxLw4G0kfu7z6i78FHrXit5ZOgg261reAA9aaXZjEkqIfbl/c52xyptcQs7lot4Ji/Qj2s+ju69cymMu8qxcWoDF2VzttvGO0ZbPhPT6",
-          "iv": "y3Piafg6GImNnl35",
-          "salt": "228b9SXiKyaQWDzV4alL/Q=="
-        },
-        {
-          "h": "Diabetes & Supplies",
-          "count": 2,
-          "encrypted": true,
-          "ciphertext": "2P7VwFFulryijUXcjkuHKDzjg4oeFd24y/WOTP08h5270ulgSgeQswzFH7cfcGwXrXUa9K1VqxEwnDl1Nr/9DAN0qe+/gQglFGBfKRXxp82ULDlaQMrRI4DUXkvQT/UV9iLG5z/45NF0QxS98KGOyScUPde0e8tdx1NAZdlPvon4dBjLGX8NM+YhJqEu7P0SGrLef51iFbz7VSwUdg5/kLJ1OH+5a1ImcfEDSHggrExMrRGX9GCO9IUpSYeFqyCQhh5EiN4/3DfxOBMrB75lbgz8FzToiV/+pXlzOCcZ2LhRBgDjxOEH30xi3PFwjY2JhsH0L5ns",
-          "iv": "jCLCSMHpgHeNiPvp",
-          "salt": "5JmXtvpVn+XAetKrCC+IxQ=="
-        },
-        {
-          "h": "Spending",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "8YtaeeOBYUUar5NpctN2dEsUDOTrejEaJi7uQrduhf+IX8/AtIzrnt1Pgy/7LokvL8WtUVSEkZdoGlujoUeWeDOxdndm8IPb/PWEg/RgxLtQhgSJ62rn/fIocBVHtuvss3526qQvfSovqetdbY24EF/LUV+bXDAicsTKowfG8yF7wdGAvD6qkNcx+s/so5pR40iTEgyxSQziDLi1",
-          "iv": "GyOO2Ff3E46fGVCQ",
-          "salt": "N1uauU2ytpQIC2dHjYO1Pg=="
-        },
-        {
-          "h": "ISTQB & Software Testing",
-          "items": [
-            {
-              "t": "📌 Istqb® Certified Tester",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI).",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "📌 Istqb® Testing Recognizes",
-              "b": "At a ceremony following the ISTQB® General Assembly meeting in Copenhagen, Denmark, Janet Gregory, internationally recognized author, speaker, and thought leader in software quality and agile testing, was honored with the ISTQB® Software Testing Excellence Award. The ISTQB® Software Testing Exce",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Finance Testing certification",
-              "b": "Brussels, 27 May 2026 – The International Software Testing Qualifications Board (ISTQB®) today announced the release of the ISTQB® Certified Tester Finance Testing (CT-FT) Syllabus v1.0, a new Specialist certification syllabus for professionals involved in software testing and quality assurance with",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-finance-testing-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Quality in DevOps certification",
-              "b": "Brussels, 27 May, 2026 – The International Software Testing Qualifications Board (ISTQB®) announces the official release of its latest specialist-level certification: Certified Tester Quality in DevOps (CT-QDO). The ISTQB® CT-QDO certification equips professionals working in DevOps-based software de",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-quality-in-devops-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Advanced-Level Agile Tester Certification Reflecting Industry Maturity",
-              "b": "ISTQB® has released the Certified Tester Advanced Level Agile Tester (CTAL-AT) v2.0, marking a significant step forward in Agile testing certification. The new version elevates Agile tester certification from foundation-level awareness to advanced-level professional capability.  This is not a routin",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-advanced-level-agile-tester-certification-reflecting-industry-maturity/"
-            },
-            {
-              "t": "ISTQB® Releases Certified Tester AI Testing (CT-AI) Syllabus Version 2.0",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released the Certified Tester AI Testing (CT-AI) Syllabus Version 2.0, marking a significant update to its specialist certification in AI testing. As AI systems move into production across a wide range of industries, the expectatio",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-releases-certified-tester-ai-testing-ct-ai-syllabus-version-2-0/"
-            },
-            {
-              "t": "ISTQB® Certified Tester – Testing with Generative AI (CT-GenAI) Press Release",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI). This cutting-edge certification equips testing professionals with the knowledge and skills t",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-certified-tester-specialist-level-testing-with-generative-ai-ct-genai-press-release/"
-            },
-            {
-              "t": "ISTQB® and iSAQB® Strengthen Collaboration in Software Testing and Software Architecture",
-              "b": "Memorandum of Understanding establishes the foundation for closer cooperation between software testing and software architecture On June 16, 2026, the International Software Testing Qualifications Board (ISTQB®) and the International Software Architecture Qualification Board (iSAQB®) signed a Memora",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-and-isaqb-strengthen-collaboration-in-software-testing-and-software-architecture/"
-            },
-            {
-              "t": "ISTQB® Announces Results of 2026 Executive Committee and Working Group Elections",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) is pleased to announce the results of the Executive Committee, Working Group leadership, and Funnel Representative, held during the ISTQB® General Assembly in Mauritius on 17 April 2026. EXECUTIVE COMMITTEE ELECTION RESULTS ISTQB® conf",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-results-of-2026-executive-committee-and-working-group-elections/"
-            },
-            {
-              "t": "ISTQB® Announces Minor Update to Certified Tester Testing with Generative AI (CT-GenAI)",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The update introduces targeted corrections, some terminology updates, and minor clarifications a",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-minor-update-to-certified-tester-testing-with-generative-ai-ct-genai/"
-            }
-          ],
-          "feed_section": "profession_field"
-        },
-        {
-          "h": "Defense Electronics & Secure Networking",
-          "items": [
-            {
-              "t": "Synology warns of C3RB3R ransomware attacks targeting NAS devices",
-              "b": "Taiwanese network-attached storage (NAS) appliance maker Synology warned customers to update their devices immediately due to a surge in C3RB3r ransomware attacks. [...]",
-              "src": "BleepingComputer",
-              "u": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/"
-            }
-          ],
-          "feed_section": "work_industry"
-        },
-        {
-          "h": "Network & Systems Engineering",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "network_systems"
-        },
-        {
-          "h": "Jira, Xray & Confluence",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "test_tooling"
-        },
-        {
-          "h": "Near Home",
-          "tags_section": "near_home",
-          "items": [
-            {
-              "t": "German Unity Day in Bremen: 'Many Strengths — One Country' - DW.com",
-              "b": "German Unity Day in Bremen: 'Many Strengths — One Country'  DW.com",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM0RxREwySWc3WlQ0Tlk4SWo3eWwyUlc3Q3BJeXZ5SHFvOThsZU1tVDZiOWdESXZtN2t3Mk5lOXZfdnJ1dXdrZWxyN0dVMGJHUHBUZm5QXzdiQkxCRGhzaGppQlBWQVFhckRBeHgtMXFtS0hQUDJKOXFFaXZCMG9raTFRQWwwcmxfRTM4ZlRfV0FjNl93QVlYWjltSUJjTXZBeXlGc1FqWlBXOFE3TnE5OUVSMjZiOWJfOTA2UzlhOG9XMW1hV1AtOXNoX2swLThVaE5jTEFIczFsSXlUSktQXzhCb19Ib1BkREwyV2VDdDdUekl1RDZ0TEdaSWFPSnJadkJxbg?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "The dachshund is the muse in an exhibition showcasing the sausage dog's history in art - Temple Daily Telegram",
-              "b": "The dachshund is the muse in an exhibition showcasing the sausage dog's history in art  Temple Daily Telegram",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2JYUHdUMDR6TnZ0VDdwUHVOazdaa2F6aXJuZ1JhUDJrTnphaG54ekxwd3VQTWdscFlGSmtubzJzYW44UWFpTjYzNUJvdHVISDVNOEJ5YlZ2N2t1YWx6cFg5M2VVWDBYcUZnWW5MNUtfblN3MjBGd3RoX3RsQVFiVi1fcVk?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Tracking: Bhavnagar",
-              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Bhavnagar",
-              "rel": "family"
-            },
-            {
-              "t": "Tracking: Surat",
-              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Surat",
-              "rel": "interest"
-            },
-            {
-              "t": "Germany Dachshund Art Exhibition - Bluefield Daily Telegraph",
-              "b": "Germany Dachshund Art Exhibition  Bluefield Daily Telegraph",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajNTVVkzOFEyRHZNSGlFdkkxbWRvbUVoSmw2bEh4U2ZGck05OUVsNm42LVB0aUcwVC1EdlptaE95LVh5SkFYeFU3UURCclZ3bEN3Zk1qc0RGS2pDczA3dUhJaklEYjJySk5YaUNLeWtwRnZibG5QdXNUd1Nkb1FSYi1ITjRlRGpjSnN3VThLSnFrQWE5N1FQbFJfZkdaWTU4NWlYeUpHWE9NZ00wb2c3Vm5YOXRiUEYyc2F6N0Y0SWE0Zw?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Niclas Füllkrug Propels Bremen Further Up the Standings - blue News",
-              "b": "Niclas Füllkrug Propels Bremen Further Up the Standings  blue News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEtsakxsWnVjbWtnZGFjSU1jTWNsSHBsMTJkY1NfUnJ4MGhiOFh2alBnNWtTbjRocDJ3UV9fd21MVE9UYlNZdFphSjFGTkp5VFZPQkx3cnRTX3lZaWlVNjlZRmJQSGtMWDZmVjljQzctN0ZtT0dQR2xCQXY4TktfNGlON2RRbFBoS0owVjhtQlVjbS1hWDczUW56VGtrZXBzd284cXJaVHcxRnc?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "The dachshund is the muse in an exhibition showcasing the sausage dog’s history in art - AP News",
-              "b": "The dachshund is the muse in an exhibition showcasing the sausage dog’s history in art  AP News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmVsYlZFOHY4cEQwS0V5VHd2TV9CMlk0NG9ySWhKb29QSVpsQWRSSVMyN1czYTdPOHRUWXZpYkN3VG52VGdxMjJILXVvXzkwYWpUTXlrSXBJZV9aRENMTGVPaGFuUTFnQ3RwNWpoOWxKQmlCcS1QbzR6TklTN1JyaHg2ZUVldmpkNFNuczF3bjlSZlc4VGVaOVNZUVFjMzdqdTdFMVQzOWJ3aDF4TEo5LQ?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Free-scoring Niclas Füllkrug strikes again - Get German Football News",
-              "b": "Free-scoring Niclas Füllkrug strikes again  Get German Football News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzZ4aTZ0STAyOVRCOUY5MUlvcWRzUnpKRTk2eURUdVFRVHNnUjNoSmw1VEtHaHVuSEdGTzUxTW9od3YzNE91cHYyUTQxSDFEUnhud0xDbkRDN0Zsem5mZTVmVmJlSlA1TjFGeGNzaVVBRFF1Q1FPaWg3ZTVPaGxickRIVmh6ZEE4?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Dachshunds at the center of exhibition in Germany - Taipei Times",
-              "b": "Dachshunds at the center of exhibition in Germany  Taipei Times",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15LUwyZ2tQemx4QUktS0VNZkxrVHVMRTVwaDdfa3hxXzJQZ2l0aFB3XzJfN1dfMkk5dGJselB1VDdUTDFkT1hhWS1SWTQzOVlVOGljb1BLNnBDTzdZZ3BDMHNXSTJmb0VjWGFfTUJfMjNvOENSUjgxcg?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "The dachshund is the muse in an exhibition showcasing the sausage dog's history in art - Traverse City Record-Eagle",
-              "b": "The dachshund is the muse in an exhibition showcasing the sausage dog's history in art  Traverse City Record-Eagle",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcDBtclJaUkNVODBWZmFoSjVDRlBLQTNGQk1OeHlraEZKeDU0eExGQ2hGOFpNZnV0VEgzU3F2a0g5Yk51cGx5OGp0QXVfRWk5Rk10ZFlPQmo3UWkzMTZ3dzJtQVN5aGhhaEdTOWc2TGlVLXZSakRDSTU0eDNKZGFaRmxrdGZvbkY0NmRFbExuNUU0ZE9ZTXRyMFlXM2pmZVVkejMtTm5ldjNnYVVqcnRPUTdHWDVpUnVOOU01UkN3TGRyeVgzYkdPLVlpb3JCOHFyb2JvclhVUjF3aFY5LXhtb1ZNcTdhdTNQVjhxajNYQTZidFdQODA4S2xYTWMtaVZKSkVWRGtLcXBOdw?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            }
-          ],
-          "chart": "near_home_flow"
-        },
-        {
-          "h": "World & Knowledge",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'World & Knowledge' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "world_and_knowledge"
-        },
-        {
-          "h": "Language Practice",
-          "items": [
-            {
-              "t": "jetzt",
-              "b": "<span class=\"jt\" data-g=\"lang_jetzt\">jetzt</span> — now",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "jeweils",
-              "b": "<span class=\"jt\" data-g=\"lang_jeweils\">jeweils</span> — each",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "der Journalist",
-              "b": "<span class=\"jt\" data-g=\"lang_derjournalist\">der Journalist</span> — the journalist <span class=\"gram\">(plural: -en)</span>",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "die Journalistin",
-              "b": "<span class=\"jt\" data-g=\"lang_diejournalistin\">die Journalistin</span> — the journalist <span class=\"gram\">(plural: -nen)</span>",
-              "src": "Goethe B1 · p.53"
-            }
-          ]
-        }
-      ]
     }
   ],
   "glossary": {
@@ -10649,22 +10553,54 @@ window.EDITION_DATA = {
       "lang": "de-DE",
       "d": "Concentrate",
       "w": "“Bitte stör mich jetzt nicht. Ich muss mich auf meine Arbeit konzentrieren.”"
+    },
+    "lang_ledig": {
+      "t": "ledig",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "Single",
+      "w": "“Wie ist Ihr Familienstand? – Ledig.”"
+    },
+    "lang_leer": {
+      "t": "leer",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "Empty",
+      "w": "“Das Restaurant war fast leer.”"
+    },
+    "lang_legen": {
+      "t": "legen",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "Lay",
+      "w": "“Ich habe Ihnen die Briefe auf den Schreibtisch gelegt.”"
+    },
+    "lang_dielehre": {
+      "t": "die Lehre",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The teaching",
+      "w": "“Mein Cousin will eine dreijährige Lehre machen.”"
     }
   },
   "charts": {
     "wxtemp": {
       "kind": "line",
-      "title": "9° is the high point this week in Bremen",
+      "title": "10° is the high point this week in Bremen",
       "sub": "Bremen, daily maximum temperature, °C",
       "source": "Open-Meteo",
       "xlabels": [
-        "12-03",
-        "12-04",
-        "12-05",
-        "12-06",
-        "12-07",
-        "12-08",
-        "12-09"
+        "12-29",
+        "12-30",
+        "12-31",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04"
       ],
       "yticks": [
         0,
@@ -10680,31 +10616,31 @@ window.EDITION_DATA = {
           "pts": [
             [
               0,
-              6.9
+              7.8
             ],
             [
               1,
-              1.0
+              9.6
             ],
             [
               2,
-              -0.7
+              7.6
             ],
             [
               3,
-              2.4
+              5.1
             ],
             [
               4,
-              5.2
+              4.7
             ],
             [
               5,
-              8.1
+              4.4
             ],
             [
               6,
-              9.0
+              3.3
             ]
           ]
         }
@@ -10712,59 +10648,59 @@ window.EDITION_DATA = {
     },
     "wxrain": {
       "kind": "bar",
-      "title": "Rain chances peak at 55% this week in Bremen",
+      "title": "Rain chances peak at 93% this week in Bremen",
       "sub": "Bremen, chance of precipitation, %",
       "source": "Open-Meteo",
       "catW": 76,
       "rows": [
         {
-          "k": "12-03",
-          "v": 55,
-          "lab": "55%",
-          "hero": true,
-          "tip": "7°C, Light rain"
-        },
-        {
-          "k": "12-04",
-          "v": 0,
-          "lab": "0%",
-          "hero": false,
-          "tip": "1°C, Unknown"
-        },
-        {
-          "k": "12-05",
-          "v": 0,
-          "lab": "0%",
-          "hero": false,
-          "tip": "-1°C, Rime fog"
-        },
-        {
-          "k": "12-06",
-          "v": 3,
-          "lab": "3%",
-          "hero": false,
-          "tip": "2°C, Rime fog"
-        },
-        {
-          "k": "12-07",
-          "v": 3,
-          "lab": "3%",
-          "hero": false,
-          "tip": "5°C, Light rain"
-        },
-        {
-          "k": "12-08",
-          "v": 5,
-          "lab": "5%",
+          "k": "12-29",
+          "v": 25,
+          "lab": "25%",
           "hero": false,
           "tip": "8°C, Light rain"
         },
         {
-          "k": "12-09",
-          "v": 43,
-          "lab": "43%",
+          "k": "12-30",
+          "v": 93,
+          "lab": "93%",
+          "hero": true,
+          "tip": "10°C, Light rain"
+        },
+        {
+          "k": "12-31",
+          "v": 60,
+          "lab": "60%",
           "hero": false,
-          "tip": "9°C, Light rain"
+          "tip": "8°C, Rain showers"
+        },
+        {
+          "k": "01-01",
+          "v": 61,
+          "lab": "61%",
+          "hero": false,
+          "tip": "5°C, Light rain"
+        },
+        {
+          "k": "01-02",
+          "v": 63,
+          "lab": "63%",
+          "hero": false,
+          "tip": "5°C, Overcast"
+        },
+        {
+          "k": "01-03",
+          "v": 15,
+          "lab": "15%",
+          "hero": false,
+          "tip": "4°C, Overcast"
+        },
+        {
+          "k": "01-04",
+          "v": 24,
+          "lab": "24%",
+          "hero": false,
+          "tip": "3°C, Light snow"
         }
       ]
     },
@@ -10790,7 +10726,7 @@ window.EDITION_DATA = {
         {
           "from": "tag_bremen",
           "to": "src_bremen_germany_google_news",
-          "v": 5
+          "v": 3
         }
       ]
     }
@@ -10827,6 +10763,16 @@ window.EDITION_DATA = {
           "t": "Vallabhi, the university that rivalled Nalanda",
           "key": "For three centuries, one of Asia's great universities sat in Saurashtra.",
           "b": "<p>From roughly 475 to 776 CE the peninsula was ruled by the <span class=\"jt\" data-g=\"maitraka\">Maitraka</span> dynasty from their capital at Vallabhi, near modern Bhavnagar. They began as generals for the Gupta empire and became independent kings as it fell apart.</p> <p>What makes them remarkable is what they funded. Vallabhi grew into a university drawing students from across India — the western counterpart to Nalanda in the east. The Chinese pilgrim Xuanzang, travelling in the 7th century, described several thousand monks studying there. It taught Buddhist philosophy alongside secular subjects, and the Maitrakas — Shaivite Hindus themselves — endowed Buddhist monasteries and Jain institutions without apparent conflict.</p> <p>Vallabhi's copper-plate land grants are one of the richest documentary sources for early medieval western India: hundreds survive, and they let historians reconstruct land tenure, taxation and religious patronage in unusual detail.</p> <p class=\"rem\"><b>Worth holding onto</b>Bhavnagar is not a modern city sitting on empty ground. It is twenty kilometres from what was, for three hundred years, one of the intellectual capitals of Asia.</p>\n"
+        },
+        {
+          "t": "Somnath, and the habit of rebuilding",
+          "key": "A temple destroyed at least six times and rebuilt every time.",
+          "b": "<p>On the southern coast at Veraval stands Somnath, counted as the first of the twelve <span class=\"jt\" data-g=\"jyotirlinga\">Jyotirlingas</span> — the shrines where Shiva is held to have manifested as a pillar of light.</p> <p>Its fame is inseparable from its destruction. Mahmud of Ghazni sacked it in 1026, and it was attacked and rebuilt repeatedly over the following centuries. The present temple is modern: reconstruction was driven by Sardar Vallabhbhai Patel after independence and completed in 1951, in the Chalukya style, on the original coastal site.</p> <p>Historians now read the medieval raids as being about wealth and prestige as much as religion — temples were treasuries — and note that the \"six destructions\" narrative was hardened considerably by colonial-era historiography. The temple matters as much for what people have made of its story as for the stone.</p> <p class=\"rem\"><b>Worth holding onto</b>Nothing stands between Somnath's shore and Antarctica — a pillar on the temple grounds marks the unbroken line of ocean south.</p>\n"
+        },
+        {
+          "t": "Junagadh, Girnar, and an emperor's rock",
+          "key": "An edict carved by Ashoka in 250 BCE still sits by the road to Girnar.",
+          "b": "<p>Junagadh — literally \"old fort\" — sits under Girnar, a volcanic massif sacred to both Jains and Hindus, climbed by a stone stairway of roughly ten thousand steps.</p> <p>Beside the path lies a granite boulder carrying fourteen Rock Edicts of the emperor Ashoka, carved around 250 BCE. They are not conquest inscriptions. They instruct officials on medical care for people and animals, the planting of shade trees and wells along roads, and restraint toward other sects. The same rock was reused twice more: by the Western Kshatrapa king Rudradaman in about 150 CE, and later by a Gupta ruler — three empires' worth of writing on one stone.</p> <p>From the 9th to 15th centuries the Chudasama dynasty ruled here, and the fort's later layers include Gujarat Sultanate and Mughal work. It is a single site where you can stand between the Mauryan empire and the British Raj.</p>\n"
         }
       ]
     },
@@ -10849,6 +10795,11 @@ window.EDITION_DATA = {
           "t": "Correlation, causation, and the third thing hiding behind both",
           "key": "Two lines moving together are rarely proof of a link — usually there is a third variable driving both.",
           "b": "<p>Ice-cream sales and drowning deaths rise and fall together across the year, almost in lockstep. Nobody sane concludes that ice cream causes drowning. The real driver is a third variable, hot weather, that pushes both numbers up at once. This is <b>confounding</b>, and it is behind more bad headlines than any other single statistical error.</p> <p>The trouble is that confounding is invisible unless you already suspect it. A study might find that people who take a particular vitamin live longer. It is a real correlation. But people who conscientiously buy and take vitamins also tend to exercise more, smoke less, and see a doctor regularly — the vitamin may be doing nothing at all, and simply travelling alongside genuinely healthy habits. This is sometimes called the <b>healthy-user effect</b>, and it has quietly wrecked the reputation of more supplements than any regulator has.</p> <p>Software testing runs into the same shape of problem constantly. Say a team notices that commits reviewed by a particular senior engineer ship with fewer defects. The tempting conclusion is \"her reviews catch more bugs.\" The confound: she is also disproportionately assigned to review the calmer, lower-risk changes, because people trust her with the important ones and route the messy, rushed work elsewhere. The review quality may matter not at all — the confound is what kind of code reaches her in the first place.</p> <p>The only real way to rule out confounding is a <b>randomised experiment</b> — assign the treatment (the vitamin, the code review, the drug) by coin flip rather than by choice, so that whatever kind of person or code tends to end up in one group is, on average, identical to what ends up in the other. This is why medicine treats randomised controlled trials as a different tier of evidence from observational studies, however large the observational dataset is. Size does not fix confounding; only randomisation does.</p> <p>Where you cannot randomise — you cannot force half of Bremen to eat more vitamin C to see what happens — the honest move is to name the plausible confounders out loud and explain why you do or do not think they account for the effect, rather than presenting a correlation as if it settles the question.</p> <p class=\"rem\"><b>Worth holding onto</b>Before believing \"X causes Y,\" ask what kind of thing would tend to have both X and Y already, for reasons that have nothing to do with X causing Y.</p>\n"
+        },
+        {
+          "t": "Why small samples lie louder than large ones",
+          "key": "A small study is not just less certain — it is far more likely to show an impressively large effect that is pure noise.",
+          "b": "<p>Flip a fair coin four times and getting three heads (75%) is unremarkable — it happens nearly a quarter of the time. Flip it four hundred times and getting 300 heads (also 75%) would be extraordinary, essentially impossible for a fair coin. Same percentage, wildly different meaning, because sample size changes everything about how much a given result should move your belief.</p> <p>This is why small studies routinely produce the flashiest headlines. A study of twelve people finding a supplement \"boosts memory by 40%\" sounds dramatic. A study of twelve thousand people finding a 2% effect sounds boring. The twelve-person study is almost always the less trustworthy one, precisely because small samples have enormous random swing built in — and a result only makes it into a headline if it happened to swing far from zero. This is one root of the <b>replication crisis</b> that has hit psychology and nutrition science particularly hard over the past fifteen years: striking small-sample results got published and publicised, then quietly failed to reproduce at scale.</p> <p>There is a direct analogue in test engineering. Running a flaky test three times and seeing it pass all three tells you almost nothing about its real pass rate — three data points cannot distinguish a 95%-reliable test from a 70%-reliable one. Confidence in a pass rate requires enough runs that the noise has a chance to average out, which is precisely why CI systems that track flake rate use rolling windows of hundreds of runs rather than a handful.</p> <p>The general rule, sometimes called the <b>law of large numbers</b> when stated properly: as a sample grows, its average gets closer and more reliably close to the true underlying value. Small samples do not just have wider error bars — they are disproportionately likely to be the ones you hear about, because extreme results are the ones that get shared.</p> <p class=\"rem warn\"><b>The tell</b>Whenever a striking result comes with an oddly specific but small sample size — \"in a study of 14 participants\" — treat the size itself as the headline, and the effect as provisional until someone runs it on hundreds.</p>\n"
         }
       ]
     },
@@ -10936,6 +10887,16 @@ window.EDITION_DATA = {
           "t": "Water's impossible climb",
           "key": "No pump lifts water up a tree. Evaporation pulls it, and the water column holds together.",
           "b": "<p>A tall tree lifts water a hundred metres with no moving parts. Suction from below cannot do it — a perfect vacuum only raises water about ten metres before the column breaks.</p> <p>The mechanism is the cohesion-tension theory. Water evaporates from leaf pores called stomata — <span class=\"jt\" data-g=\"transpiration\">transpiration</span>. That evaporation puts the water in the leaf under tension. Because water molecules hydrogen-bond strongly to each other (cohesion) and to the walls of the narrow xylem vessels (adhesion), the whole column from root to leaf behaves like a rope being pulled from the top.</p> <p>Two tissues do the transport. <b>Xylem</b> carries water upward and is made of dead, hollow cells. <b>Phloem</b> carries dissolved sugar in any direction and must be alive to work.</p> <p>Every stoma the plant opens to admit CO2 also lets water escape. That trade-off — food against thirst — shapes almost everything about how plants look. Desert plants open their stomata at night; conifer needles have sunken pores and a waxy skin.</p>\n"
+        },
+        {
+          "t": "How to read a plant you've never seen",
+          "key": "Six features, checked in order, get you to a family.",
+          "b": "<p>Identification is not memorising species. It is running a checklist.</p> <p><b>1. Habit</b> — herb, shrub, tree, climber, grass.<br> <b>2. Leaf arrangement</b> — alternate, opposite, or whorled around the stem. Surprisingly few plants have opposite leaves; noticing it eliminates most families at a stroke.<br> <b>3. Leaf shape and margin</b> — simple or compound; edge smooth, toothed or lobed.<br> <b>4. Venation</b> — parallel veins point to monocots (grasses, lilies, orchids, palms); a branching net points to dicots (most other flowering plants).<br> <b>5. Flower parts</b> — count petals. Multiples of three suggest a monocot; four or five suggest a dicot.<br> <b>6. Fruit</b> — often the single most diagnostic feature, and the one beginners skip.</p> <p>Monocot versus dicot is the first big fork, and it is visible from a distance: a wheat field and an oak are on opposite sides of it.</p>\n"
+        },
+        {
+          "t": "Six families you will actually meet",
+          "key": "Learn six families and you can place a large share of the plants around you.",
+          "b": "<p><b>Poaceae</b> — grasses. Hollow jointed stems, parallel veins, wind-pollinated flowers with no petals. Wheat, rice, maize, barley, bamboo, sugarcane. This one family feeds humanity.</p> <p><b>Fabaceae</b> — legumes. Pea-shaped flowers, seeds in a pod. Their roots host bacteria that fix nitrogen from air into usable form, which is why they restore soil and why crop rotation works. Beans, lentils, groundnut, clover, acacia.</p> <p><b>Asteraceae</b> — the daisy family, one of the largest. What looks like one flower is a dense head of many tiny ones. Sunflower, marigold, lettuce, dandelion.</p> <p><b>Rosaceae</b> — five petals, many stamens. Apple, pear, cherry, plum, almond, strawberry, rose.</p> <p><b>Lamiaceae</b> — mints. Square stems, opposite leaves, aromatic. Basil, tulsi, mint, rosemary, sage, oregano.</p> <p><b>Apiaceae</b> — carrot family. Tiny flowers in flat umbrella-shaped umbels, hollow grooved stems. Carrot, coriander, cumin, fennel, dill.</p> <p class=\"rem warn\"><b>A warning that matters</b>Apiaceae contains both your spice rack and hemlock, water hemlock and giant hogweed — among the most toxic plants in Europe. Never eat a wild umbellifer on family resemblance. This family is exactly why \"it looks like a carrot\" has killed people.</p>\n"
         }
       ]
     },
@@ -10953,6 +10914,16 @@ window.EDITION_DATA = {
           "t": "Water you can actually drink",
           "key": "Boil one minute. Filters miss viruses. Chemicals miss Cryptosporidium.",
           "b": "<p>Each method has a specific hole in it, and the holes do not overlap — which is the whole reason to know all three.</p> <p><b>Boiling</b> is the most reliable. The CDC's guidance is a rolling boil for <b>one minute</b>, or <b>three minutes above about 2,000 metres</b>, where water boils cooler. Boiling kills everything biological. It does not remove chemicals, heavy metals or salt.</p> <p><b>Filtering</b> depends entirely on pore size. A filter of 1 micron or smaller removes parasites. 0.3 micron or smaller removes bacteria as well. Neither removes <b>viruses</b> — those are far too small. Only reverse osmosis catches all three.</p> <p><b>Chemicals</b> — chlorine or iodine — kill bacteria and viruses reliably, but work poorly against parasites, and especially badly against <span class=\"jt\" data-g=\"crypto\">Cryptosporidium</span>, whose thick-walled cysts shrug off normal doses. Chlorine dioxide is better but slow.</p> <p>For cloudy water the order matters: let it settle, then filter, then disinfect. Particles physically shield organisms from both chemicals and UV light.</p> <p class=\"rem\"><b>Worth holding onto</b>Never ration water while you still have it. Dehydration impairs your judgement long before it threatens your life, and bad decisions kill faster than thirst. Drink it and go find more.</p>\n"
+        },
+        {
+          "t": "Staying warm is mostly staying dry",
+          "key": "You lose heat to the ground faster than to the air. Insulate underneath first.",
+          "b": "<p>Heat leaves you four ways: <b>conduction</b> (touching cold things — above all the ground), <b>convection</b> (wind stripping warmth away), <b>radiation</b> (mostly from the head and neck), and <b>evaporation</b> (sweat and wet clothing).</p> <p>People lying on cold ground lose heat to it far faster than to the air around them. A layer of leaves, branches, a pack or foam beneath you is worth more than another layer on top of you. This is the single most-missed point in cold weather.</p> <p>Dress in three layers: a base that moves sweat off the skin, a middle that traps air, an outer that blocks wind and rain. Wool and synthetics keep insulating when damp. <b>Cotton does not</b> — wet cotton actively drains heat, which is where the mountaineers' phrase \"cotton kills\" comes from.</p> <p>Sweating in the cold is dangerous. If you are working hard, remove a layer <i>before</i> you sweat through the ones underneath.</p> <p><span class=\"jt\" data-g=\"hypothermia\">Hypothermia</span> announces itself in order: shivering, then clumsiness and slurred speech, then confusion and — strangely — sometimes a feeling of being too hot. Someone who stops shivering while still cold is getting worse, not better.</p>\n"
+        },
+        {
+          "t": "Shelter, fast and small",
+          "key": "A shelter you can build in an hour beats a good one you never finish.",
+          "b": "<p>Choose the site before the design. You want to be out of the wind, off the low ground where cold air pools and water runs, away from dead branches overhead, and near — but not in — a water source.</p> <p><b>Small is warm.</b> The instinct is to build something roomy. Resist it: your body is the heat source, and a space barely larger than you warms up and stays warm. A cavity you fill is worth more than a hall you cannot heat.</p> <p>The generic pattern is a debris shelter: a ridgepole propped at one end, ribs leaned against it, then piled leaves and vegetation — a lot of it, thicker than seems reasonable, ideally an arm's depth. Stuff the inside with dry material too, so you are lying in insulation rather than on soil.</p> <p>In an urban emergency the same logic applies indoors: close off one small room rather than heating a flat, block draughts at the doors, and put something insulating between you and the floor.</p>\n"
         }
       ]
     }

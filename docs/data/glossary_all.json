@@ -3198,5 +3198,37 @@
     "lang": "de-DE",
     "d": "Concentrate",
     "w": "“Bitte stör mich jetzt nicht. Ich muss mich auf meine Arbeit konzentrieren.”"
+  },
+  "lang_ledig": {
+    "t": "ledig",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Single",
+    "w": "“Wie ist Ihr Familienstand? – Ledig.”"
+  },
+  "lang_leer": {
+    "t": "leer",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Empty",
+    "w": "“Das Restaurant war fast leer.”"
+  },
+  "lang_legen": {
+    "t": "legen",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Lay",
+    "w": "“Ich habe Ihnen die Briefe auf den Schreibtisch gelegt.”"
+  },
+  "lang_dielehre": {
+    "t": "die Lehre",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The teaching",
+    "w": "“Mein Cousin will eine dreijährige Lehre machen.”"
   }
 }

@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-29",
+  "day": "Tue",
+  "dnum": "29",
+  "mon": "Dec",
+  "date": "Tuesday 29 December 2026",
+  "headline": "Briefing refreshed 16:02 Berlin time",
+  "stand": "Automatically rebuilt at 16:02 — 12 sections tracked.",
+  "blocks": [
+    {
+      "h": "Needs Attention",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "l/JJ8Kxy/gk9YggvDF+3ztpYYJQr56aYUxCWXPonQEuRDBDaHLBRizzzewugEkexHpTjq9owbg34va6XhCpOurM4CNld+T6MSRq2Ov1fb0W12PGKmlIvit9tlSWPtBmyaCYPQgN2+HCKR4Y43Oaqh/EfsavONaB7st1KzdsN+Rcie2Pv8mYi",
+      "iv": "T9OMunHvoQIlV7YL",
+      "salt": "e2RfdySQnWGGh7ZoKyC6Xw=="
+    },
+    {
+      "h": "Weather",
+      "stats": [
+        {
+          "n": "8°",
+          "l": "right now"
+        }
+      ],
+      "items": [
+        {
+          "t": "Bremen: overcast, high 8°C",
+          "b": "Low 7°C, gusts to 47 km/h. 7-day outlook below.",
+          "src": "Open-Meteo"
+        }
+      ],
+      "chart": [
+        "wxtemp",
+        "wxrain"
+      ]
+    },
+    {
+      "h": "Week & Month Ahead",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "rXFnB1EWHGvl0ibXdOFeJu3M3UabhTRGfbIkby5Zm9GVi9i0hQIb5QBfvNSl2mfbcyEN7bhaNwt0VxEYkYN/CUqYMIacDIgCjh6cMgF8PlBGHDirYMFPWFtnKm0lw3m5DHY96ia3E/8ro46zGAw5Ya/Y9gxvKtMzXxVF",
+      "iv": "bBW+G27Pm3C9X39b",
+      "salt": "ffDSn51c73AmOKSednfdOQ=="
+    },
+    {
+      "h": "Diabetes & Supplies",
+      "count": 2,
+      "encrypted": true,
+      "ciphertext": "qDuGGCFpvfKvqN4dNW82PTHztf02Ge3FfM0OUAWORAZk3bfc4aDow9QxxgYOC7iyO3lSYkwvXw3ynzNdHQOU9+iTRlpx71d+HZZhR2gerkwjVgMX2A1yDR2JmoT7CKu/vdy0ayi5IpET1V+DPTLFJ2mxnjm/xiGquagAZj3i76ayyqvdnbB8y/EudNl++/LKDYTjlu9Zfuio1QZ4AbCjxd7SPvhTQhUiXKZF9GdpF+MpewyePMZFqZhqFbRQXoi3/05vfcGe1Sxr7rTcUBTO8OUMVUzvTTMVBMErR1TGFCA/wDOZe509ON22uXwGsVOdaLgLzTU+",
+      "iv": "VQ/FKf4xlLnco/gM",
+      "salt": "agoK0tPGUH0Ib5UjCqx3IA=="
+    },
+    {
+      "h": "Spending",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "6LDKsx6jsi10U26DwLeMUWfAFQN1Hg7swv+aRZRRiBAjd4L+qP3YTbpGuMQp4JpHWgxw/VTP0ciE36n2QefrSk5lM85HC6H0jv3RcMz1R8y/HrS42I9h8+vyAtS4NP+Tt3OQG9X6kz17jSWbkQZrFEYhQPC5Yk8zMNP+4GyXPS19sNDaZ5W2fPilXr2p76CUySFG3772EPVigT2m",
+      "iv": "B0MJ0kcY/QvvqMOJ",
+      "salt": "B2NvnGjERSuraqVnzIy99Q=="
+    },
+    {
+      "h": "ISTQB & Software Testing",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "profession_field"
+    },
+    {
+      "h": "Defense Electronics & Secure Networking",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "work_industry"
+    },
+    {
+      "h": "Network & Systems Engineering",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "network_systems"
+    },
+    {
+      "h": "Jira, Xray & Confluence",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "test_tooling"
+    },
+    {
+      "h": "Near Home",
+      "tags_section": "near_home",
+      "items": [
+        {
+          "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
+          "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0d2aXJ2b0U4TUNicWN6b1lBVmN4MHdTZ3pQUHJ5TS12U3dMQWRyRHJnQ1paaHhyZkRBTzBSX2VObkdRSlNURmNRc2FQRThmeldxWTY1cU1ob0N6Mkc4UWNFc0RzXzRHRmE0T09FUUhBQVB2cEdmTk5SZDBrVzJ4cmJIdGJVX01yUnV4T0Y2QldEVWdfTGVwV0xFVU5aRzBESEhCTjY2WmFrQVZaQnlwSGVxQmZHMFdlRVRTeGd6aW1RYjZ3QTc0aExB?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Bremen defender Stark set to become free agent in the summer - Yahoo Sports",
+          "b": "Bremen defender Stark set to become free agent in the summer  Yahoo Sports",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjVQNlQ3Wm1fQjRuSkNvcXJUVGRUVDJrVDlyenVOQ1VZNEJfVmZEN1dEc1REOHpYekR2VUNEVnJYZHhzd0N2aWtjV0NHbG1lSjduMHByLXZUYjNzcTJuT2laUmVhSFN1LVFIem4xT2Rab2hZTjNIM2dtd2M3ZVJDN0R0VzRpakZzVko4RWV4LVZydw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
+          "b": "Bundesliga January 2027 Transfer Primers | Werder Bremen  Get German Football News",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkU4YzdRVmtGZmhnVlFWaTg3RlZadFJXOEpRQndfNy1scERVZVlNY0Izajd4bHlhS0dHMVBiSHVWVld4eFh4Vmp1SHM2enIzM0EtM2p2MzRJbzFLbUdGRUpycXQyTm1SYm0zMDRhLVMyN2ZQaElVZ09XQ3hSdw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Tracking: Bhavnagar",
+          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Bhavnagar",
+          "rel": "family"
+        },
+        {
+          "t": "Tracking: Surat",
+          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Surat",
+          "rel": "interest"
+        }
+      ],
+      "chart": "near_home_flow"
+    },
+    {
+      "h": "World & Knowledge",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "world_and_knowledge"
+    },
+    {
+      "h": "Language Practice",
+      "items": [
+        {
+          "t": "ledig",
+          "b": "<span class=\"jt\" data-g=\"lang_ledig\">ledig</span> — single",
+          "src": "Goethe B1 · p.59"
+        },
+        {
+          "t": "leer",
+          "b": "<span class=\"jt\" data-g=\"lang_leer\">leer</span> — empty",
+          "src": "Goethe B1 · p.59"
+        },
+        {
+          "t": "legen",
+          "b": "<span class=\"jt\" data-g=\"lang_legen\">legen</span> — lay <span class=\"gram\">(legt · legte · hat gelegt)</span>",
+          "src": "Goethe B1 · p.59"
+        },
+        {
+          "t": "die Lehre",
+          "b": "<span class=\"jt\" data-g=\"lang_dielehre\">die Lehre</span> — the teaching",
+          "src": "Goethe B1 · p.59"
+        }
+      ]
+    }
+  ]
+}
