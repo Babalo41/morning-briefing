@@ -3230,5 +3230,37 @@
     "lang": "de-DE",
     "d": "The teaching",
     "w": "“Mein Cousin will eine dreijährige Lehre machen.”"
+  },
+  "lang_dielehrstelle": {
+    "t": "die Lehrstelle",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The apprenticeship",
+    "w": "“Es sind noch viele Lehrstellen frei.”"
+  },
+  "lang_derlehrer": {
+    "t": "der Lehrer",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The teacher",
+    "w": "“Die Lehrerin hat heute viele Hausauf-”"
+  },
+  "lang_dielehrerin": {
+    "t": "die Lehrerin",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The teacher",
+    "w": "“gaben gegeben.”"
+  },
+  "lang_derlehrling": {
+    "t": "der Lehrling",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The apprentice",
+    "w": "“Als Lehrling verdient man nicht sehr viel Geld.”"
   }
 }

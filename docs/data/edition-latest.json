@@ -1,19 +1,19 @@
 {
-  "id": "2026-12-29",
-  "day": "Tue",
-  "dnum": "29",
+  "id": "2026-12-30",
+  "day": "Wed",
+  "dnum": "30",
   "mon": "Dec",
-  "date": "Tuesday 29 December 2026",
-  "headline": "Briefing refreshed 16:02 Berlin time",
-  "stand": "Automatically rebuilt at 16:02 — 12 sections tracked.",
+  "date": "Wednesday 30 December 2026",
+  "headline": "Briefing refreshed 20:17 Berlin time",
+  "stand": "Automatically rebuilt at 20:17 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "l/JJ8Kxy/gk9YggvDF+3ztpYYJQr56aYUxCWXPonQEuRDBDaHLBRizzzewugEkexHpTjq9owbg34va6XhCpOurM4CNld+T6MSRq2Ov1fb0W12PGKmlIvit9tlSWPtBmyaCYPQgN2+HCKR4Y43Oaqh/EfsavONaB7st1KzdsN+Rcie2Pv8mYi",
-      "iv": "T9OMunHvoQIlV7YL",
-      "salt": "e2RfdySQnWGGh7ZoKyC6Xw=="
+      "ciphertext": "2VfmPEFrsyYA5yAbjprpbrvVg0l8elHSyi6MeZ9C38PTaJXnzFS5z69hW9txS/jAWdd9jzpA9H/banEtcTYA/su+45Wnkh5u4FiGcfjc7qya0WWM8CnTDw6lqRL6SfkcQpayY2OfoJIQL+WyPjRUZCTHPoghmadvkfZaapHMCbS0zGJNGDqH",
+      "iv": "XYQwTGjNvFTvUav8",
+      "salt": "vfenlWShKN+aj60jHAV6Aw=="
     },
     {
       "h": "Weather",
@@ -25,8 +25,8 @@
       ],
       "items": [
         {
-          "t": "Bremen: overcast, high 8°C",
-          "b": "Low 7°C, gusts to 47 km/h. 7-day outlook below.",
+          "t": "Bremen: light rain, high 10°C",
+          "b": "Low 7°C, gusts to 48 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "rXFnB1EWHGvl0ibXdOFeJu3M3UabhTRGfbIkby5Zm9GVi9i0hQIb5QBfvNSl2mfbcyEN7bhaNwt0VxEYkYN/CUqYMIacDIgCjh6cMgF8PlBGHDirYMFPWFtnKm0lw3m5DHY96ia3E/8ro46zGAw5Ya/Y9gxvKtMzXxVF",
-      "iv": "bBW+G27Pm3C9X39b",
-      "salt": "ffDSn51c73AmOKSednfdOQ=="
+      "ciphertext": "pMWi0U1fbhiHsQSwrS5y9MjkYLuDykwVB/Fc4IZlNJ+tzSsp952eLMPhYljRAXb7srU0YsgyBxlxDjpc7HN4fRU4nBgud6WPLNU/9iOdc017iEzQ4a1ZO8Jmq9ZIiBHt2FIrpX9IPu0w7cDJ0GJYMu3aZNLP9ewmEhJM",
+      "iv": "4U67UPlFQVRsyBAP",
+      "salt": "lxWaXNzKZ6eQ8P1gioPVXw=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "qDuGGCFpvfKvqN4dNW82PTHztf02Ge3FfM0OUAWORAZk3bfc4aDow9QxxgYOC7iyO3lSYkwvXw3ynzNdHQOU9+iTRlpx71d+HZZhR2gerkwjVgMX2A1yDR2JmoT7CKu/vdy0ayi5IpET1V+DPTLFJ2mxnjm/xiGquagAZj3i76ayyqvdnbB8y/EudNl++/LKDYTjlu9Zfuio1QZ4AbCjxd7SPvhTQhUiXKZF9GdpF+MpewyePMZFqZhqFbRQXoi3/05vfcGe1Sxr7rTcUBTO8OUMVUzvTTMVBMErR1TGFCA/wDOZe509ON22uXwGsVOdaLgLzTU+",
-      "iv": "VQ/FKf4xlLnco/gM",
-      "salt": "agoK0tPGUH0Ib5UjCqx3IA=="
+      "ciphertext": "yAZUBycO1NJqDpLrOaaeTZ0QUf+yygwAox2WZdQ+lpbt7KfmxPZFYaCkjjDg/NfkLi3d3F2gdkx/ib60wJw8oswtEGaCAiQhhrHKsQBqMX2CbuhxlYZaotPTzanHyZFIyHZ/bjalljzp2QgKtuRSwzaBp6edLSQWPwxSrnP8p7FLksBD/NNTnXgPA5NPLx2qJ/Vk/ygPNS+9Jis7hwcscWXSk1WJcoedzZ/YwkKvMM51OGXurnKZOaMpzUE7nKrSPkmQXl3yBs2JybmUCAasiB+QKdU8yXP8/SWQcx4g7TA0chjS9vuQTMT8B6APZ2ox6oe/wOml",
+      "iv": "ypwV0KFHvpZ0W5hg",
+      "salt": "dAzxKJVKoF5bLqjBV655jg=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "6LDKsx6jsi10U26DwLeMUWfAFQN1Hg7swv+aRZRRiBAjd4L+qP3YTbpGuMQp4JpHWgxw/VTP0ciE36n2QefrSk5lM85HC6H0jv3RcMz1R8y/HrS42I9h8+vyAtS4NP+Tt3OQG9X6kz17jSWbkQZrFEYhQPC5Yk8zMNP+4GyXPS19sNDaZ5W2fPilXr2p76CUySFG3772EPVigT2m",
-      "iv": "B0MJ0kcY/QvvqMOJ",
-      "salt": "B2NvnGjERSuraqVnzIy99Q=="
+      "ciphertext": "7+3bCJC/NmJHDTeNdsK74qso8BGwMi32Mb65x2umuB8KgzJLxJnJ+EhXP42PYKP/bj1oefJH/Q8Way0Ug/1nZ9Me9lzUzrKdUytkb6oLQE20/8CZ0/xGDr60eQJ3GCrMXuH8tCfSvOrEAt22XvbLZVcMUmLkqVGR6XgbX2Zxr8l4IUAR/OxQsWXiflfWXxP7IKaAWZINMmR1uCgO",
+      "iv": "vhTlmTqH5W0dWm5F",
+      "salt": "wZ8Z661tMRhAosUwMzAgoQ=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -108,6 +108,22 @@
       "tags_section": "near_home",
       "items": [
         {
+          "t": "Top 5 Germany Games of 2026 - Yahoo Sports",
+          "b": "Top 5 Germany Games of 2026  Yahoo Sports",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmpWRmgwckQ4OUhUX1d6ODdNT2x4X3VUSDVjb2FFSXJJanZHYzlMN0xOeUszWkFCei00VWZHTjlGQ0VaVW5COVJfelRXUFRiOW0zaFZabXFMZkNJU3pSUEJFSy1PUWtDd2Y1bDFtZUdmSGxlaG01M3NlYjNmbGZjNzdCeUs3Y0k?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "The 20-year-old Turkish referee is making history in Germany. - Haberler.com",
+          "b": "The 20-year-old Turkish referee is making history in Germany.  Haberler.com",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBCdVZKdE9jcDMwSmxKWHZwSHlfMWxqNUVFQjNGMEhHVnM2OXZvaGlHdWduQmZKTVJEc3ROV3JsSFpianhmUlNiLXhGYWg5WjZ2QlhUVnJDMWRJdDAyaWdQZFhtR1ZGTk9NZ2lYRTk5cTFxb3ozcnhldWM2TVk4b3hXUjgzUlFEQlE?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
           "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
           "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
           "src": "\"Bremen, Germany\" - Google News",
@@ -124,10 +140,10 @@
           "rel": "home"
         },
         {
-          "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
-          "b": "Bundesliga January 2027 Transfer Primers | Werder Bremen  Get German Football News",
+          "t": "University of Bremen in Germany - Mindanao Times",
+          "b": "University of Bremen in Germany  Mindanao Times",
           "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkU4YzdRVmtGZmhnVlFWaTg3RlZadFJXOEpRQndfNy1scERVZVlNY0Izajd4bHlhS0dHMVBiSHVWVld4eFh4Vmp1SHM2enIzM0EtM2p2MzRJbzFLbUdGRUpycXQyTm1SYm0zMDRhLVMyN2ZQaElVZ09XQ3hSdw?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81c194ejVUcVJFQ3JNQTZuWXZaRE1wdGZhVUNGWmhrcUhOSlZZdVpLNG1mTGY3RTZyN1hEM21aWDhhaUFKLUxIZXRtMmVub1RsZTF5SWtnQTc3U29xTlBZR3Y1akN3Z3ZnTDRpdlNXNFZLa0J0eTF3aQ?oc=5",
           "tag": "Bremen",
           "rel": "home"
         },
@@ -146,6 +162,20 @@
           "u": null,
           "tag": "Surat",
           "rel": "interest"
+        },
+        {
+          "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
+          "b": "Bundesliga January 2027 Transfer Primers | Werder Bremen  Get German Football News",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkU4YzdRVmtGZmhnVlFWaTg3RlZadFJXOEpRQndfNy1scERVZVlNY0Izajd4bHlhS0dHMVBiSHVWVld4eFh4Vmp1SHM2enIzM0EtM2p2MzRJbzFLbUdGRUpycXQyTm1SYm0zMDRhLVMyN2ZQaElVZ09XQ3hSdw?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "📌 Yahoo Sports Germany",
+          "b": "Top 5 Germany Games of 2026  Yahoo Sports Bremen defender Stark set to become free agent in the summer  Yahoo Sports",
+          "src": "insight",
+          "u": null
         }
       ],
       "chart": "near_home_flow"
@@ -165,24 +195,24 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "ledig",
-          "b": "<span class=\"jt\" data-g=\"lang_ledig\">ledig</span> — single",
+          "t": "die Lehrstelle",
+          "b": "<span class=\"jt\" data-g=\"lang_dielehrstelle\">die Lehrstelle</span> — the apprenticeship <span class=\"gram\">(plural: -n)</span>",
           "src": "Goethe B1 · p.59"
         },
         {
-          "t": "leer",
-          "b": "<span class=\"jt\" data-g=\"lang_leer\">leer</span> — empty",
-          "src": "Goethe B1 · p.59"
+          "t": "der Lehrer",
+          "b": "<span class=\"jt\" data-g=\"lang_derlehrer\">der Lehrer</span> — the teacher <span class=\"gram\">(plural: -)</span>",
+          "src": "Goethe B1 · p.60"
         },
         {
-          "t": "legen",
-          "b": "<span class=\"jt\" data-g=\"lang_legen\">legen</span> — lay <span class=\"gram\">(legt · legte · hat gelegt)</span>",
-          "src": "Goethe B1 · p.59"
+          "t": "die Lehrerin",
+          "b": "<span class=\"jt\" data-g=\"lang_dielehrerin\">die Lehrerin</span> — the teacher <span class=\"gram\">(plural: -nen)</span>",
+          "src": "Goethe B1 · p.60"
         },
         {
-          "t": "die Lehre",
-          "b": "<span class=\"jt\" data-g=\"lang_dielehre\">die Lehre</span> — the teaching",
-          "src": "Goethe B1 · p.59"
+          "t": "der Lehrling",
+          "b": "<span class=\"jt\" data-g=\"lang_derlehrling\">der Lehrling</span> — the apprentice <span class=\"gram\">(plural: -e)</span>",
+          "src": "Goethe B1 · p.60"
         }
       ]
     }
