@@ -3262,5 +3262,37 @@
     "lang": "de-DE",
     "d": "The apprentice",
     "w": "“Als Lehrling verdient man nicht sehr viel Geld.”"
+  },
+  "lang_leicht": {
+    "t": "leicht",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Easily",
+    "w": "“Der Koffer ist ganz leicht. Ich kann ihn allein tragen.”"
+  },
+  "lang_leid": {
+    "t": "leid",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Sorry",
+    "w": "“Die Frau tut mir leid.”"
+  },
+  "lang_leiden": {
+    "t": "leiden",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Suffer",
+    "w": "“Er leidet an einer schweren Krankheit.”"
+  },
+  "lang_leider": {
+    "t": "leider",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Unfortunately",
+    "w": "“Da kann ich Ihnen leider nicht helfen.”"
   }
 }

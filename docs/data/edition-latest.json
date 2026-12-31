@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-30",
-  "day": "Wed",
-  "dnum": "30",
+  "id": "2026-12-31",
+  "day": "Thu",
+  "dnum": "31",
   "mon": "Dec",
-  "date": "Wednesday 30 December 2026",
-  "headline": "Briefing refreshed 20:17 Berlin time",
-  "stand": "Automatically rebuilt at 20:17 — 12 sections tracked.",
+  "date": "Thursday 31 December 2026",
+  "headline": "Briefing refreshed 09:03 Berlin time",
+  "stand": "Automatically rebuilt at 09:03 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "2VfmPEFrsyYA5yAbjprpbrvVg0l8elHSyi6MeZ9C38PTaJXnzFS5z69hW9txS/jAWdd9jzpA9H/banEtcTYA/su+45Wnkh5u4FiGcfjc7qya0WWM8CnTDw6lqRL6SfkcQpayY2OfoJIQL+WyPjRUZCTHPoghmadvkfZaapHMCbS0zGJNGDqH",
-      "iv": "XYQwTGjNvFTvUav8",
-      "salt": "vfenlWShKN+aj60jHAV6Aw=="
+      "ciphertext": "Yu2J8cvBfrX+oJTFxlV20aBemCUUOR1EVEfpgR5tbveqICxkyzCFtK0OS7CbkwhKYyXoziriAFMXdK8LPpVPOG6h8onScaq9DCwQXdKqg15iWpLLd3LwWfe9jXRfrMWm7ZZVa2RBfcw+3FIrMNByqbnk3NKpnCMapMYKihj5hV3/mbhIdrPt",
+      "iv": "X0SNeveU7lqKCNTY",
+      "salt": "Qcdc/Ecl9pQ1y8jNbECMBw=="
     },
     {
       "h": "Weather",
       "stats": [
         {
-          "n": "8°",
+          "n": "6°",
           "l": "right now"
         }
       ],
       "items": [
         {
-          "t": "Bremen: light rain, high 10°C",
-          "b": "Low 7°C, gusts to 48 km/h. 7-day outlook below.",
+          "t": "Bremen: light rain, high 7°C",
+          "b": "Low 4°C, gusts to 45 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "pMWi0U1fbhiHsQSwrS5y9MjkYLuDykwVB/Fc4IZlNJ+tzSsp952eLMPhYljRAXb7srU0YsgyBxlxDjpc7HN4fRU4nBgud6WPLNU/9iOdc017iEzQ4a1ZO8Jmq9ZIiBHt2FIrpX9IPu0w7cDJ0GJYMu3aZNLP9ewmEhJM",
-      "iv": "4U67UPlFQVRsyBAP",
-      "salt": "lxWaXNzKZ6eQ8P1gioPVXw=="
+      "ciphertext": "HlyWcqX1+hPTtXyAR3SCLZsZ0RM/4ir+QEtaiOfRgSBGrcyMZh777sxlgxFb2Opj9sILFei3RfJ9K2sCKpLwfOKgFalhN6EVf7aCAcQwcCvXo8rJIysNtBrocNowQsHtVjWbUFxBel/NDyU0SCWRVh6h71zjRg9YPVMJ",
+      "iv": "PpEAR5BKdJYhdUBD",
+      "salt": "W3OEEh6s3lsTUUrvfhEfGg=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "yAZUBycO1NJqDpLrOaaeTZ0QUf+yygwAox2WZdQ+lpbt7KfmxPZFYaCkjjDg/NfkLi3d3F2gdkx/ib60wJw8oswtEGaCAiQhhrHKsQBqMX2CbuhxlYZaotPTzanHyZFIyHZ/bjalljzp2QgKtuRSwzaBp6edLSQWPwxSrnP8p7FLksBD/NNTnXgPA5NPLx2qJ/Vk/ygPNS+9Jis7hwcscWXSk1WJcoedzZ/YwkKvMM51OGXurnKZOaMpzUE7nKrSPkmQXl3yBs2JybmUCAasiB+QKdU8yXP8/SWQcx4g7TA0chjS9vuQTMT8B6APZ2ox6oe/wOml",
-      "iv": "ypwV0KFHvpZ0W5hg",
-      "salt": "dAzxKJVKoF5bLqjBV655jg=="
+      "ciphertext": "FHJ5vQrsumSRG+84rxKPmlqMSaJ1zebvL5u6/Y2SA4PEwLv6m4XK2+15sZfV5XvtFdEx7en5BdzahuZ5MkIihBIm6Ml7UlyeO7+WSOInS3cgHyiatwwcvETIvGFTHkYxMjXUQYtkc/eS+xJZGxdbD+0EELwDmVitVg7YnSPIlWEWnHGLT9AQIhw5tDqEhsp0E5DWS7Y0D1GA7CMYgCzJZGdpoXnUOXjusQbykMnz3RztvVSeY+aiy+vlW3Z517Rz1P+nnMUeWR+W6Ms7QoqiqqTOoJhLjvHMCCgqyHSqu542HRw2PQDOekEJIB97x+C/lZdXNqqs",
+      "iv": "s9B93MWxSKFlyTgO",
+      "salt": "KqitoiXwqNBz5OdaJxYsHA=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "7+3bCJC/NmJHDTeNdsK74qso8BGwMi32Mb65x2umuB8KgzJLxJnJ+EhXP42PYKP/bj1oefJH/Q8Way0Ug/1nZ9Me9lzUzrKdUytkb6oLQE20/8CZ0/xGDr60eQJ3GCrMXuH8tCfSvOrEAt22XvbLZVcMUmLkqVGR6XgbX2Zxr8l4IUAR/OxQsWXiflfWXxP7IKaAWZINMmR1uCgO",
-      "iv": "vhTlmTqH5W0dWm5F",
-      "salt": "wZ8Z661tMRhAosUwMzAgoQ=="
+      "ciphertext": "gnFbcxPUJ5SrQsL+RcWBdvMd+uN32mMHi9Xcp/SIGObKjRaP72aK3Ytz9ikyeN5W828x5OjyNE7S5vBE4O/SaosxFVZ8SM+4Zme3GmrAMO/hLoWMQQMRNWSb9wLzQUDB9TZYkU9jCMhoRhpLgnK4I9k0IH72r8PYRUXmhk6BzDduTpdJ2HJDhVSdwAik/YPhWpEZfPYfnabnA7pm",
+      "iv": "5U8lYKsXcGd6FMOB",
+      "salt": "9Pt7gJMh7NNbnxVrtG/8oA=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -140,14 +140,6 @@
           "rel": "home"
         },
         {
-          "t": "University of Bremen in Germany - Mindanao Times",
-          "b": "University of Bremen in Germany  Mindanao Times",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81c194ejVUcVJFQ3JNQTZuWXZaRE1wdGZhVUNGWmhrcUhOSlZZdVpLNG1mTGY3RTZyN1hEM21aWDhhaUFKLUxIZXRtMmVub1RsZTF5SWtnQTc3U29xTlBZR3Y1akN3Z3ZnTDRpdlNXNFZLa0J0eTF3aQ?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
           "t": "Tracking: Bhavnagar",
           "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
           "src": "system",
@@ -162,6 +154,14 @@
           "u": null,
           "tag": "Surat",
           "rel": "interest"
+        },
+        {
+          "t": "University of Bremen in Germany - Mindanao Times",
+          "b": "University of Bremen in Germany  Mindanao Times",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81c194ejVUcVJFQ3JNQTZuWXZaRE1wdGZhVUNGWmhrcUhOSlZZdVpLNG1mTGY3RTZyN1hEM21aWDhhaUFKLUxIZXRtMmVub1RsZTF5SWtnQTc3U29xTlBZR3Y1akN3Z3ZnTDRpdlNXNFZLa0J0eTF3aQ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
         },
         {
           "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
@@ -195,23 +195,23 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "die Lehrstelle",
-          "b": "<span class=\"jt\" data-g=\"lang_dielehrstelle\">die Lehrstelle</span> — the apprenticeship <span class=\"gram\">(plural: -n)</span>",
-          "src": "Goethe B1 · p.59"
-        },
-        {
-          "t": "der Lehrer",
-          "b": "<span class=\"jt\" data-g=\"lang_derlehrer\">der Lehrer</span> — the teacher <span class=\"gram\">(plural: -)</span>",
+          "t": "leicht",
+          "b": "<span class=\"jt\" data-g=\"lang_leicht\">leicht</span> — easily",
           "src": "Goethe B1 · p.60"
         },
         {
-          "t": "die Lehrerin",
-          "b": "<span class=\"jt\" data-g=\"lang_dielehrerin\">die Lehrerin</span> — the teacher <span class=\"gram\">(plural: -nen)</span>",
+          "t": "leid",
+          "b": "<span class=\"jt\" data-g=\"lang_leid\">leid</span> — sorry",
           "src": "Goethe B1 · p.60"
         },
         {
-          "t": "der Lehrling",
-          "b": "<span class=\"jt\" data-g=\"lang_derlehrling\">der Lehrling</span> — the apprentice <span class=\"gram\">(plural: -e)</span>",
+          "t": "leiden",
+          "b": "<span class=\"jt\" data-g=\"lang_leiden\">leiden</span> — suffer <span class=\"gram\">(leidet · litt · hat gelitten)</span>",
+          "src": "Goethe B1 · p.60"
+        },
+        {
+          "t": "leider",
+          "b": "<span class=\"jt\" data-g=\"lang_leider\">leider</span> — unfortunately",
           "src": "Goethe B1 · p.60"
         }
       ]

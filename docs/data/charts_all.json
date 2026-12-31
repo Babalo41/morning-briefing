@@ -1,17 +1,17 @@
 {
   "wxtemp": {
     "kind": "line",
-    "title": "10° is the high point this week in Bremen",
+    "title": "8° is the high point this week in Bremen",
     "sub": "Bremen, daily maximum temperature, °C",
     "source": "Open-Meteo",
     "xlabels": [
-      "12-30",
       "12-31",
       "01-01",
       "01-02",
       "01-03",
       "01-04",
-      "01-05"
+      "01-05",
+      "01-06"
     ],
     "yticks": [
       0,
@@ -27,31 +27,31 @@
         "pts": [
           [
             0,
-            9.5
-          ],
-          [
-            1,
             7.1
           ],
           [
+            1,
+            5.1
+          ],
+          [
             2,
-            5.0
+            4.4
           ],
           [
             3,
-            4.6
+            4.8
           ],
           [
             4,
-            4.5
+            3.7
           ],
           [
             5,
-            4.2
+            7.6
           ],
           [
             6,
-            1.6
+            7.9
           ]
         ]
       }
@@ -59,59 +59,59 @@
   },
   "wxrain": {
     "kind": "bar",
-    "title": "Rain chances peak at 100% this week in Bremen",
+    "title": "Rain chances peak at 90% this week in Bremen",
     "sub": "Bremen, chance of precipitation, %",
     "source": "Open-Meteo",
     "catW": 76,
     "rows": [
       {
-        "k": "12-30",
-        "v": 100,
-        "lab": "100%",
-        "hero": true,
-        "tip": "10°C, Light rain"
-      },
-      {
         "k": "12-31",
-        "v": 83,
-        "lab": "83%",
+        "v": 85,
+        "lab": "85%",
         "hero": false,
         "tip": "7°C, Rain showers"
       },
       {
         "k": "01-01",
-        "v": 69,
-        "lab": "69%",
-        "hero": false,
+        "v": 90,
+        "lab": "90%",
+        "hero": true,
         "tip": "5°C, Rain showers"
       },
       {
         "k": "01-02",
-        "v": 65,
-        "lab": "65%",
+        "v": 83,
+        "lab": "83%",
         "hero": false,
-        "tip": "5°C, Light rain"
+        "tip": "4°C, Light snow"
       },
       {
         "k": "01-03",
-        "v": 10,
-        "lab": "10%",
+        "v": 9,
+        "lab": "9%",
+        "hero": false,
+        "tip": "5°C, Overcast"
+      },
+      {
+        "k": "01-04",
+        "v": 6,
+        "lab": "6%",
         "hero": false,
         "tip": "4°C, Overcast"
       },
       {
-        "k": "01-04",
-        "v": 19,
-        "lab": "19%",
+        "k": "01-05",
+        "v": 36,
+        "lab": "36%",
         "hero": false,
-        "tip": "4°C, Fog"
+        "tip": "8°C, Rain showers"
       },
       {
-        "k": "01-05",
-        "v": 50,
-        "lab": "50%",
+        "k": "01-06",
+        "v": 37,
+        "lab": "37%",
         "hero": false,
-        "tip": "2°C, Fog"
+        "tip": "8°C, Rain showers"
       }
     ]
   },
