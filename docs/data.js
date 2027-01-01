@@ -1,6 +1,196 @@
 window.EDITION_DATA = {
-  "generated_at": "2026-12-31T09:03:47.126668+01:00",
+  "generated_at": "2027-01-01T10:27:32.102133+01:00",
   "editions": [
+    {
+      "id": "2027-01-01",
+      "day": "Fri",
+      "dnum": "01",
+      "mon": "Jan",
+      "date": "Friday 01 January 2027",
+      "headline": "Briefing refreshed 10:27 Berlin time",
+      "stand": "Automatically rebuilt at 10:27 — 12 sections tracked.",
+      "blocks": [
+        {
+          "h": "Needs Attention",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "oG4YPAbDpltSNWw65ePO87hJKAlziMAEPjgnejxhQXQ+Phu1GFrzxAAyQOv5EJmeNHubWWzLd29LkQvyTkihVu1YReRi6hu0biObN+InOfd0lK+qI7fP0takFR/GEaxPNYYD4eiPM1yz5ExznNAZ9ztNb3ORrK4C8g8hKBr5k6BjT7Z2KLvh",
+          "iv": "Fqqt8S8Wyj2xXufB",
+          "salt": "ouDjUsPWN1FI1N6xB36Ccw=="
+        },
+        {
+          "h": "Weather",
+          "stats": [
+            {
+              "n": "4°",
+              "l": "right now"
+            }
+          ],
+          "items": [
+            {
+              "t": "Bremen: partly cloudy, high 5°C",
+              "b": "Low 1°C, gusts to 46 km/h. 7-day outlook below.",
+              "src": "Open-Meteo"
+            }
+          ],
+          "chart": [
+            "wxtemp",
+            "wxrain"
+          ]
+        },
+        {
+          "h": "Week & Month Ahead",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "o13UKt8MbepgvG22w83xvVWrNS4vgjhabE405OrJMUOffubw4DZ4eQF58telOA1KevyrLOj9NC053Lv6kleVGXoWOx7+TFmygmWVLPXsE7B2JpcaWNln2Yjd2XKMqY+smwj72Z7AhvnIZijBHPe8F9PIBm7gi0JfhJtH",
+          "iv": "FtTgvyIF1sN3nB1k",
+          "salt": "8Q3TenDczMiDZoqhmxQOlw=="
+        },
+        {
+          "h": "Diabetes & Supplies",
+          "count": 2,
+          "encrypted": true,
+          "ciphertext": "beT5QH3wV4O1eA7psYq45ZVONGS1RElsgA800/S3HN9ymHkyiZzyl2fMIun3X8sFi1iC9h7UTxt4RGBSZx6cT/DtN5knZs/5B4mNM/xSZEAbHPZGhYsjvjJQHI8WAQRUXY3/bAROPG3i98jkKUctwPxL1JZS66yJ0wgijl7k8l5j4lI1S7qTApn3r06F3DVuWCEU80twH4+DgPX/VT0wxeJvEClYtJ+dHEiYGKsaGYoK22es2HclYVdXO/blrIzyPJRzuOIRpOEK1l8mqoW/HsQ+X1U4/dSVR0XHe3luoYI5DpZSFq45LbH6Fj2BYSNW3jIKC1VO",
+          "iv": "cuNuZSLLgIPuoRGh",
+          "salt": "aBNSQD+loqoOyS8MuCtYOQ=="
+        },
+        {
+          "h": "Spending",
+          "count": 1,
+          "encrypted": true,
+          "ciphertext": "bBZYbPEKGHqcRRTQSDlBgwiDCYs6af4l6GGaWkJiWBeLpmGt4hrjuhEBh80q8NgI5/+TiGH/F4WMabAmSTAbStFpWTi99jTpTOQA54A4nYPUR01RW5pBN2qS/mh4SGPCp/fIHcBkbZjBL4g+0cgLUmBo8A0ji++h+JPdkKKL+ZxYlQPaPdmi4sucEggMINmET5m/JjF1PVuOMy7Y",
+          "iv": "DsRgppmvG29wtxE3",
+          "salt": "VjwqZSH/IfS0XUoDc3PHwA=="
+        },
+        {
+          "h": "ISTQB & Software Testing",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "profession_field"
+        },
+        {
+          "h": "Defense Electronics & Secure Networking",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "work_industry"
+        },
+        {
+          "h": "Network & Systems Engineering",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "network_systems"
+        },
+        {
+          "h": "Jira, Xray & Confluence",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "test_tooling"
+        },
+        {
+          "h": "Near Home",
+          "tags_section": "near_home",
+          "items": [
+            {
+              "t": "Top 5 Germany Games of 2026 - Yahoo Sports",
+              "b": "Top 5 Germany Games of 2026  Yahoo Sports",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmpWRmgwckQ4OUhUX1d6ODdNT2x4X3VUSDVjb2FFSXJJanZHYzlMN0xOeUszWkFCei00VWZHTjlGQ0VaVW5COVJfelRXUFRiOW0zaFZabXFMZkNJU3pSUEJFSy1PUWtDd2Y1bDFtZUdmSGxlaG01M3NlYjNmbGZjNzdCeUs3Y0k?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "'She doesn't know what she's doing, she's a woman': Germany's trailblazing headscarf-wearing referee - DW.com",
+              "b": "'She doesn't know what she's doing, she's a woman': Germany's trailblazing headscarf-wearing referee  DW.com",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTlyb1poaERPOWZRcDhDWk9jSFJsN21EdG4tcTEtZFZiVDgycnR0dUFCQlBna20zYVoyX3BVY29STEkydU1mRFlmTmQ2TjJMUGE2c1ZYNnFXeC1kY2dmTjlkUGNEdUxEd3EtbkJmMUdRM3Q1Tjc4eTRna3pVREduOFJlSDd4b095MzJHbGlaZU5YSWfSAZMBQVVfeXFMUFJ0ZzhLMEtXd0VvRWw5VjdLQkYwelBlZjdrRDVrUDFYQ0d1OW9pQWNIVTBSNUhEUGZRbi1fQVJtV2pOWGZhUzN6RGxIOFpuSktPU3duWl9xd0p1ZURyMWtFWnJocHl4RUdBLWJ3eWFYOERoQUh0bHYwclZLS1dsZlBFaE1IZGNwSjlHSzUwNTczMHFF?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            },
+            {
+              "t": "Tracking: Bhavnagar",
+              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Bhavnagar",
+              "rel": "family"
+            },
+            {
+              "t": "Tracking: Surat",
+              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+              "src": "system",
+              "u": null,
+              "tag": "Surat",
+              "rel": "interest"
+            },
+            {
+              "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
+              "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
+              "src": "\"Bremen, Germany\" - Google News",
+              "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0d2aXJ2b0U4TUNicWN6b1lBVmN4MHdTZ3pQUHJ5TS12U3dMQWRyRHJnQ1paaHhyZkRBTzBSX2VObkdRSlNURmNRc2FQRThmeldxWTY1cU1ob0N6Mkc4UWNFc0RzXzRHRmE0T09FUUhBQVB2cEdmTk5SZDBrVzJ4cmJIdGJVX01yUnV4T0Y2QldEVWdfTGVwV0xFVU5aRzBESEhCTjY2WmFrQVZaQnlwSGVxQmZHMFdlRVRTeGd6aW1RYjZ3QTc0aExB?oc=5",
+              "tag": "Bremen",
+              "rel": "home"
+            }
+          ],
+          "chart": "near_home_flow"
+        },
+        {
+          "h": "World & Knowledge",
+          "items": [
+            {
+              "t": "No fresh items this run",
+              "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+              "src": "system"
+            }
+          ],
+          "feed_section": "world_and_knowledge"
+        },
+        {
+          "h": "Language Practice",
+          "items": [
+            {
+              "t": "aber",
+              "b": "<span class=\"jt\" data-g=\"lang_aber\">aber</span> — but",
+              "src": "Goethe B1 · p.16"
+            },
+            {
+              "t": "abfahren",
+              "b": "<span class=\"jt\" data-g=\"lang_abfahren\">abfahren</span> — depart <span class=\"gram\">(fährt ab · fuhr ab · ist abgefahren)</span>",
+              "src": "Goethe B1 · p.16"
+            },
+            {
+              "t": "die Abfahrt",
+              "b": "<span class=\"jt\" data-g=\"lang_dieabfahrt\">die Abfahrt</span> — the departure <span class=\"gram\">(plural: -en)</span>",
+              "src": "Goethe B1 · p.16"
+            },
+            {
+              "t": "der Abfall",
+              "b": "<span class=\"jt\" data-g=\"lang_derabfall\">der Abfall</span> — the waste <span class=\"gram\">(plural: ¨-e)</span>",
+              "src": "Goethe B1 · p.16"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-31",
       "day": "Thu",
@@ -6948,289 +7138,6 @@ window.EDITION_DATA = {
           ]
         }
       ]
-    },
-    {
-      "id": "2026-11-06",
-      "day": "Fri",
-      "dnum": "06",
-      "mon": "Nov",
-      "date": "Friday 06 November 2026",
-      "headline": "Briefing refreshed 05:00 Berlin time",
-      "stand": "Automatically rebuilt at 05:00 — 12 sections tracked.",
-      "blocks": [
-        {
-          "h": "Needs Attention",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "/ObcG7eyPUHjnIZ8WinWzZPzR4PlHds6EpaiW9u+jJc8iYTeLejgzV0OYamzGQmtWn2EIcnztjPUI8eYdP5IKmVPX6kPZAQkDLAUpF/DlSYdeUurnx1CM/UMhJwNqtdrGI2w7uDMXPCFBOnyfiP/z3IDhKlezgt6iR+HrG+yV8Rzt+Q5SuXt",
-          "iv": "DhKYKKaFiNaT/KZn",
-          "salt": "g4vBg1mA/ECvzCe00L+k0A=="
-        },
-        {
-          "h": "Weather",
-          "stats": [
-            {
-              "n": "2°",
-              "l": "right now"
-            }
-          ],
-          "items": [
-            {
-              "t": "Bremen: overcast, high 9°C",
-              "b": "Low 2°C, gusts to 30 km/h. 7-day outlook below.",
-              "src": "Open-Meteo"
-            }
-          ],
-          "chart": [
-            "wxtemp",
-            "wxrain"
-          ]
-        },
-        {
-          "h": "Week & Month Ahead",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "sVoTVlygBt0mN2GbcLjystuzeUYiBJZG9fIfeY080UUb82ZNJsPxye+mmMEZmDTlMbAlHjdPCmJZYc1rDYfuS92L1ZnJrLRz0WHLMaIz0TIBNwGRDZEyrgHqYnF8jzXp2iyVMsVEPUpS/dN6J7hTnu150an6Xrag5eyn",
-          "iv": "erG2gIL9A+ShE0bg",
-          "salt": "jNGZDOkGeE5mm2FT+bkDDg=="
-        },
-        {
-          "h": "Diabetes & Supplies",
-          "count": 2,
-          "encrypted": true,
-          "ciphertext": "wnRnNOwwVKC94eUnNBzcnmyjfabk5P+o4Vr9kSMzDNK0N8L3U2WMcVDEx/eNcGcU/XbyWZFoxjHyaGa9lpNkyUfVxtiUkmMT2WC2OwH0RRdGZ9ZJ7Rdku3OO/02hsb6M3q/Gyf2O3TDAFVN4J+BMH58hgGd0w5WbQO8quWdb7gwau2cQ3JXYUThcVbsLSsATkZugKgFdGYNHcLGZshrF7knByGFCrqsrMD7RcmvAcfQvOwey/G9trZ8AfcmUFx33vVR3wwa2xHpjRV9YzhYXcl2RdYTrkp6JhJX/VnXqHmJtjBG48EN/otyTcsismmsEDCkv21DD",
-          "iv": "lBOFYx8qZ6JNAnm3",
-          "salt": "MaE4rlAhUO2zLLtyT0OyzA=="
-        },
-        {
-          "h": "Spending",
-          "count": 1,
-          "encrypted": true,
-          "ciphertext": "ppxcBCKkwh41tnEhf2uCqKet9cXrCJuAzjNiww4DkoqGuffMql+aRQlPXHEfgHQpdzAbYfUbAgdDxUQWOo12dfMgOsj3aA5uP0B+ZCQQc/JiudSFhe+CH4wH0xewhBjOE0uigU6IJFta1wenfKPZgBEbCFf8rEV0p3xrNrwKXRClH/RZ0KPDBKSwqyCDqEXFmjn1XlgRt5VJingo",
-          "iv": "akRWDnAz2jUdOA3B",
-          "salt": "xh9bsUZbiV/RWbWk9Z5c6Q=="
-        },
-        {
-          "h": "ISTQB & Software Testing",
-          "items": [
-            {
-              "t": "📌 Istqb® Certified Tester",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI).",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "📌 Istqb® Testing Recognizes",
-              "b": "At a ceremony following the ISTQB® General Assembly meeting in Copenhagen, Denmark, Janet Gregory, internationally recognized author, speaker, and thought leader in software quality and agile testing, was honored with the ISTQB® Software Testing Excellence Award. The ISTQB® Software Testing Exce",
-              "src": "insight",
-              "u": null
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Finance Testing certification",
-              "b": "Brussels, 27 May 2026 – The International Software Testing Qualifications Board (ISTQB®) today announced the release of the ISTQB® Certified Tester Finance Testing (CT-FT) Syllabus v1.0, a new Specialist certification syllabus for professionals involved in software testing and quality assurance with",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-finance-testing-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Certified Tester Quality in DevOps certification",
-              "b": "Brussels, 27 May, 2026 – The International Software Testing Qualifications Board (ISTQB®) announces the official release of its latest specialist-level certification: Certified Tester Quality in DevOps (CT-QDO). The ISTQB® CT-QDO certification equips professionals working in DevOps-based software de",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-certified-tester-quality-in-devops-certification/"
-            },
-            {
-              "t": "ISTQB® Launches Advanced-Level Agile Tester Certification Reflecting Industry Maturity",
-              "b": "ISTQB® has released the Certified Tester Advanced Level Agile Tester (CTAL-AT) v2.0, marking a significant step forward in Agile testing certification. The new version elevates Agile tester certification from foundation-level awareness to advanced-level professional capability.  This is not a routin",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-launches-advanced-level-agile-tester-certification-reflecting-industry-maturity/"
-            },
-            {
-              "t": "ISTQB® Releases Certified Tester AI Testing (CT-AI) Syllabus Version 2.0",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released the Certified Tester AI Testing (CT-AI) Syllabus Version 2.0, marking a significant update to its specialist certification in AI testing. As AI systems move into production across a wide range of industries, the expectatio",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-releases-certified-tester-ai-testing-ct-ai-syllabus-version-2-0/"
-            },
-            {
-              "t": "ISTQB® Certified Tester – Testing with Generative AI (CT-GenAI) Press Release",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) proudly announces the official release of its latest specialist-level certification: Certified Tester – Testing with Generative AI (CT-GenAI). This cutting-edge certification equips testing professionals with the knowledge and skills t",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-certified-tester-specialist-level-testing-with-generative-ai-ct-genai-press-release/"
-            },
-            {
-              "t": "ISTQB® and iSAQB® Strengthen Collaboration in Software Testing and Software Architecture",
-              "b": "Memorandum of Understanding establishes the foundation for closer cooperation between software testing and software architecture On June 16, 2026, the International Software Testing Qualifications Board (ISTQB®) and the International Software Architecture Qualification Board (iSAQB®) signed a Memora",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-and-isaqb-strengthen-collaboration-in-software-testing-and-software-architecture/"
-            },
-            {
-              "t": "ISTQB® Announces Results of 2026 Executive Committee and Working Group Elections",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) is pleased to announce the results of the Executive Committee, Working Group leadership, and Funnel Representative, held during the ISTQB® General Assembly in Mauritius on 17 April 2026. EXECUTIVE COMMITTEE ELECTION RESULTS ISTQB® conf",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-results-of-2026-executive-committee-and-working-group-elections/"
-            },
-            {
-              "t": "ISTQB® Announces Minor Update to Certified Tester Testing with Generative AI (CT-GenAI)",
-              "b": "The International Software Testing Qualifications Board (ISTQB®) has released version 1.1 of the Certified Tester Specialist Level: Testing with Generative AI (CT-GenAI) syllabus, a minor update to v1.0. The update introduces targeted corrections, some terminology updates, and minor clarifications a",
-              "src": "International Software Testing Qualifications Board",
-              "u": "https://istqb.org/istqb-announces-minor-update-to-certified-tester-testing-with-generative-ai-ct-genai/"
-            }
-          ],
-          "feed_section": "profession_field"
-        },
-        {
-          "h": "Defense Electronics & Secure Networking",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "work_industry"
-        },
-        {
-          "h": "Network & Systems Engineering",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "network_systems"
-        },
-        {
-          "h": "Jira, Xray & Confluence",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "test_tooling"
-        },
-        {
-          "h": "Near Home",
-          "tags_section": "near_home",
-          "items": [
-            {
-              "t": "Report: Niclas Füllkrug to be called up by Jürgen Klopp - Bavarian Football Works",
-              "b": "Report: Niclas Füllkrug to be called up by Jürgen Klopp  Bavarian Football Works",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQU1SRVdnOVloWk1OeXpNZE0tQ2pSeEx3b09tdU5KMFV4d1Y0UnEyRXNwc3VCTnIzZEpubTlyZUtuc2p6Q2pUanY0Q3ZwRzNoZlFEMlZsTHVXQnhrbVpOVTlOb2FXWDR2V0RvSjBmeFd2Wm8wcmE3MnJCY25VZ0ZNelBSYTAwMHFmRFNraVZ5TnZIT180SWhyY0pwUzRvektFR0NES29HTTdhUjgtQlZPMmF1V0tBSlpNeUFVWVFB?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Bremen's Füllkrug ‘to be recalled’ by Germany alongside Ebnoutalib and Havertz - OneFootball",
-              "b": "Bremen's Füllkrug ‘to be recalled’ by Germany alongside Ebnoutalib and Havertz  OneFootball",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0czVkxwMUdMTXNsbjNhOVlQM1pmX0YxWE43TVRlUWxEOEhYa2k5d20xaHAxRU1Ja2pWRUFGb1UyMUt1WHdKNDhHRi1vUzluZXJiTGJCbmk0TXRPdVJkTzM1b3U3OF9RNG9MdFVMNTdpRXR6dVdtWHlzVFN2cXprMktWWkpnNk5HZzRqMEhaZmZyUXJNN1EyeklWdGd1c2lEcnhfa2Q4TDhVbDZYaWVFOXdEXzRlaThE?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Bremen's Füllkrug set for Germany recall alongside Ebnoutalib and Havertz - Bulinews",
-              "b": "Bremen's Füllkrug set for Germany recall alongside Ebnoutalib and Havertz  Bulinews",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVM3ODNIa2lTMTJ5OVRRNEJzcHQxNVN5ZEF0al9TT2JIdDRJOTZyLWVqVFJqdmtRR2U1b1BsOW1Tc05fUGVxZXpWb1c1WmhQY2RQTm1fOFBPMGNwQ2k1c01WMGtBaVhudlhOYi1GRG5uUkE4dUJCaHd0aElLdVNLRElCQkYyNXhNaGVKSlJCSTZDMEpqc01J?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Germany Bundesliga Soccer - Chronicle-Tribune",
-              "b": "Germany Bundesliga Soccer  Chronicle-Tribune",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1F3RjJiRURvX3h0b0dyNWdfY0hlZzlGWDRIb1Zic1BGR0pobmc2YUdjSjZyRTZGN3NsYXVyRWQyb1NsNXJmSEZGcGd0dmFVcXdrX0E2YVJFcTFNWXZMbVoxbXRsOFF5SnlwOUd5UWIxeGVuQ2ZNVmhERzZ3YUhSWE5TT0g0b3NRbjQ0eHAxcGFNSmh2TG15YmZYUHBQTFRpcDVzRElPRktXSERmV0xqc0tZWkMxUmxQMXBF?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Niclas Füllkrug tipped for return to Germany squad - Get German Football News",
-              "b": "Niclas Füllkrug tipped for return to Germany squad  Get German Football News",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmlVX3U1akM2RF9SZkI4bU1aR3RnX3N4YnU4UHdFWlp0VERid2Y0YjRCUjlNb3FqTUpvTGRneS1Jb2FoUV9rdVJUXzg2UVRzeE9pRnhFdFlOc1pUckhxTGF5cE9XLXcxX1lOUDBWOUxEYUxhYWRDb0tTSGJpeVZPT1VleDBLQS1FVXZyY2ZIYmtHUVMxUUdfaWFuWQ?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Tracking: Bhavnagar",
-              "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Bhavnagar",
-              "rel": "family"
-            },
-            {
-              "t": "Tracking: Surat",
-              "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
-              "src": "system",
-              "u": null,
-              "tag": "Surat",
-              "rel": "interest"
-            },
-            {
-              "t": "VfB Stuttgart vs Werder Bremen Prediction, 11/7/2026 Soccer Pick, Tips and Odds - Doc's Sports",
-              "b": "VfB Stuttgart vs Werder Bremen Prediction, 11/7/2026 Soccer Pick, Tips and Odds  Doc's Sports",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORW9jOWM4MzIxQ2JpRFdjeW1EbWJGdm9Db3UzbnhlTEVDODg1VS1qTzBlVXZId1d2QS1ULWZhcDl3MGJiQy12XzdacjRXX1lUSWZMb1hxVUFiWld4c1Y5aDdkQjd6alFGbnNvZ0NKLVpINDZrWGVqV3lmUld6bkQtUjRFQ3ZISjY5VmxZeHRrNTJldGdkZ3BYZG8xZTVtWWg5bjFTQi13VGxYOTBjYWNNNEs4VGV0Q3lzcVdkcW1xOG1pQUdlak1aTVFVOA?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "Jurgen Klopp told he must pick West Ham loanee for Germany - he's playing at Kylian Mbappe level - talkSPORT",
-              "b": "Jurgen Klopp told he must pick West Ham loanee for Germany - he's playing at Kylian Mbappe level  talkSPORT",
-              "src": "\"Bremen, Germany\" - Google News",
-              "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEgxd3VNM0F3M0ZVSmg3WlFFTlU2TFZiallXU1Znazd1aHQ1NU9oVXg0cFY3TTJScllzUXBEcUdwN0NrejhyNTJUYmRvS0xSLU9sTWhyV0xuZnZXV3BhdHlka19uMk5xTnU5V1ByX3lMeHRBQTVBa0g4M1dwUDhtMjMyU3JzZ19GRWtqZEU2Q1ZCMVFFaHc?oc=5",
-              "tag": "Bremen",
-              "rel": "home"
-            },
-            {
-              "t": "📌 Bremen'S Füllkrug Germany",
-              "b": "Bremen's Füllkrug set for Germany recall alongside Ebnoutalib and Havertz  Bulinews Bremen's Füllkrug ‘to be recalled’ by Germany alongside Ebnoutalib and Havertz  OneFootball",
-              "src": "insight",
-              "u": null
-            }
-          ],
-          "chart": "near_home_flow"
-        },
-        {
-          "h": "World & Knowledge",
-          "items": [
-            {
-              "t": "No fresh items this run",
-              "b": "'World & Knowledge' had nothing new to show — will keep checking.",
-              "src": "system"
-            }
-          ],
-          "feed_section": "world_and_knowledge"
-        },
-        {
-          "h": "Language Practice",
-          "items": [
-            {
-              "t": "der Kaffee",
-              "b": "<span class=\"jt\" data-g=\"lang_derkaffee\">der Kaffee</span> — the coffee",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "das Kaffeehaus",
-              "b": "<span class=\"jt\" data-g=\"lang_daskaffeehaus\">das Kaffeehaus</span> — the coffee house <span class=\"gram\">(plural: ¨-er)</span>",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "der Kakao",
-              "b": "<span class=\"jt\" data-g=\"lang_derkakao\">der Kakao</span> — the cocoa <span class=\"gram\">(plural: -s)</span>",
-              "src": "Goethe B1 · p.53"
-            },
-            {
-              "t": "der Kalender",
-              "b": "<span class=\"jt\" data-g=\"lang_derkalender\">der Kalender</span> — the calendar <span class=\"gram\">(plural: -)</span>",
-              "src": "Goethe B1 · p.53"
-            }
-          ]
-        }
-      ]
     }
   ],
   "glossary": {
@@ -10529,22 +10436,54 @@ window.EDITION_DATA = {
       "lang": "de-DE",
       "d": "Unfortunately",
       "w": "“Da kann ich Ihnen leider nicht helfen.”"
+    },
+    "lang_aber": {
+      "t": "aber",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "But",
+      "w": "“Heute kann ich nicht, aber morgen ganz bestimmt.”"
+    },
+    "lang_abfahren": {
+      "t": "abfahren",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "Depart",
+      "w": "“Unser Zug ist pünktlich abgefahren.”"
+    },
+    "lang_dieabfahrt": {
+      "t": "die Abfahrt",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The departure",
+      "w": "“Es bleiben uns noch zwanzig Minuten bis zur Abfahrt.”"
+    },
+    "lang_derabfall": {
+      "t": "der Abfall",
+      "ipa": "",
+      "resp": "",
+      "lang": "de-DE",
+      "d": "The waste",
+      "w": "“Werfen Sie den Bioabfall bitte nicht zum normalen Müll.”"
     }
   },
   "charts": {
     "wxtemp": {
       "kind": "line",
-      "title": "8° is the high point this week in Bremen",
+      "title": "9° is the high point this week in Bremen",
       "sub": "Bremen, daily maximum temperature, °C",
       "source": "Open-Meteo",
       "xlabels": [
-        "12-31",
         "01-01",
         "01-02",
         "01-03",
         "01-04",
         "01-05",
-        "01-06"
+        "01-06",
+        "01-07"
       ],
       "yticks": [
         0,
@@ -10560,31 +10499,31 @@ window.EDITION_DATA = {
           "pts": [
             [
               0,
-              7.1
+              5.3
             ],
             [
               1,
-              5.1
+              4.0
             ],
             [
               2,
-              4.4
+              5.3
             ],
             [
               3,
-              4.8
+              4.1
             ],
             [
               4,
-              3.7
+              2.7
             ],
             [
               5,
-              7.6
+              6.1
             ],
             [
               6,
-              7.9
+              8.9
             ]
           ]
         }
@@ -10592,59 +10531,59 @@ window.EDITION_DATA = {
     },
     "wxrain": {
       "kind": "bar",
-      "title": "Rain chances peak at 90% this week in Bremen",
+      "title": "Rain chances peak at 100% this week in Bremen",
       "sub": "Bremen, chance of precipitation, %",
       "source": "Open-Meteo",
       "catW": 76,
       "rows": [
         {
-          "k": "12-31",
-          "v": 85,
-          "lab": "85%",
-          "hero": false,
-          "tip": "7°C, Rain showers"
-        },
-        {
           "k": "01-01",
-          "v": 90,
-          "lab": "90%",
+          "v": 100,
+          "lab": "100%",
           "hero": true,
           "tip": "5°C, Rain showers"
         },
         {
           "k": "01-02",
-          "v": 83,
-          "lab": "83%",
-          "hero": false,
-          "tip": "4°C, Light snow"
+          "v": 100,
+          "lab": "100%",
+          "hero": true,
+          "tip": "4°C, Rain showers"
         },
         {
           "k": "01-03",
-          "v": 9,
-          "lab": "9%",
+          "v": 8,
+          "lab": "8%",
           "hero": false,
-          "tip": "5°C, Overcast"
+          "tip": "5°C, Rain showers"
         },
         {
           "k": "01-04",
-          "v": 6,
-          "lab": "6%",
+          "v": 5,
+          "lab": "5%",
           "hero": false,
           "tip": "4°C, Overcast"
         },
         {
           "k": "01-05",
-          "v": 36,
-          "lab": "36%",
+          "v": 55,
+          "lab": "55%",
           "hero": false,
-          "tip": "8°C, Rain showers"
+          "tip": "3°C, Light rain"
         },
         {
           "k": "01-06",
-          "v": 37,
-          "lab": "37%",
+          "v": 60,
+          "lab": "60%",
           "hero": false,
-          "tip": "8°C, Rain showers"
+          "tip": "6°C, Light rain"
+        },
+        {
+          "k": "01-07",
+          "v": 67,
+          "lab": "67%",
+          "hero": false,
+          "tip": "9°C, Rain showers"
         }
       ]
     },
@@ -10670,7 +10609,7 @@ window.EDITION_DATA = {
         {
           "from": "tag_bremen",
           "to": "src_bremen_germany_google_news",
-          "v": 6
+          "v": 3
         }
       ]
     }
@@ -10707,26 +10646,6 @@ window.EDITION_DATA = {
           "t": "Vallabhi, the university that rivalled Nalanda",
           "key": "For three centuries, one of Asia's great universities sat in Saurashtra.",
           "b": "<p>From roughly 475 to 776 CE the peninsula was ruled by the <span class=\"jt\" data-g=\"maitraka\">Maitraka</span> dynasty from their capital at Vallabhi, near modern Bhavnagar. They began as generals for the Gupta empire and became independent kings as it fell apart.</p> <p>What makes them remarkable is what they funded. Vallabhi grew into a university drawing students from across India — the western counterpart to Nalanda in the east. The Chinese pilgrim Xuanzang, travelling in the 7th century, described several thousand monks studying there. It taught Buddhist philosophy alongside secular subjects, and the Maitrakas — Shaivite Hindus themselves — endowed Buddhist monasteries and Jain institutions without apparent conflict.</p> <p>Vallabhi's copper-plate land grants are one of the richest documentary sources for early medieval western India: hundreds survive, and they let historians reconstruct land tenure, taxation and religious patronage in unusual detail.</p> <p class=\"rem\"><b>Worth holding onto</b>Bhavnagar is not a modern city sitting on empty ground. It is twenty kilometres from what was, for three hundred years, one of the intellectual capitals of Asia.</p>\n"
-        },
-        {
-          "t": "Somnath, and the habit of rebuilding",
-          "key": "A temple destroyed at least six times and rebuilt every time.",
-          "b": "<p>On the southern coast at Veraval stands Somnath, counted as the first of the twelve <span class=\"jt\" data-g=\"jyotirlinga\">Jyotirlingas</span> — the shrines where Shiva is held to have manifested as a pillar of light.</p> <p>Its fame is inseparable from its destruction. Mahmud of Ghazni sacked it in 1026, and it was attacked and rebuilt repeatedly over the following centuries. The present temple is modern: reconstruction was driven by Sardar Vallabhbhai Patel after independence and completed in 1951, in the Chalukya style, on the original coastal site.</p> <p>Historians now read the medieval raids as being about wealth and prestige as much as religion — temples were treasuries — and note that the \"six destructions\" narrative was hardened considerably by colonial-era historiography. The temple matters as much for what people have made of its story as for the stone.</p> <p class=\"rem\"><b>Worth holding onto</b>Nothing stands between Somnath's shore and Antarctica — a pillar on the temple grounds marks the unbroken line of ocean south.</p>\n"
-        },
-        {
-          "t": "Junagadh, Girnar, and an emperor's rock",
-          "key": "An edict carved by Ashoka in 250 BCE still sits by the road to Girnar.",
-          "b": "<p>Junagadh — literally \"old fort\" — sits under Girnar, a volcanic massif sacred to both Jains and Hindus, climbed by a stone stairway of roughly ten thousand steps.</p> <p>Beside the path lies a granite boulder carrying fourteen Rock Edicts of the emperor Ashoka, carved around 250 BCE. They are not conquest inscriptions. They instruct officials on medical care for people and animals, the planting of shade trees and wells along roads, and restraint toward other sects. The same rock was reused twice more: by the Western Kshatrapa king Rudradaman in about 150 CE, and later by a Gupta ruler — three empires' worth of writing on one stone.</p> <p>From the 9th to 15th centuries the Chudasama dynasty ruled here, and the fort's later layers include Gujarat Sultanate and Mughal work. It is a single site where you can stand between the Mauryan empire and the British Raj.</p>\n"
-        },
-        {
-          "t": "Two hundred princely states",
-          "key": "Before 1947, Saurashtra was not one place but hundreds.",
-          "b": "<p>Under the British, the peninsula was not a province. It was the <span class=\"jt\" data-g=\"kathiawar\">Kathiawar</span> Agency: over two hundred princely states, from substantial kingdoms with their own railways and ports down to estates of a few villages, each with a treaty relationship to the Crown and internal autonomy.</p> <p>Bhavnagar was among the largest and most reform-minded — it built one of India's earliest state railways and developed its port heavily. Porbandar, on the west coast, was a maritime trading state; in 1869 a boy was born there to the state's diwan, and named Mohandas Karamchand Gandhi.</p> <p>This fragmentation is why the region's dialects, dress and cuisine vary so sharply over short distances. Rulers competed in temple-building, schooling and civic works, and a great deal of what looks like ancient tradition is in fact 19th-century princely patronage.</p>\n"
-        },
-        {
-          "t": "1947: the state that voted",
-          "key": "Junagadh's ruler chose Pakistan. The people were asked, and chose otherwise.",
-          "b": "<p>At independence the princely states had to accede to India or Pakistan. Junagadh's Nawab, ruling a Hindu-majority state with no land border with Pakistan, acceded to Pakistan in August 1947.</p> <p>The decision collapsed. Neighbouring states objected, an alternative provisional government formed, administration broke down, and the Nawab left for Karachi. Indian forces moved in, and in February 1948 a plebiscite was held: the vote for India was overwhelming, reported at over 99 per cent.</p> <p>The princely states were then merged into a new Saurashtra State in 1948, with Rajkot as its capital. That state was absorbed into Bombay State in 1956, and when Bombay was split on linguistic lines in 1960, Saurashtra became part of the new state of Gujarat — where it remains.</p> <p class=\"rem\"><b>Worth holding onto</b>Junagadh is one of the very few accession disputes settled by an actual popular vote, which is why it still gets cited in arguments about Kashmir.</p>\n"
         }
       ]
     },
@@ -10739,6 +10658,11 @@ window.EDITION_DATA = {
           "t": "The base rate is what everyone forgets",
           "key": "A 99% accurate test for a rare condition is wrong most of the time it says yes.",
           "b": "<p>Take a disease that one person in 10,000 has, and a test that is 99% accurate in both directions. You test positive. What is the chance you have it?</p> <p>Most people say 99%. The real answer is about 1%.</p> <p>Work it through with 10,000 people. One actually has the disease, and the test almost certainly catches them: 1 true positive. The other 9,999 do not — but the test is wrong 1% of the time, so it flags about 100 of them anyway. You now have 101 positive results and only one of them is real. Your odds are 1 in 101.</p> <p>Nothing about the test is bad. The <span class=\"jt\" data-g=\"baserate\">base rate</span> is simply so low that false positives swamp true ones. This is why screening the whole population for rare things causes so much harm, and why doctors re-test rather than acting on one result.</p> <p>The same arithmetic runs through your working life. If an automated test suite has a 2% flake rate and genuine regressions are rare, then most red builds are noise — and a team that treats every failure as real will burn itself out, while a team that ignores them all will eventually ship the one that mattered. The fix in both medicine and testing is identical: confirm before you act.</p> <p class=\"rem\"><b>Worth holding onto</b>Whenever someone quotes an accuracy figure, ask \"out of how many, and how common is the thing?\" Accuracy without a base rate is not information.</p>\n"
+        },
+        {
+          "t": "\"Average\" is the most misleading word in English",
+          "key": "The mean, the median and the mode are three different numbers, and people quote whichever flatters them.",
+          "b": "<p>Put nine people earning €40,000 in a room with one person earning €5 million. The <b>mean</b> salary is €536,000. The <b>median</b> — the middle value when you line them up — is €40,000. Both are correct. Only one describes anyone in the room.</p> <p>The mean is pulled by extremes; the median is not. So the rule is simple: for anything skewed — income, house prices, response times, time-to-fix — the median tells you about a typical case and the mean tells you about the total. When a report gives you a mean for skewed data and no median, assume it was chosen deliberately.</p> <p>Two more traps sit alongside it.</p> <p><b>Spread matters as much as centre.</b> A server with a mean response of 200 ms could be steady at 200 ms, or mostly 50 ms with occasional 5-second stalls. Which is why performance work quotes percentiles — p95, p99 — rather than averages. The average user experience is not the experience of the average.</p> <p><b>Simpson's paradox.</b> A trend can appear in every subgroup and reverse when you pool them. A famous Berkeley admissions case looked like bias against women overall, yet most individual departments favoured women slightly — women had simply applied in greater numbers to the most competitive departments. Aggregating hid the mechanism. Whenever a headline number surprises you, split it before believing it.</p> <p class=\"rem warn\"><b>The habit to build</b>Three questions kill most bad statistics: compared to what? out of how many? and who is missing from the data?</p>\n"
         }
       ]
     },
@@ -10826,26 +10750,6 @@ window.EDITION_DATA = {
           "t": "Water's impossible climb",
           "key": "No pump lifts water up a tree. Evaporation pulls it, and the water column holds together.",
           "b": "<p>A tall tree lifts water a hundred metres with no moving parts. Suction from below cannot do it — a perfect vacuum only raises water about ten metres before the column breaks.</p> <p>The mechanism is the cohesion-tension theory. Water evaporates from leaf pores called stomata — <span class=\"jt\" data-g=\"transpiration\">transpiration</span>. That evaporation puts the water in the leaf under tension. Because water molecules hydrogen-bond strongly to each other (cohesion) and to the walls of the narrow xylem vessels (adhesion), the whole column from root to leaf behaves like a rope being pulled from the top.</p> <p>Two tissues do the transport. <b>Xylem</b> carries water upward and is made of dead, hollow cells. <b>Phloem</b> carries dissolved sugar in any direction and must be alive to work.</p> <p>Every stoma the plant opens to admit CO2 also lets water escape. That trade-off — food against thirst — shapes almost everything about how plants look. Desert plants open their stomata at night; conifer needles have sunken pores and a waxy skin.</p>\n"
-        },
-        {
-          "t": "How to read a plant you've never seen",
-          "key": "Six features, checked in order, get you to a family.",
-          "b": "<p>Identification is not memorising species. It is running a checklist.</p> <p><b>1. Habit</b> — herb, shrub, tree, climber, grass.<br> <b>2. Leaf arrangement</b> — alternate, opposite, or whorled around the stem. Surprisingly few plants have opposite leaves; noticing it eliminates most families at a stroke.<br> <b>3. Leaf shape and margin</b> — simple or compound; edge smooth, toothed or lobed.<br> <b>4. Venation</b> — parallel veins point to monocots (grasses, lilies, orchids, palms); a branching net points to dicots (most other flowering plants).<br> <b>5. Flower parts</b> — count petals. Multiples of three suggest a monocot; four or five suggest a dicot.<br> <b>6. Fruit</b> — often the single most diagnostic feature, and the one beginners skip.</p> <p>Monocot versus dicot is the first big fork, and it is visible from a distance: a wheat field and an oak are on opposite sides of it.</p>\n"
-        },
-        {
-          "t": "Six families you will actually meet",
-          "key": "Learn six families and you can place a large share of the plants around you.",
-          "b": "<p><b>Poaceae</b> — grasses. Hollow jointed stems, parallel veins, wind-pollinated flowers with no petals. Wheat, rice, maize, barley, bamboo, sugarcane. This one family feeds humanity.</p> <p><b>Fabaceae</b> — legumes. Pea-shaped flowers, seeds in a pod. Their roots host bacteria that fix nitrogen from air into usable form, which is why they restore soil and why crop rotation works. Beans, lentils, groundnut, clover, acacia.</p> <p><b>Asteraceae</b> — the daisy family, one of the largest. What looks like one flower is a dense head of many tiny ones. Sunflower, marigold, lettuce, dandelion.</p> <p><b>Rosaceae</b> — five petals, many stamens. Apple, pear, cherry, plum, almond, strawberry, rose.</p> <p><b>Lamiaceae</b> — mints. Square stems, opposite leaves, aromatic. Basil, tulsi, mint, rosemary, sage, oregano.</p> <p><b>Apiaceae</b> — carrot family. Tiny flowers in flat umbrella-shaped umbels, hollow grooved stems. Carrot, coriander, cumin, fennel, dill.</p> <p class=\"rem warn\"><b>A warning that matters</b>Apiaceae contains both your spice rack and hemlock, water hemlock and giant hogweed — among the most toxic plants in Europe. Never eat a wild umbellifer on family resemblance. This family is exactly why \"it looks like a carrot\" has killed people.</p>\n"
-        },
-        {
-          "t": "How life is filed",
-          "key": "Every organism has a two-word name, and the names change as DNA rewrites the tree.",
-          "b": "<p>The hierarchy runs Domain -&gt; Kingdom -&gt; Phylum -&gt; Class -&gt; Order -&gt; Family -&gt; Genus -&gt; Species. Bread wheat is Eukarya -&gt; Plantae -&gt; Angiosperms -&gt; Monocots -&gt; Poales -&gt; Poaceae -&gt; <i>Triticum</i> -&gt; <i>aestivum</i>.</p> <p>Linnaeus's binomial system gives each species a genus name and a species epithet, italicised, genus capitalised: <i>Panthera leo</i>. It works because it is universal — <i>Ocimum tenuiflorum</i> means the same plant to a botanist in Bremen and one in Bhavnagar, where \"tulsi\" and \"holy basil\" would not.</p> <p>A species is usually defined as a group that interbreeds and produces fertile offspring, which is why a horse and a donkey are separate species: the mule is sterile. The definition breaks down for organisms that reproduce asexually, and for fossils.</p> <p>Names change because classification now follows ancestry rather than appearance. DNA sequencing has repeatedly shown that things which look alike are unrelated, and things which look nothing alike are cousins — birds sit inside the dinosaurs, and fungi are closer to animals than to plants.</p>\n"
-        },
-        {
-          "t": "The cell that swallowed another cell",
-          "key": "Your mitochondria used to be free-living bacteria. So did every chloroplast.",
-          "b": "<p>Two membranes separate the living world. Prokaryotes — bacteria and archaea — have no nucleus. Eukaryotes — everything else, including you and every plant — package their DNA in one.</p> <p>The best explanation for how eukaryotes arose is <span class=\"jt\" data-g=\"endosymbiosis\">endosymbiosis</span>: roughly two billion years ago one cell engulfed another and, instead of digesting it, kept it. The swallowed bacterium became the mitochondrion. Later, a similar event with a photosynthetic cyanobacterium produced the chloroplast, and with it every plant and alga on earth.</p> <p>The evidence is hard to argue with. Mitochondria and chloroplasts have their own circular DNA, of bacterial type. They have double membranes, as you would expect from being engulfed. They divide by splitting, on their own schedule, not by being manufactured by the cell. And their ribosomes are bacterial — which is precisely why some antibiotics have side effects in humans.</p> <p class=\"rem\"><b>Worth holding onto</b>You inherit mitochondrial DNA only from your mother. It never recombines, so it mutates at a steady rate — which is how \"mitochondrial Eve\" and most deep human migration maps were reconstructed.</p>\n"
         }
       ]
     },
@@ -10863,26 +10767,6 @@ window.EDITION_DATA = {
           "t": "Water you can actually drink",
           "key": "Boil one minute. Filters miss viruses. Chemicals miss Cryptosporidium.",
           "b": "<p>Each method has a specific hole in it, and the holes do not overlap — which is the whole reason to know all three.</p> <p><b>Boiling</b> is the most reliable. The CDC's guidance is a rolling boil for <b>one minute</b>, or <b>three minutes above about 2,000 metres</b>, where water boils cooler. Boiling kills everything biological. It does not remove chemicals, heavy metals or salt.</p> <p><b>Filtering</b> depends entirely on pore size. A filter of 1 micron or smaller removes parasites. 0.3 micron or smaller removes bacteria as well. Neither removes <b>viruses</b> — those are far too small. Only reverse osmosis catches all three.</p> <p><b>Chemicals</b> — chlorine or iodine — kill bacteria and viruses reliably, but work poorly against parasites, and especially badly against <span class=\"jt\" data-g=\"crypto\">Cryptosporidium</span>, whose thick-walled cysts shrug off normal doses. Chlorine dioxide is better but slow.</p> <p>For cloudy water the order matters: let it settle, then filter, then disinfect. Particles physically shield organisms from both chemicals and UV light.</p> <p class=\"rem\"><b>Worth holding onto</b>Never ration water while you still have it. Dehydration impairs your judgement long before it threatens your life, and bad decisions kill faster than thirst. Drink it and go find more.</p>\n"
-        },
-        {
-          "t": "Staying warm is mostly staying dry",
-          "key": "You lose heat to the ground faster than to the air. Insulate underneath first.",
-          "b": "<p>Heat leaves you four ways: <b>conduction</b> (touching cold things — above all the ground), <b>convection</b> (wind stripping warmth away), <b>radiation</b> (mostly from the head and neck), and <b>evaporation</b> (sweat and wet clothing).</p> <p>People lying on cold ground lose heat to it far faster than to the air around them. A layer of leaves, branches, a pack or foam beneath you is worth more than another layer on top of you. This is the single most-missed point in cold weather.</p> <p>Dress in three layers: a base that moves sweat off the skin, a middle that traps air, an outer that blocks wind and rain. Wool and synthetics keep insulating when damp. <b>Cotton does not</b> — wet cotton actively drains heat, which is where the mountaineers' phrase \"cotton kills\" comes from.</p> <p>Sweating in the cold is dangerous. If you are working hard, remove a layer <i>before</i> you sweat through the ones underneath.</p> <p><span class=\"jt\" data-g=\"hypothermia\">Hypothermia</span> announces itself in order: shivering, then clumsiness and slurred speech, then confusion and — strangely — sometimes a feeling of being too hot. Someone who stops shivering while still cold is getting worse, not better.</p>\n"
-        },
-        {
-          "t": "Shelter, fast and small",
-          "key": "A shelter you can build in an hour beats a good one you never finish.",
-          "b": "<p>Choose the site before the design. You want to be out of the wind, off the low ground where cold air pools and water runs, away from dead branches overhead, and near — but not in — a water source.</p> <p><b>Small is warm.</b> The instinct is to build something roomy. Resist it: your body is the heat source, and a space barely larger than you warms up and stays warm. A cavity you fill is worth more than a hall you cannot heat.</p> <p>The generic pattern is a debris shelter: a ridgepole propped at one end, ribs leaned against it, then piled leaves and vegetation — a lot of it, thicker than seems reasonable, ideally an arm's depth. Stuff the inside with dry material too, so you are lying in insulation rather than on soil.</p> <p>In an urban emergency the same logic applies indoors: close off one small room rather than heating a flat, block draughts at the doors, and put something insulating between you and the floor.</p>\n"
-        },
-        {
-          "t": "Fire, in the right order",
-          "key": "Fires fail from impatience — jumping to big fuel before the small stuff is burning.",
-          "b": "<p>Fire needs three things at once: fuel, oxygen and heat. Remove any one and it stops — which is also how you put one out.</p> <p>Prepare all three sizes of material <i>before</i> striking anything, and prepare more than you think you need:</p> <p><b>Tinder</b> catches a spark — birch bark, dry grass, cotton wool, char cloth, resinous shavings.<br> <b>Kindling</b> — twigs from matchstick to finger thickness.<br> <b>Fuel</b> — wrist thickness and up.</p> <p>Build so air can move through: a teepee or lean-to over the tinder. A pile pressed flat suffocates. Light from the upwind side, and feed it gradually — the commonest failure is dumping a log on a flame that is not established.</p> <p>In wet conditions, standing dead wood is drier than anything on the ground, and the inside of a split branch is dry even when the outside is soaked. Always lay a platform of sticks under the fire so it is not sitting on wet earth or snow.</p> <p class=\"rem warn\"><b>Safety</b>Never burn anything inside an enclosed space without ventilation. Carbon monoxide is odourless, and it kills people in tents, cars and closed rooms every winter.</p>\n"
-        },
-        {
-          "t": "Lost: stop moving",
-          "key": "STOP — Stop, Think, Observe, Plan. Most people who die lost, died walking.",
-          "b": "<p>The instinct on realising you are lost is to keep going and hope the ground becomes familiar. It is almost always wrong. Walking spreads your possible locations over a wider and wider area, which is exactly what makes searchers fail.</p> <p><b>S</b>top — sit down. Do not take another step for a few minutes.<br> <b>T</b>hink — when were you last certain of your position? What have you got?<br> <b>O</b>bserve — weather, light left, terrain, water, your own condition.<br> <b>P</b>lan — and only then move, if moving is genuinely better than staying.</p> <p>If anyone knows roughly where you were going, staying put is usually correct. A stationary person in an open place with a signal is far easier to find than a moving one under trees.</p> <p><b>Signalling</b> follows the rule of three: three whistle blasts, three fires in a triangle, three of anything means distress. A whistle carries much further than a voice and costs almost no energy — a shout exhausts you in minutes. A mirror flash is visible for kilometres.</p> <p>Downhill and downstream generally leads to people, since settlements follow water. That is a tendency, not a guarantee — in mountains it can lead into a gorge you cannot climb out of.</p>\n"
         }
       ]
     }

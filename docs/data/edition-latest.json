@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-31",
-  "day": "Thu",
-  "dnum": "31",
-  "mon": "Dec",
-  "date": "Thursday 31 December 2026",
-  "headline": "Briefing refreshed 09:03 Berlin time",
-  "stand": "Automatically rebuilt at 09:03 — 12 sections tracked.",
+  "id": "2027-01-01",
+  "day": "Fri",
+  "dnum": "01",
+  "mon": "Jan",
+  "date": "Friday 01 January 2027",
+  "headline": "Briefing refreshed 10:27 Berlin time",
+  "stand": "Automatically rebuilt at 10:27 — 12 sections tracked.",
   "blocks": [
     {
       "h": "Needs Attention",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "Yu2J8cvBfrX+oJTFxlV20aBemCUUOR1EVEfpgR5tbveqICxkyzCFtK0OS7CbkwhKYyXoziriAFMXdK8LPpVPOG6h8onScaq9DCwQXdKqg15iWpLLd3LwWfe9jXRfrMWm7ZZVa2RBfcw+3FIrMNByqbnk3NKpnCMapMYKihj5hV3/mbhIdrPt",
-      "iv": "X0SNeveU7lqKCNTY",
-      "salt": "Qcdc/Ecl9pQ1y8jNbECMBw=="
+      "ciphertext": "oG4YPAbDpltSNWw65ePO87hJKAlziMAEPjgnejxhQXQ+Phu1GFrzxAAyQOv5EJmeNHubWWzLd29LkQvyTkihVu1YReRi6hu0biObN+InOfd0lK+qI7fP0takFR/GEaxPNYYD4eiPM1yz5ExznNAZ9ztNb3ORrK4C8g8hKBr5k6BjT7Z2KLvh",
+      "iv": "Fqqt8S8Wyj2xXufB",
+      "salt": "ouDjUsPWN1FI1N6xB36Ccw=="
     },
     {
       "h": "Weather",
       "stats": [
         {
-          "n": "6°",
+          "n": "4°",
           "l": "right now"
         }
       ],
       "items": [
         {
-          "t": "Bremen: light rain, high 7°C",
-          "b": "Low 4°C, gusts to 45 km/h. 7-day outlook below.",
+          "t": "Bremen: partly cloudy, high 5°C",
+          "b": "Low 1°C, gusts to 46 km/h. 7-day outlook below.",
           "src": "Open-Meteo"
         }
       ],
@@ -39,25 +39,25 @@
       "h": "Week & Month Ahead",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "HlyWcqX1+hPTtXyAR3SCLZsZ0RM/4ir+QEtaiOfRgSBGrcyMZh777sxlgxFb2Opj9sILFei3RfJ9K2sCKpLwfOKgFalhN6EVf7aCAcQwcCvXo8rJIysNtBrocNowQsHtVjWbUFxBel/NDyU0SCWRVh6h71zjRg9YPVMJ",
-      "iv": "PpEAR5BKdJYhdUBD",
-      "salt": "W3OEEh6s3lsTUUrvfhEfGg=="
+      "ciphertext": "o13UKt8MbepgvG22w83xvVWrNS4vgjhabE405OrJMUOffubw4DZ4eQF58telOA1KevyrLOj9NC053Lv6kleVGXoWOx7+TFmygmWVLPXsE7B2JpcaWNln2Yjd2XKMqY+smwj72Z7AhvnIZijBHPe8F9PIBm7gi0JfhJtH",
+      "iv": "FtTgvyIF1sN3nB1k",
+      "salt": "8Q3TenDczMiDZoqhmxQOlw=="
     },
     {
       "h": "Diabetes & Supplies",
       "count": 2,
       "encrypted": true,
-      "ciphertext": "FHJ5vQrsumSRG+84rxKPmlqMSaJ1zebvL5u6/Y2SA4PEwLv6m4XK2+15sZfV5XvtFdEx7en5BdzahuZ5MkIihBIm6Ml7UlyeO7+WSOInS3cgHyiatwwcvETIvGFTHkYxMjXUQYtkc/eS+xJZGxdbD+0EELwDmVitVg7YnSPIlWEWnHGLT9AQIhw5tDqEhsp0E5DWS7Y0D1GA7CMYgCzJZGdpoXnUOXjusQbykMnz3RztvVSeY+aiy+vlW3Z517Rz1P+nnMUeWR+W6Ms7QoqiqqTOoJhLjvHMCCgqyHSqu542HRw2PQDOekEJIB97x+C/lZdXNqqs",
-      "iv": "s9B93MWxSKFlyTgO",
-      "salt": "KqitoiXwqNBz5OdaJxYsHA=="
+      "ciphertext": "beT5QH3wV4O1eA7psYq45ZVONGS1RElsgA800/S3HN9ymHkyiZzyl2fMIun3X8sFi1iC9h7UTxt4RGBSZx6cT/DtN5knZs/5B4mNM/xSZEAbHPZGhYsjvjJQHI8WAQRUXY3/bAROPG3i98jkKUctwPxL1JZS66yJ0wgijl7k8l5j4lI1S7qTApn3r06F3DVuWCEU80twH4+DgPX/VT0wxeJvEClYtJ+dHEiYGKsaGYoK22es2HclYVdXO/blrIzyPJRzuOIRpOEK1l8mqoW/HsQ+X1U4/dSVR0XHe3luoYI5DpZSFq45LbH6Fj2BYSNW3jIKC1VO",
+      "iv": "cuNuZSLLgIPuoRGh",
+      "salt": "aBNSQD+loqoOyS8MuCtYOQ=="
     },
     {
       "h": "Spending",
       "count": 1,
       "encrypted": true,
-      "ciphertext": "gnFbcxPUJ5SrQsL+RcWBdvMd+uN32mMHi9Xcp/SIGObKjRaP72aK3Ytz9ikyeN5W828x5OjyNE7S5vBE4O/SaosxFVZ8SM+4Zme3GmrAMO/hLoWMQQMRNWSb9wLzQUDB9TZYkU9jCMhoRhpLgnK4I9k0IH72r8PYRUXmhk6BzDduTpdJ2HJDhVSdwAik/YPhWpEZfPYfnabnA7pm",
-      "iv": "5U8lYKsXcGd6FMOB",
-      "salt": "9Pt7gJMh7NNbnxVrtG/8oA=="
+      "ciphertext": "bBZYbPEKGHqcRRTQSDlBgwiDCYs6af4l6GGaWkJiWBeLpmGt4hrjuhEBh80q8NgI5/+TiGH/F4WMabAmSTAbStFpWTi99jTpTOQA54A4nYPUR01RW5pBN2qS/mh4SGPCp/fIHcBkbZjBL4g+0cgLUmBo8A0ji++h+JPdkKKL+ZxYlQPaPdmi4sucEggMINmET5m/JjF1PVuOMy7Y",
+      "iv": "DsRgppmvG29wtxE3",
+      "salt": "VjwqZSH/IfS0XUoDc3PHwA=="
     },
     {
       "h": "ISTQB & Software Testing",
@@ -116,26 +116,10 @@
           "rel": "home"
         },
         {
-          "t": "The 20-year-old Turkish referee is making history in Germany. - Haberler.com",
-          "b": "The 20-year-old Turkish referee is making history in Germany.  Haberler.com",
+          "t": "'She doesn't know what she's doing, she's a woman': Germany's trailblazing headscarf-wearing referee - DW.com",
+          "b": "'She doesn't know what she's doing, she's a woman': Germany's trailblazing headscarf-wearing referee  DW.com",
           "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBCdVZKdE9jcDMwSmxKWHZwSHlfMWxqNUVFQjNGMEhHVnM2OXZvaGlHdWduQmZKTVJEc3ROV3JsSFpianhmUlNiLXhGYWg5WjZ2QlhUVnJDMWRJdDAyaWdQZFhtR1ZGTk9NZ2lYRTk5cTFxb3ozcnhldWM2TVk4b3hXUjgzUlFEQlE?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
-          "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0d2aXJ2b0U4TUNicWN6b1lBVmN4MHdTZ3pQUHJ5TS12U3dMQWRyRHJnQ1paaHhyZkRBTzBSX2VObkdRSlNURmNRc2FQRThmeldxWTY1cU1ob0N6Mkc4UWNFc0RzXzRHRmE0T09FUUhBQVB2cEdmTk5SZDBrVzJ4cmJIdGJVX01yUnV4T0Y2QldEVWdfTGVwV0xFVU5aRzBESEhCTjY2WmFrQVZaQnlwSGVxQmZHMFdlRVRTeGd6aW1RYjZ3QTc0aExB?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "Bremen defender Stark set to become free agent in the summer - Yahoo Sports",
-          "b": "Bremen defender Stark set to become free agent in the summer  Yahoo Sports",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjVQNlQ3Wm1fQjRuSkNvcXJUVGRUVDJrVDlyenVOQ1VZNEJfVmZEN1dEc1REOHpYekR2VUNEVnJYZHhzd0N2aWtjV0NHbG1lSjduMHByLXZUYjNzcTJuT2laUmVhSFN1LVFIem4xT2Rab2hZTjNIM2dtd2M3ZVJDN0R0VzRpakZzVko4RWV4LVZydw?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTlyb1poaERPOWZRcDhDWk9jSFJsN21EdG4tcTEtZFZiVDgycnR0dUFCQlBna20zYVoyX3BVY29STEkydU1mRFlmTmQ2TjJMUGE2c1ZYNnFXeC1kY2dmTjlkUGNEdUxEd3EtbkJmMUdRM3Q1Tjc4eTRna3pVREduOFJlSDd4b095MzJHbGlaZU5YSWfSAZMBQVVfeXFMUFJ0ZzhLMEtXd0VvRWw5VjdLQkYwelBlZjdrRDVrUDFYQ0d1OW9pQWNIVTBSNUhEUGZRbi1fQVJtV2pOWGZhUzN6RGxIOFpuSktPU3duWl9xd0p1ZURyMWtFWnJocHl4RUdBLWJ3eWFYOERoQUh0bHYwclZLS1dsZlBFaE1IZGNwSjlHSzUwNTczMHFF?oc=5",
           "tag": "Bremen",
           "rel": "home"
         },
@@ -156,26 +140,12 @@
           "rel": "interest"
         },
         {
-          "t": "University of Bremen in Germany - Mindanao Times",
-          "b": "University of Bremen in Germany  Mindanao Times",
+          "t": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen - ArchDaily",
+          "b": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen  ArchDaily",
           "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81c194ejVUcVJFQ3JNQTZuWXZaRE1wdGZhVUNGWmhrcUhOSlZZdVpLNG1mTGY3RTZyN1hEM21aWDhhaUFKLUxIZXRtMmVub1RsZTF5SWtnQTc3U29xTlBZR3Y1akN3Z3ZnTDRpdlNXNFZLa0J0eTF3aQ?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0d2aXJ2b0U4TUNicWN6b1lBVmN4MHdTZ3pQUHJ5TS12U3dMQWRyRHJnQ1paaHhyZkRBTzBSX2VObkdRSlNURmNRc2FQRThmeldxWTY1cU1ob0N6Mkc4UWNFc0RzXzRHRmE0T09FUUhBQVB2cEdmTk5SZDBrVzJ4cmJIdGJVX01yUnV4T0Y2QldEVWdfTGVwV0xFVU5aRzBESEhCTjY2WmFrQVZaQnlwSGVxQmZHMFdlRVRTeGd6aW1RYjZ3QTc0aExB?oc=5",
           "tag": "Bremen",
           "rel": "home"
-        },
-        {
-          "t": "Bundesliga January 2027 Transfer Primers | Werder Bremen - Get German Football News",
-          "b": "Bundesliga January 2027 Transfer Primers | Werder Bremen  Get German Football News",
-          "src": "\"Bremen, Germany\" - Google News",
-          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSkU4YzdRVmtGZmhnVlFWaTg3RlZadFJXOEpRQndfNy1scERVZVlNY0Izajd4bHlhS0dHMVBiSHVWVld4eFh4Vmp1SHM2enIzM0EtM2p2MzRJbzFLbUdGRUpycXQyTm1SYm0zMDRhLVMyN2ZQaElVZ09XQ3hSdw?oc=5",
-          "tag": "Bremen",
-          "rel": "home"
-        },
-        {
-          "t": "📌 Yahoo Sports Germany",
-          "b": "Top 5 Germany Games of 2026  Yahoo Sports Bremen defender Stark set to become free agent in the summer  Yahoo Sports",
-          "src": "insight",
-          "u": null
         }
       ],
       "chart": "near_home_flow"
@@ -195,24 +165,24 @@
       "h": "Language Practice",
       "items": [
         {
-          "t": "leicht",
-          "b": "<span class=\"jt\" data-g=\"lang_leicht\">leicht</span> — easily",
-          "src": "Goethe B1 · p.60"
+          "t": "aber",
+          "b": "<span class=\"jt\" data-g=\"lang_aber\">aber</span> — but",
+          "src": "Goethe B1 · p.16"
         },
         {
-          "t": "leid",
-          "b": "<span class=\"jt\" data-g=\"lang_leid\">leid</span> — sorry",
-          "src": "Goethe B1 · p.60"
+          "t": "abfahren",
+          "b": "<span class=\"jt\" data-g=\"lang_abfahren\">abfahren</span> — depart <span class=\"gram\">(fährt ab · fuhr ab · ist abgefahren)</span>",
+          "src": "Goethe B1 · p.16"
         },
         {
-          "t": "leiden",
-          "b": "<span class=\"jt\" data-g=\"lang_leiden\">leiden</span> — suffer <span class=\"gram\">(leidet · litt · hat gelitten)</span>",
-          "src": "Goethe B1 · p.60"
+          "t": "die Abfahrt",
+          "b": "<span class=\"jt\" data-g=\"lang_dieabfahrt\">die Abfahrt</span> — the departure <span class=\"gram\">(plural: -en)</span>",
+          "src": "Goethe B1 · p.16"
         },
         {
-          "t": "leider",
-          "b": "<span class=\"jt\" data-g=\"lang_leider\">leider</span> — unfortunately",
-          "src": "Goethe B1 · p.60"
+          "t": "der Abfall",
+          "b": "<span class=\"jt\" data-g=\"lang_derabfall\">der Abfall</span> — the waste <span class=\"gram\">(plural: ¨-e)</span>",
+          "src": "Goethe B1 · p.16"
         }
       ]
     }

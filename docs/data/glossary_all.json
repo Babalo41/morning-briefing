@@ -3294,5 +3294,37 @@
     "lang": "de-DE",
     "d": "Unfortunately",
     "w": "“Da kann ich Ihnen leider nicht helfen.”"
+  },
+  "lang_aber": {
+    "t": "aber",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "But",
+    "w": "“Heute kann ich nicht, aber morgen ganz bestimmt.”"
+  },
+  "lang_abfahren": {
+    "t": "abfahren",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Depart",
+    "w": "“Unser Zug ist pünktlich abgefahren.”"
+  },
+  "lang_dieabfahrt": {
+    "t": "die Abfahrt",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The departure",
+    "w": "“Es bleiben uns noch zwanzig Minuten bis zur Abfahrt.”"
+  },
+  "lang_derabfall": {
+    "t": "der Abfall",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The waste",
+    "w": "“Werfen Sie den Bioabfall bitte nicht zum normalen Müll.”"
   }
 }
