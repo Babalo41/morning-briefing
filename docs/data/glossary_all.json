@@ -3326,5 +3326,37 @@
     "lang": "de-DE",
     "d": "The waste",
     "w": "“Werfen Sie den Bioabfall bitte nicht zum normalen Müll.”"
+  },
+  "lang_derabfalleimer": {
+    "t": "der Abfalleimer",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "The trash can",
+    "w": "“Wirf das bitte in den Abfalleimer!”"
+  },
+  "lang_abgase": {
+    "t": "Abgase",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Exhaust fumes",
+    "w": "“Abgase aus Industrie und Haushalten verschmutzen die Luft.”"
+  },
+  "lang_abgeben": {
+    "t": "abgeben",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Give away",
+    "w": "“Ich soll dieses Päckchen bei Herrn Müller abgeben.”"
+  },
+  "lang_abhängen": {
+    "t": "abhängen",
+    "ipa": "",
+    "resp": "",
+    "lang": "de-DE",
+    "d": "Depend",
+    "w": "“Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab.”"
   }
 }

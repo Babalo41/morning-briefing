@@ -1,0 +1,214 @@
+{
+  "id": "2027-01-02",
+  "day": "Sat",
+  "dnum": "02",
+  "mon": "Jan",
+  "date": "Saturday 02 January 2027",
+  "headline": "Briefing refreshed 11:26 Berlin time",
+  "stand": "Automatically rebuilt at 11:26 — 12 sections tracked.",
+  "blocks": [
+    {
+      "h": "Needs Attention",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "aW2GFNV9N+01Smyv8uL+uhwhSVZXqccu1aUOR8YR/pMsx/D65v1dhq8+5FVPfxpRnC9CrBy3+9hUVhnmnQ+kROMdW9TD/JZct4sGmqHj8mZJMoVVEVfQnj1+TLsMWZxZNy9viCm5kY9vSK7mIpEXyzBXUAZ9uqCxr/vkeivzV5ePbcIXx6zU",
+      "iv": "rZk82eD/MxZ9Cl99",
+      "salt": "vrjDSmDNxviJuj3oxqmhjQ=="
+    },
+    {
+      "h": "Weather",
+      "stats": [
+        {
+          "n": "3°",
+          "l": "right now"
+        }
+      ],
+      "items": [
+        {
+          "t": "Bremen: overcast, high 4°C",
+          "b": "Low 2°C, gusts to 35 km/h. 7-day outlook below.",
+          "src": "Open-Meteo"
+        }
+      ],
+      "chart": [
+        "wxtemp",
+        "wxrain"
+      ]
+    },
+    {
+      "h": "Week & Month Ahead",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "5ub5JgiQvF+jW2jlNHKBqXXQA7H6gmQeAO1NeGkdClrX9EPSUvuCguIqoLcaB2a1M26Sf5Vi1nauwry/+ES9nDg14vmcUNfh5Mb0ND//xExgOfH95ninf5OWNEqoYapsXOKbaHxJLyA5PyzntWxpw/ReZokDgwK0IIc8",
+      "iv": "E8rxHEWjDKoi12b4",
+      "salt": "EjEdtd2LGuIkaqe7CFNaSQ=="
+    },
+    {
+      "h": "Diabetes & Supplies",
+      "count": 2,
+      "encrypted": true,
+      "ciphertext": "6P0+QbTRj/SzLY6T25ZrY7IpLKFwSVX4Au8Nd9HlDoNpJ3zxlORLiDqdX+IlXTBcey8D2qPygmiI7BbF8RmAtU+5MLbuYFhclxuDSp8gsqoabyvhIuaVaeoXu4pPCKj7VVqT5lQFzl7jlxSXUbgYJEV3moIOr7lFb5UJFQGpkWYS3z4fbymSHW4/81M3RG/nGzjLlyc0BW7J16/ee9V4lh6nosENig0kO8UaAjgsSvt95IkmZ2zjkXRKwvenQGemDwYUW9fo681AKhdqI8BSLSO4izLzsRd7MjePDZtu48/zF/AQfvCTF5GfzEwM7CZlgl0ygUEa",
+      "iv": "3UaZ3GivuFfTLatI",
+      "salt": "FI61bN1JguuwK5/lfBHwiw=="
+    },
+    {
+      "h": "Spending",
+      "count": 1,
+      "encrypted": true,
+      "ciphertext": "VuKlYwWBR7JaakZKD8BN7jVQKAHe3P+WdNeRXZkSzuBg/TVdWRmjX1DOz37PqHwAQE90EOXhwtbZO8BvKVrlL/RCYO7p+yKQ0bdG16vigpwnyuvU6WgilbV1rNh1rMBo5svBhjZMw2DkqEdp9/t+lVUHi8ekN2QaACThqOPhxrhIqHiq4mQioG0oFzbBoo+2V11pa/MM6AbJBViK",
+      "iv": "M1Id2ni14Cz1Vwv5",
+      "salt": "3MDbYXvY9DxXjq0C34gpUw=="
+    },
+    {
+      "h": "ISTQB & Software Testing",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'ISTQB & Software Testing' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "profession_field"
+    },
+    {
+      "h": "Defense Electronics & Secure Networking",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Defense Electronics & Secure Networking' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "work_industry"
+    },
+    {
+      "h": "Network & Systems Engineering",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Network & Systems Engineering' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "network_systems"
+    },
+    {
+      "h": "Jira, Xray & Confluence",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'Jira, Xray & Confluence' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "test_tooling"
+    },
+    {
+      "h": "Near Home",
+      "tags_section": "near_home",
+      "items": [
+        {
+          "t": "VfL Waiblingen vs Werder Bremen on 02 Jan, 17:00 in Germany 2. Bundesliga, Women | Football.com Ghana Live Betting - Football.com",
+          "b": "VfL Waiblingen vs Werder Bremen on 02 Jan, 17:00 in Germany 2. Bundesliga, Women | Football.com Ghana Live Betting  Football.com",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVktkU3VwRThKUjdVMjRuV3lGS3dlMV9RSXdNd05BeG5lakl4azNqcTUzMDBDbFI1RHl3NXF6UkdoeHBWLTJsek1wR1RsVWs1NnpxS1BuRUxKSFRkdlhDZno1RG5KSWF6a3FyRTA4ekY3Ynl3UWVoV0Q4Q3hEc0lIaVV4QzNJTGkwTVhNcVFOTmltSkRhSTZvenl4bEM4UmY5NGFnRmFQNk9kOU9fMXpxTW5yeXJpQ2tIellNOFNB?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Werder Bremen could recoup €13m on transfer flop Samuel Mbangula - Get German Football News",
+          "b": "Werder Bremen could recoup €13m on transfer flop Samuel Mbangula  Get German Football News",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVFIRkF2Nk1GbGpnYWJFUmdrc0owWEg1Vlp1V2k5dVJjME5fbWEtQ2FuSzQ0S2k0eXVmYzVtSUVHa2JXN3h0UmUyT2Iyd1QtTUZtajJGWnlpRU9vaUFOaFJxV0VJVmF5dmJQa0xBZmNVcVE1b1Z5MFJxS3hGX2I0OHZycTYxMm1uN2ExcEZ2T3FyUTNDTjM3WkdEcDdWUQ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "BFW Winter Special: Biggest Bundesliga Surprise - Yahoo Sports",
+          "b": "BFW Winter Special: Biggest Bundesliga Surprise  Yahoo Sports",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVQwclQxUTNxNEtiWmFhZFNHM2JqZzJSZnpET0g1MWVsalFvTVdCWjNzeXhTSTV4cUlQWk0tWDRNaUxQdHJfdFU5V3VlOHRZcnFOa090RGY1eVVDU3FvaUNnQVh6blpwS21yTkJyWklWdlllRXJpNnc3T2lza3JVNW5wd0xWRGtPWFd4UzFRZGE4ekJ6RlNSdQ?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Munich (MUC) to Bremen (BRE) January 2028 Flight Schedule - FlyTeam",
+          "b": "Munich (MUC) to Bremen (BRE) January 2028 Flight Schedule  FlyTeam",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xUm9lb3VlWUZWVkZXN0xTXzlvempXY0gxNjBKeEZKMUFkak9aVkhRb21HcXBEYV93cVFQeG1uY2pJUERpOWttbGQ1b0ZoX1djX2NibUttMHJJRlZOZFVoNEQyWkNOQ1R1TkFoWDNNTjdjWmtwY3c?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Bremen’s historic centre becomes an open-air light gallery for January visitors - The Baltic Review",
+          "b": "Bremen’s historic centre becomes an open-air light gallery for January visitors  The Baltic Review",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BLThrTXdwUW5BdTFaWUhhX3VTWFBtNG0xMGswMDY0d3FfM2RvUHp3VWJyTnM5OVJ4VkROWFNVVUhwVXV6RFhBQmZMc1UyTkZoNXRTTXAxSkJLb0VBRG96MUgxYlprMzhpUVd5LTJCaXU?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Top 5 Germany Games of 2026 - Bavarian Football Works",
+          "b": "Top 5 Germany Games of 2026  Bavarian Football Works",
+          "src": "\"Bremen, Germany\" - Google News",
+          "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmRpWnFUa0JwOTRwTlhMdUQzMlF6TjRYcGR0TFJKd1QwRHNUUEctYm96MGw3TEVYVFlmdHpNaDBGb3BSczQta1RMc1JPVGVDVmNiWFo2MDVrTU5Vem1vZlN4M0ZMZjUxQkFscnRVc2RfcHNvSGh1LTdfUThCMG8xMjAxYUZyemJwb1VjSE1qX2dNR3JyWFMxUnZBUlNjSlBvbmFvcmhvVElyYXZHRjJfemhB?oc=5",
+          "tag": "Bremen",
+          "rel": "home"
+        },
+        {
+          "t": "Tracking: Bhavnagar",
+          "b": "No source added yet for Bhavnagar (family). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Bhavnagar",
+          "rel": "family"
+        },
+        {
+          "t": "Tracking: Surat",
+          "b": "No source added yet for Surat (interest). Add one with `py scripts/intake.py \"<url>\"`.",
+          "src": "system",
+          "u": null,
+          "tag": "Surat",
+          "rel": "interest"
+        }
+      ],
+      "chart": "near_home_flow"
+    },
+    {
+      "h": "World & Knowledge",
+      "items": [
+        {
+          "t": "No fresh items this run",
+          "b": "'World & Knowledge' had nothing new to show — will keep checking.",
+          "src": "system"
+        }
+      ],
+      "feed_section": "world_and_knowledge"
+    },
+    {
+      "h": "Language Practice",
+      "items": [
+        {
+          "t": "der Abfalleimer",
+          "b": "<span class=\"jt\" data-g=\"lang_derabfalleimer\">der Abfalleimer</span> — the trash can <span class=\"gram\">(plural: -)</span>",
+          "src": "Goethe B1 · p.16"
+        },
+        {
+          "t": "Abgase",
+          "b": "<span class=\"jt\" data-g=\"lang_abgase\">Abgase</span> — Exhaust fumes <span class=\"gram\">(plural: (Pl.))</span>",
+          "src": "Goethe B1 · p.16"
+        },
+        {
+          "t": "abgeben",
+          "b": "<span class=\"jt\" data-g=\"lang_abgeben\">abgeben</span> — give away <span class=\"gram\">(gibt ab · gab ab · hat abgegeben)</span>",
+          "src": "Goethe B1 · p.16"
+        },
+        {
+          "t": "abhängen",
+          "b": "<span class=\"jt\" data-g=\"lang_abhängen\">abhängen</span> — depend <span class=\"gram\">(hängt ab · hing ab · hat abgehangen)</span>",
+          "src": "Goethe B1 · p.16"
+        }
+      ]
+    }
+  ]
+}
